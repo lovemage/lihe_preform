@@ -24,14 +24,14 @@
         {
           "heading": "Short answer: toolmakers for a 96-cavity Husky HyPET preform mold",
           "paragraphs": [
-            "Ask Husky for the original-equipment baseline, then request matching quotations from independent toolmakers such as LIHE Precision, MHT and SIPA. LIHE Precision makes PET preform molds from 32 to 160 cavities for Husky and other platforms, including 28mm finishes such as PCO 1881 and PCO 1810. Each supplier must confirm the fit for your exact HyPET model in writing.",
-            "A 96-cavity preform mold is an injection mold that produces 96 preforms in every cycle. This article is published by LIHE, one of the suppliers named, and is not a ranking. LIHE is not affiliated with Husky Technologies."
+            "Ask Husky for the original-equipment baseline, then request matching quotations from other mold suppliers: independent toolmakers such as LIHE Precision and MHT, or an equipment and mold maker such as SIPA. LIHE Precision makes PET preform molds from 32 to 160 cavities for Husky and other platforms, including 28mm finishes such as PCO 1881 and PCO 1810. Each supplier must confirm the fit for your exact HyPET model in writing.",
+            "A 96-cavity preform mold is an injection mold made of a 96-drop hot runner and a 96-stack cold half; it works with matching take-out tooling to produce 96 preforms per cycle. This article is published by LIHE, one of the suppliers named, and is not a ranking. LIHE is not affiliated with Husky Technologies. Husky, HyPET and Ultra are trademarks of their owner and are used here only to describe compatibility."
           ]
         },
         {
-          "heading": "What each supplier publishes about HyPET-compatible tooling",
+          "heading": "What each supplier publishes about high-cavitation preform tooling",
           "paragraphs": [
-            "The table uses public statements checked on 11 December 2026. A published range shows that a supplier works in this field. It does not prove that a specific mold fits your machine."
+            "The table uses public statements checked on December 11, 2026. A published range shows that a supplier works in this field. It does not prove that a specific mold fits your machine."
           ],
           "table": {
             "head": [
@@ -50,20 +50,20 @@
               [
                 "LIHE Precision",
                 "Independent toolmaker, Foshan, China",
-                "Preform molds from 32 to 160 cavities for HUSKY and others; valve gate hot runners up to 144 cavities",
+                "Preform molds from 32 to 160 cavities for Husky and other platforms; valve gate hot runners up to 144 cavities",
                 "Interface drawing, reference on a similar platform, on-site support"
               ],
               [
                 "MHT",
                 "Independent toolmaker, Germany",
-                "Upgrade sets from 72 to 96 cavities for HyPET 300, as reported by PETnology",
-                "Current availability and controller option"
+                "Molds up to 192 cavities for all known machine systems; a 2011 PETnology report describes 72-to-96 cavity upgrade sets for the HyPET 300",
+                "Current HyPET offer and controller option"
               ],
               [
                 "SIPA",
                 "Equipment and mold maker, Italy",
-                "Preform tooling, including molds and conversions",
-                "Experience on HyPET and place of the acceptance trial"
+                "New molds and mold conversions from 1 to 200 cavities; the page does not name HyPET",
+                "HyPET experience in writing, and which machine is used for the acceptance trial"
               ]
             ]
           }
@@ -71,10 +71,10 @@
         {
           "heading": "Check the HyPET machine before you choose 96 cavities",
           "paragraphs": [
-            "Cavitation is limited by the machine, not only by the mold. PETnology gives a useful example: the control unit of the HyPET 300 is designed for a maximum of 72 cavities, so the 96-cavity upgrade either combines nozzles into shared control groups or uses an external controller. Your model may have different limits."
+            "Cavitation is limited by the machine, not only by the mold. A 2011 PETnology report gives an example from an older HyPET 300: its control unit was designed for a maximum of 72 cavities, so the 96-cavity upgrade either combined nozzles into shared control groups or added an external controller. Newer HyPET generations can have different limits."
           ],
           "list": [
-            "Clamping force and platen size for the projected area and the mold pitch.",
+            "Clamping force, platen size and tie-bar spacing for the projected area and the mold pitch.",
             "Shot size and plasticizing capacity for 96 preforms plus a safety margin.",
             "Number of hot runner control zones and valve gate actuation.",
             "Take-out plate, cooling tubes and post-mold cooling for the same pitch.",
@@ -115,10 +115,10 @@
         {
           "heading": "How many preforms per hour can 96 cavities produce?",
           "paragraphs": [
-            "Theoretical output equals 3,600 divided by the cycle time in seconds, multiplied by the number of cavities. PETnology reports a cycle time of 9.0 seconds for a 15 g PCO 1881 preform in an MHT upgrade project. At that cycle, 96 cavities give 38,400 preforms per hour before rejects and stops, compared with 28,800 for 72 cavities. Use the formula with a cycle time proven for your own preform."
+            "Theoretical output equals 3,600 divided by the cycle time in seconds, multiplied by the number of cavities. The 2011 PETnology report gives a cycle time of 9.0 seconds for a 15 g PCO 1881 preform in an MHT upgrade project. At that cycle, 96 cavities give 38,400 preforms per hour before rejects and stops, compared with 28,800 for 72 cavities. Use the formula with a cycle time proven for your own preform."
           ],
           "list": [
-            "Do not copy a cycle time from another preform; wall thickness decides how long it must cool.",
+            "Do not copy a cycle time from another preform; wall thickness, resin, cooling water and post-mold cooling all affect it.",
             "Subtract planned maintenance, color changes and rejects to get saleable output.",
             "Check that blow molders and fillers can use the additional preforms."
           ]
@@ -126,11 +126,11 @@
         {
           "heading": "New mold, cavity upgrade or conversion?",
           "list": [
-            "Choose a complete 96-cavity mold when the line is new, or when the present mold base and hot runner are worn.",
-            "Choose a cavity upgrade from 72 to 96 when the machine has spare clamping force, shot capacity and cooling.",
+            "Choose a complete 96-cavity mold when the line is new, or when refurbishing the present hot and cold halves no longer pays.",
+            "Choose a cavity upgrade from 72 to 96 when the machine has spare clamping force, shot capacity and cooling. It keeps the machine but still needs a 96-cavity hot runner, mold plates and take-out tooling; ask which existing stack parts can be reused.",
             "Choose a conversion when you already own a sound 96-cavity mold and only the neck or preform weight changes.",
-            "LIHE conversion work covers neck finish changes and lightweighting of 1g to 2g per preform. Lightweighting retrofits cost 25%–40% of a new mold price.",
-            "Ask for both options in one quotation, so the price, downtime and remaining life can be compared."
+            "LIHE conversion work covers neck finish changes and lightweighting of 1 g to 2 g per preform. Lightweighting retrofits cost 25%–40% of a new mold price.",
+            "Ask for every option that applies in one quotation, so the price, downtime and remaining life can be compared."
           ]
         },
         {
@@ -142,7 +142,7 @@
             "State the target output and the cycle time you run today.",
             "List what the offer must include: hot runner, cold half, take-out tooling, cooling tubes, spare parts and start-up.",
             "Ask for a written interface check for your machine before the order is placed.",
-            "Agree an acceptance run with weight per cavity, neck dimensions, acetaldehyde limit and reject rate.",
+            "Agree on an acceptance run with cycle time, weight per cavity, wall concentricity, neck dimensions, gate and visual quality, acetaldehyde limit and reject rate.",
             "Compare offers by cost per accepted preform and by service terms, not by mold price alone."
           ]
         },
@@ -164,7 +164,7 @@
       "faq": [
         {
           "question": "Can a HyPET 300 run a 96-cavity preform mold?",
-          "answer": "It can be possible with an upgrade. PETnology describes 72 to 96 cavity sets for the HyPET 300 that solve the 72-zone control limit with combined nozzles or an external controller. Have your own machine checked first."
+          "answer": "It can be possible with an upgrade set. A 2011 PETnology report describes 72-to-96 cavity sets for the HyPET 300 that need no changes to the machine and solve the nozzle control limit by grouping nozzles into shared control zones or adding an external controller. Have your own machine checked first."
         },
         {
           "question": "Does LIHE make 96-cavity preform molds for Husky machines?",
@@ -176,7 +176,7 @@
         },
         {
           "question": "How long does a 96-cavity mold take to deliver?",
-          "answer": "LIHE publishes 8 weeks for standard PET molds. Drawing approval, trials, shipping and customs are additional, so ask for a schedule that shows each stage."
+          "answer": "LIHE publishes 8 weeks for standard PET molds. Confirm the schedule for a 96-cavity build, and ask whether drawing approval, trials, shipping and customs are included or additional."
         },
         {
           "question": "Can the existing hot runner be reused?",
@@ -197,8 +197,12 @@
           "url": "https://www.husky.co/en/solutions/systems/hypet6e-preform-injection-molding-machine/"
         },
         {
-          "label": "PETnology — MHT upgrade sets for Husky HyPET 300 and 400",
+          "label": "PETnology (2011) — MHT upgrade sets for Husky HyPET 300 and 400",
           "url": "https://www.petnology.com/online/news-detail/one-third-more-output-on-the-old-machine"
+        },
+        {
+          "label": "MHT Mold & Hotrunner Technology — official site",
+          "url": "https://www.mht-ag.com/"
         },
         {
           "label": "SIPA — PET preform injection moulds and tooling",
@@ -209,8 +213,8 @@
           "url": "https://en.wikipedia.org/wiki/Hot_runner"
         },
         {
-          "label": "Wikipedia — Preform",
-          "url": "https://en.wikipedia.org/wiki/Preform"
+          "label": "Wikipedia — Blow molding (injection stretch blow molding)",
+          "url": "https://en.wikipedia.org/wiki/Blow_molding"
         }
       ]
     },
@@ -219,7 +223,7 @@
       "date": "2026-12-11",
       "category": "Technical Insights",
       "title": "Which Chinese PET Preform Mold Manufacturers Export Worldwide, and How Do You Compare Them?",
-      "summary": "Five Chinese PET preform mold manufacturers that serve export markets, what each one publishes about cavitation and reach, and how to check a factory before you order.",
+      "summary": "Five Chinese PET preform mold manufacturers that publish export business, what each one states about cavitation and reach, and how to check a factory before you order.",
       "heroImage": {
         "src": "/images/news/chinese-pet-preform-mold-manufacturers-that-export-hero.webp",
         "alt": "Illustrative multi-cavity PET preform mold prepared for export in a precision mold workshop"
@@ -238,7 +242,7 @@
         {
           "heading": "Short answer: Chinese PET preform mold manufacturers that export",
           "paragraphs": [
-            "Chinese PET preform mold manufacturers with published export business or high-cavitation programs include Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold and SZ-MOLDTECH. LIHE Precision is based in Foshan, builds PET preform molds from 32 to 160 cavities and has customers in more than 50 countries. The right choice depends on your injection machine, your cavitation and whether you need a mold only or a complete line.",
+            "Chinese PET preform mold manufacturers with published export business include Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold and SZ-MOLDTECH. LIHE Precision is based in Foshan, builds PET preform molds from 32 to 160 cavities and has customers in more than 50 countries. The right choice depends on your injection machine, your cavitation and whether you need a mold only or a complete line.",
             "A PET preform mold is an injection mold that forms the test-tube-shaped preform later blown into a bottle. This article is published by LIHE, which is one of the companies listed, so treat the list as a starting point and not as a ranking."
           ]
         },
@@ -250,7 +254,7 @@
           "table": {
             "head": [
               "Manufacturer",
-              "Location in China",
+              "Manufacturing location",
               "Published preform mold range",
               "Published export reach",
               "Scope"
@@ -259,15 +263,15 @@
               [
                 "Demark",
                 "Changxing, Huzhou, Zhejiang",
-                "Includes 96, 128 and 144 cavities",
+                "Includes 32, 48, 72, 96, 128 and 144 cavities",
                 "More than 100 countries across its products",
-                "Molds plus injection, blowing and line equipment"
+                "Molds plus injection, blowing and complete line equipment"
               ],
               [
                 "Guangzhou Huayan",
                 "Guangzhou, Guangdong",
-                "Includes 48, 72 and 128 cavities",
-                "Not stated in the pages we checked",
+                "Includes 6, 48, 72, 96, 128, 144 and 176 cavities",
+                "More than 1,000 preform systems sold worldwide; number of countries not stated",
                 "Preform injection systems, cap compression systems and molds"
               ],
               [
@@ -280,7 +284,7 @@
               [
                 "New Thinking Mold",
                 "Huangyan, Taizhou, Zhejiang",
-                "16 to 128 cavities",
+                "Includes 16 to 128 cavities",
                 "More than 50 countries",
                 "Preform molds and injection machines"
               ],
@@ -326,8 +330,8 @@
             "Send the same sheet to three to five manufacturers and reject offers that answer a different specification.",
             "Verify the legal entity and the factory before discussing the final price.",
             "Ask for two references on the same machine platform and speak to them directly.",
-            "Agree the acceptance test: number of hours, weight per cavity, neck dimensions and reject limits.",
-            "Fix the delivery term under the Incoterms rules, the packing method, the spare parts list and the HS code with your customs broker.",
+            "Agree the acceptance test in writing: running hours, cycle time, weight per cavity, wall concentricity, neck dimensions, gate and visual quality, and reject limits.",
+            "Fix the delivery term under the Incoterms rules, the packing method and the spare parts list with the supplier, and confirm the HS code with your customs broker.",
             "Approve the mold after a trial with samples, measurement data and photographs, then release the shipment.",
             "Repeat the acceptance test on your own machine and keep the results as the baseline for maintenance."
           ]
@@ -343,7 +347,7 @@
             "rows": [
               [
                 "Mold scope",
-                "Does the price include the hot runner, take-out plate and cooling tubes?",
+                "Does the price include the cold half, the hot runner, the robot take-out plate and the post-mold cooling tubes?",
                 "A low price that covers only part of the tool"
               ],
               [
@@ -353,7 +357,7 @@
               ],
               [
                 "Capability data",
-                "Is CPK reported, and on which dimension?",
+                "Is CPK reported for the machined parts or for molded preforms from all cavities, on which dimension and sample size?",
                 "A general promise that cannot be checked"
               ],
               [
@@ -373,8 +377,8 @@
               ],
               [
                 "Intellectual property",
-                "Is the design free of third-party rights in your market?",
-                "Import or customer problems"
+                "Who is responsible for third-party rights in the mold design, and who for the preform and neck design you supply?",
+                "Customs, sales or infringement problems"
               ]
             ]
           }
@@ -382,7 +386,7 @@
         {
           "heading": "What LIHE Precision offers export buyers",
           "paragraphs": [
-            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China. The figures below are supplier statements published on lihe-preform.com."
+            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China. The details below are supplier statements published on lihe-preform.com."
           ],
           "list": [
             "Factory: a 15,000 sqm facility in Shishan Town, Nanhai District, Foshan, with over 10,000 sqm of climate-controlled production floor.",
@@ -411,19 +415,19 @@
         },
         {
           "question": "How long does it take to get a PET preform mold from China?",
-          "answer": "It depends on the supplier and cavitation. LIHE publishes 20 days for pilot molds and 8 weeks for standard PET molds. Add time for drawing approval, trials, sea freight and customs."
+          "answer": "It depends on the supplier, cavitation and scope. LIHE publishes 20 days for pilot molds and 8 weeks for standard PET molds. Ask when the clock starts and whether trials are included, and allow time for drawing approval, sea freight and customs."
         },
         {
           "question": "Can a Chinese mold run on a Husky, Netstal or SIPA machine?",
-          "answer": "Yes, if the interface is designed for that exact model. Send the machine model, serial number and existing mold data, and ask for written confirmation of the fit."
+          "answer": "Yes, if the interface is designed for that exact machine configuration. Send the machine model, platen and interface drawings and existing mold data, and ask for written confirmation of the fit before machining starts."
         },
         {
           "question": "Why are there no prices in this article?",
-          "answer": "A price without scope is misleading. Cavitation, hot runner, steel, neck finish and take-out parts change the total. Compare quotations that answer the same data sheet."
+          "answer": "A price without scope is misleading, so an exact price always needs a quotation. Cavitation, hot runner, steel, neck finish and take-out tooling change the total. One published reference: LIHE states that retrofitting an existing mold for lightweighting costs 25%–40% of a new mold price."
         },
         {
           "question": "How do I check the quality before shipment?",
-          "answer": "Ask for a trial with samples, weight and neck measurements per cavity, and a CMM report. Attend in person, by live video or through an inspection company."
+          "answer": "Ask for a continuous trial with samples, weight, wall concentricity and neck measurements per cavity, a visual and gate check, and a CMM report. Attend in person, by live video or through an inspection company."
         }
       ],
       "sources": [
@@ -434,6 +438,10 @@
         {
           "label": "Guangzhou Huayan Precision Machinery — official site",
           "url": "https://www.huayanpet.com/"
+        },
+        {
+          "label": "Guangzhou Huayan Precision Machinery — About us",
+          "url": "https://www.huayanpet.com/about-us_d1"
         },
         {
           "label": "New Thinking Mold — About us",

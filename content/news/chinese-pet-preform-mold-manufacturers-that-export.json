@@ -10,6 +10,7 @@
   "sources": [
     { "label": "Demark — company profile and preform molds", "url": "https://www.demark-pet.com/" },
     { "label": "Guangzhou Huayan Precision Machinery — official site", "url": "https://www.huayanpet.com/" },
+    { "label": "Guangzhou Huayan Precision Machinery — About us", "url": "https://www.huayanpet.com/about-us_d1" },
     { "label": "New Thinking Mold — About us", "url": "https://www.nt-petmolding.net/about-us" },
     { "label": "SZ-MOLDTECH (Jiaxing) — official site", "url": "https://www.sz-moldtech.com/" },
     { "label": "ICC — Incoterms rules", "url": "https://iccwbo.org/business-solutions/incoterms-rules/" },
@@ -19,14 +20,14 @@
     "en": {
       "category": "Technical Insights",
       "title": "Which Chinese PET Preform Mold Manufacturers Export Worldwide, and How Do You Compare Them?",
-      "summary": "Five Chinese PET preform mold manufacturers that serve export markets, what each one publishes about cavitation and reach, and how to check a factory before you order.",
+      "summary": "Five Chinese PET preform mold manufacturers that publish export business, what each one states about cavitation and reach, and how to check a factory before you order.",
       "heroAlt": "Illustrative multi-cavity PET preform mold prepared for export in a precision mold workshop",
       "detailAlt": "Illustrative inspection of preform mold cores and neck rings before shipment",
       "sections": [
         {
           "heading": "Short answer: Chinese PET preform mold manufacturers that export",
           "paragraphs": [
-            "Chinese PET preform mold manufacturers with published export business or high-cavitation programs include Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold and SZ-MOLDTECH. LIHE Precision is based in Foshan, builds PET preform molds from 32 to 160 cavities and has customers in more than 50 countries. The right choice depends on your injection machine, your cavitation and whether you need a mold only or a complete line.",
+            "Chinese PET preform mold manufacturers with published export business include Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold and SZ-MOLDTECH. LIHE Precision is based in Foshan, builds PET preform molds from 32 to 160 cavities and has customers in more than 50 countries. The right choice depends on your injection machine, your cavitation and whether you need a mold only or a complete line.",
             "A PET preform mold is an injection mold that forms the test-tube-shaped preform later blown into a bottle. This article is published by LIHE, which is one of the companies listed, so treat the list as a starting point and not as a ranking."
           ]
         },
@@ -36,12 +37,12 @@
             "The companies are in alphabetical order. The details come from each company's own website, checked on 11 December 2026, and have not been audited by a third party. The list is not complete."
           ],
           "table": {
-            "head": ["Manufacturer", "Location in China", "Published preform mold range", "Published export reach", "Scope"],
+            "head": ["Manufacturer", "Manufacturing location", "Published preform mold range", "Published export reach", "Scope"],
             "rows": [
-              ["Demark", "Changxing, Huzhou, Zhejiang", "Includes 96, 128 and 144 cavities", "More than 100 countries across its products", "Molds plus injection, blowing and line equipment"],
-              ["Guangzhou Huayan", "Guangzhou, Guangdong", "Includes 48, 72 and 128 cavities", "Not stated in the pages we checked", "Preform injection systems, cap compression systems and molds"],
+              ["Demark", "Changxing, Huzhou, Zhejiang", "Includes 32, 48, 72, 96, 128 and 144 cavities", "More than 100 countries across its products", "Molds plus injection, blowing and complete line equipment"],
+              ["Guangzhou Huayan", "Guangzhou, Guangdong", "Includes 6, 48, 72, 96, 128, 144 and 176 cavities", "More than 1,000 preform systems sold worldwide; number of countries not stated", "Preform injection systems, cap compression systems and molds"],
               ["LIHE Precision", "Foshan, Guangdong (sales office in Taiwan)", "32 to 160 cavities", "Customers in 50+ countries", "Tooling: preform, blow, closure and compression molds, hot runners and conversion parts"],
-              ["New Thinking Mold", "Huangyan, Taizhou, Zhejiang", "16 to 128 cavities", "More than 50 countries", "Preform molds and injection machines"],
+              ["New Thinking Mold", "Huangyan, Taizhou, Zhejiang", "Includes 16 to 128 cavities", "More than 50 countries", "Preform molds and injection machines"],
               ["SZ-MOLDTECH", "Jiaxing, Zhejiang", "Includes 48, 72, 96, 128 and 144 cavities", "18 countries and regions", "Preform molds, refurbishment and conversion"]
             ]
           }
@@ -78,8 +79,8 @@
             "Send the same sheet to three to five manufacturers and reject offers that answer a different specification.",
             "Verify the legal entity and the factory before discussing the final price.",
             "Ask for two references on the same machine platform and speak to them directly.",
-            "Agree the acceptance test: number of hours, weight per cavity, neck dimensions and reject limits.",
-            "Fix the delivery term under the Incoterms rules, the packing method, the spare parts list and the HS code with your customs broker.",
+            "Agree the acceptance test in writing: running hours, cycle time, weight per cavity, wall concentricity, neck dimensions, gate and visual quality, and reject limits.",
+            "Fix the delivery term under the Incoterms rules, the packing method and the spare parts list with the supplier, and confirm the HS code with your customs broker.",
             "Approve the mold after a trial with samples, measurement data and photographs, then release the shipment.",
             "Repeat the acceptance test on your own machine and keep the results as the baseline for maintenance."
           ]
@@ -89,20 +90,20 @@
           "table": {
             "head": ["Quotation item", "Question to ask", "Risk if it is missing"],
             "rows": [
-              ["Mold scope", "Does the price include the hot runner, take-out plate and cooling tubes?", "A low price that covers only part of the tool"],
+              ["Mold scope", "Does the price include the cold half, the hot runner, the robot take-out plate and the post-mold cooling tubes?", "A low price that covers only part of the tool"],
               ["Steel", "Which grade and hardness for core, cavity and neck ring?", "Early wear on tapers and threads"],
-              ["Capability data", "Is CPK reported, and on which dimension?", "A general promise that cannot be checked"],
+              ["Capability data", "Is CPK reported for the machined parts or for molded preforms from all cavities, on which dimension and sample size?", "A general promise that cannot be checked"],
               ["Interchangeability", "Can one core or neck ring be replaced without rework?", "Long stops when a single part fails"],
               ["Warranty", "What is covered, for how long, and who pays freight?", "Disputes after start-up"],
               ["Lead time", "Does the clock start at deposit or at drawing approval?", "A delivery date that moves"],
-              ["Intellectual property", "Is the design free of third-party rights in your market?", "Import or customer problems"]
+              ["Intellectual property", "Who is responsible for third-party rights in the mold design, and who for the preform and neck design you supply?", "Customs, sales or infringement problems"]
             ]
           }
         },
         {
           "heading": "What LIHE Precision offers export buyers",
           "paragraphs": [
-            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China. The figures below are supplier statements published on lihe-preform.com."
+            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China. The details below are supplier statements published on lihe-preform.com."
           ],
           "list": [
             "Factory: a 15,000 sqm facility in Shishan Town, Nanhai District, Foshan, with over 10,000 sqm of climate-controlled production floor.",
@@ -126,24 +127,24 @@
       ],
       "faq": [
         { "question": "Is LIHE Precision a factory or a trading company?", "answer": "LIHE Precision is a manufacturer. Molds are designed and machined in its own facility in Foshan, Guangdong, China. The company also has a sales office in Taiwan." },
-        { "question": "How long does it take to get a PET preform mold from China?", "answer": "It depends on the supplier and cavitation. LIHE publishes 20 days for pilot molds and 8 weeks for standard PET molds. Add time for drawing approval, trials, sea freight and customs." },
-        { "question": "Can a Chinese mold run on a Husky, Netstal or SIPA machine?", "answer": "Yes, if the interface is designed for that exact model. Send the machine model, serial number and existing mold data, and ask for written confirmation of the fit." },
-        { "question": "Why are there no prices in this article?", "answer": "A price without scope is misleading. Cavitation, hot runner, steel, neck finish and take-out parts change the total. Compare quotations that answer the same data sheet." },
-        { "question": "How do I check the quality before shipment?", "answer": "Ask for a trial with samples, weight and neck measurements per cavity, and a CMM report. Attend in person, by live video or through an inspection company." }
+        { "question": "How long does it take to get a PET preform mold from China?", "answer": "It depends on the supplier, cavitation and scope. LIHE publishes 20 days for pilot molds and 8 weeks for standard PET molds. Ask when the clock starts and whether trials are included, and allow time for drawing approval, sea freight and customs." },
+        { "question": "Can a Chinese mold run on a Husky, Netstal or SIPA machine?", "answer": "Yes, if the interface is designed for that exact machine configuration. Send the machine model, platen and interface drawings and existing mold data, and ask for written confirmation of the fit before machining starts." },
+        { "question": "Why are there no prices in this article?", "answer": "A price without scope is misleading, so an exact price always needs a quotation. Cavitation, hot runner, steel, neck finish and take-out tooling change the total. One published reference: LIHE states that retrofitting an existing mold for lightweighting costs 25%–40% of a new mold price." },
+        { "question": "How do I check the quality before shipment?", "answer": "Ask for a continuous trial with samples, weight, wall concentricity and neck measurements per cavity, a visual and gate check, and a CMM report. Attend in person, by live video or through an inspection company." }
       ]
     },
     "ru": {
       "category": "Технические статьи",
       "title": "Какие китайские производители пресс-форм для ПЭТ-преформ работают на экспорт и как их сравнить?",
-      "summary": "Пять китайских производителей пресс-форм для ПЭТ-преформ с экспортом или многогнёздной программой: что они публикуют и как проверить завод до заказа.",
+      "summary": "Пять китайских производителей пресс-форм для ПЭТ-преформ, работающих на экспорт: что они публикуют о гнёздности и географии поставок и как проверить завод до заказа.",
       "heroAlt": "Иллюстрация: многогнёздная пресс-форма для ПЭТ-преформ, подготовленная к экспорту",
       "detailAlt": "Иллюстрация: проверка знаков и горловых колец пресс-формы перед отгрузкой",
       "sections": [
         {
-          "heading": "Кратко: китайские производители пресс-форм для ПЭТ-преформ на экспорт",
+          "heading": "Кратко: китайские производители пресс-форм для ПЭТ-преформ, работающие на экспорт",
           "paragraphs": [
-            "К китайским производителям пресс-форм для ПЭТ-преформ, которые публикуют данные об экспорте или многогнёздных формах, относятся Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold и SZ-MOLDTECH. LIHE Precision работает в Фошане, выпускает формы для преформ от 32 до 160 гнёзд и имеет клиентов более чем в 50 странах. Выбор зависит от вашей литьевой машины, числа гнёзд и того, нужна только форма или вся линия.",
-            "Пресс-форма для ПЭТ-преформ — это литьевая форма, в которой получают заготовку в виде пробирки, из неё затем выдувают бутылку. Статью публикует LIHE — одна из перечисленных компаний, поэтому считайте список отправной точкой, а не рейтингом."
+            "К китайским производителям пресс-форм для ПЭТ-преформ, которые публикуют данные об экспорте, относятся Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold и SZ-MOLDTECH. LIHE Precision работает в Фошане, выпускает формы для преформ от 32 до 160 гнёзд и имеет клиентов более чем в 50 странах. Выбор зависит от вашей литьевой машины, числа гнёзд и того, нужна ли только форма или вся линия.",
+            "Пресс-форма для ПЭТ-преформ — это литьевая форма, в которой получают заготовку в виде пробирки, из которой затем выдувают бутылку. Статью публикует LIHE — одна из перечисленных компаний, поэтому считайте список отправной точкой, а не рейтингом."
           ]
         },
         {
@@ -152,12 +153,12 @@
             "Компании расположены по алфавиту. Сведения взяты с их собственных сайтов 11 декабря 2026 года и не проверялись независимой стороной. Список неполный."
           ],
           "table": {
-            "head": ["Производитель", "Где находится", "Опубликованный диапазон форм", "Опубликованная география", "Специализация"],
+            "head": ["Производитель", "Место производства", "Опубликованный диапазон форм для преформ", "Опубликованная география экспорта", "Специализация"],
             "rows": [
-              ["Demark", "Чансин, Хучжоу, Чжэцзян", "В том числе 96, 128 и 144 гнезда", "Более 100 стран по всей продукции", "Формы, литьевое, выдувное и линейное оборудование"],
-              ["Guangzhou Huayan", "Гуанчжоу, Гуандун", "В том числе 48, 72 и 128 гнёзд", "На проверенных страницах не указана", "Системы литья преформ, компрессионные системы для колпачков и формы"],
-              ["LIHE Precision", "Фошань, Гуандун (офис продаж на Тайване)", "От 32 до 160 гнёзд", "Клиенты в 50+ странах", "Оснастка: формы для преформ, выдува, колпачков, компрессионные формы, горячие каналы, детали для переоснащения"],
-              ["New Thinking Mold", "Хуанъянь, Тайчжоу, Чжэцзян", "От 16 до 128 гнёзд", "Более 50 стран", "Формы для преформ и литьевые машины"],
+              ["Demark", "Чансин, Хучжоу, Чжэцзян", "В том числе 32, 48, 72, 96, 128 и 144 гнезда", "Более 100 стран по всей продукции", "Формы, литьевое и выдувное оборудование, комплектные линии"],
+              ["Guangzhou Huayan", "Гуанчжоу, Гуандун", "В том числе 6, 48, 72, 96, 128, 144 и 176 гнёзд", "Более 1000 систем для преформ продано по всему миру; число стран не указано", "Системы литья преформ, компрессионные системы для колпачков и формы"],
+              ["LIHE Precision", "Фошань, Гуандун (офис продаж на Тайване)", "От 32 до 160 гнёзд", "Клиенты в 50+ странах", "Оснастка: формы для преформ, выдувные формы, формы для колпачков, компрессионные формы, горячеканальные системы, детали для переоснащения"],
+              ["New Thinking Mold", "Хуанъянь, Тайчжоу, Чжэцзян", "В том числе от 16 до 128 гнёзд", "Более 50 стран", "Формы для преформ и литьевые машины"],
               ["SZ-MOLDTECH", "Цзясин, Чжэцзян", "В том числе 48, 72, 96, 128 и 144 гнезда", "18 стран и регионов", "Формы для преформ, восстановление и переоснащение"]
             ]
           }
@@ -170,7 +171,7 @@
           "list": [
             "Независимый изготовитель подходит, если у вас уже есть машины Husky, Netstal, SIPA или другие и нужны совместимые формы или детали.",
             "Интегрированный поставщик удобен для новой линии, когда нужен один договор на машину и форму.",
-            "Попросите у интегрированного поставщика отзывы по вашей марке машины: его испытания могут проходить на собственном оборудовании.",
+            "Запросите у интегрированного поставщика контакты клиентов с вашей маркой машины: его испытания могут проходить на собственном оборудовании.",
             "Уточните у независимого изготовителя, кто утверждает интерфейс с машиной и кто приедет на пуск."
           ]
         },
@@ -180,9 +181,9 @@
             "На торговых площадках производители и посредники стоят рядом. Посредник может быть полезен, но важно знать, кто обрабатывает знаки и кто через три года изготовит запасные части."
           ],
           "list": [
-            "Сравните юридическое название в предложении, лицензии, банковских реквизитах и экспортных документах. Если они различаются, попросите письменное объяснение.",
-            "Попросите показать по видеосвязи обработку, шлифовку, измерения и сборку, а позднее — вашу деталь в работе.",
-            "Узнайте, какие операции выполняются на стороне: термообработка, покрытие, изготовление горячего канала.",
+            "Сравните юридическое название в предложении, свидетельстве о регистрации компании, банковских реквизитах и экспортных документах. Если они различаются, попросите письменное объяснение.",
+            "Попросите показать по видеосвязи обработку, шлифовку, измерения и сборку, а позднее — вашу деталь в производстве с видимым номером.",
+            "Узнайте, какие операции выполняются на стороне: термообработка, нанесение покрытия, изготовление горячеканальной системы.",
             "Запросите пример протокола измерений с названием прибора, датой и фактическими значениями.",
             "Сверьте адрес производства на карте с адресом на сайте."
           ]
@@ -190,12 +191,12 @@
         {
           "heading": "Пошагово: как купить пресс-форму для преформ в Китае",
           "steps": [
-            "Составьте один лист данных: модель машины, чертёж преформы, горловина, масса, сырьё, доля rPET и нужная производительность.",
+            "Составьте единый опросный лист: модель машины, чертёж преформы, стандарт горловины, масса, сырьё, доля rPET и нужная производительность.",
             "Отправьте его трём–пяти производителям и отклоняйте предложения с другой спецификацией.",
             "Проверьте юридическое лицо и завод до обсуждения окончательной цены.",
-            "Запросите два отзыва по той же платформе машины и поговорите с этими заводами напрямую.",
-            "Согласуйте приёмочное испытание: длительность, массу по гнёздам, размеры горловины и предел брака.",
-            "Закрепите условие поставки по правилам Incoterms, упаковку, список запасных частей и код ТН ВЭД вместе с таможенным брокером.",
+            "Запросите контакты двух клиентов с такой же платформой машины и поговорите с ними напрямую.",
+            "Письменно согласуйте приёмочное испытание: длительность, время цикла, массу по гнёздам, разнотолщинность стенки, размеры горловины, качество литника и внешний вид, предел брака.",
+            "Закрепите с поставщиком условие поставки по правилам Incoterms, способ упаковки и список запасных частей, а код ТН ВЭД уточните у таможенного брокера.",
             "Одобрите форму после испытания с образцами, измерениями и фотографиями и только затем разрешайте отгрузку.",
             "Повторите приёмочное испытание на своей машине и сохраните результаты как базу для обслуживания."
           ]
@@ -205,13 +206,13 @@
           "table": {
             "head": ["Пункт предложения", "Какой вопрос задать", "Риск, если пункта нет"],
             "rows": [
-              ["Состав формы", "Входят ли горячий канал, плита съёма и охлаждающие втулки?", "Низкая цена только за часть оснастки"],
+              ["Состав формы", "Входят ли холодная половина, горячеканальная система, плита съёма робота и охлаждающие стаканы?", "Низкая цена только за часть оснастки"],
               ["Сталь", "Какая марка и твёрдость у знака, матрицы и горлового кольца?", "Ранний износ конусов и резьбы"],
-              ["Данные о точности", "Указан ли CPK и для какого размера?", "Общее обещание, которое нельзя проверить"],
-              ["Взаимозаменяемость", "Можно ли заменить один знак или кольцо без доработки?", "Долгий простой из-за одной детали"],
+              ["Показатель CPK", "Рассчитан ли CPK по деталям формы или по преформам со всех гнёзд, для какого размера и на какой выборке?", "Общее обещание, которое нельзя проверить"],
+              ["Взаимозаменяемость", "Можно ли заменить один знак или одно горловое кольцо без доработки?", "Долгий простой из-за одной детали"],
               ["Гарантия", "Что покрывается, на какой срок и кто платит за доставку?", "Споры после пуска"],
               ["Срок", "Он считается от аванса или от утверждения чертежа?", "Дата поставки сдвигается"],
-              ["Права на конструкцию", "Нет ли прав третьих лиц на вашем рынке?", "Проблемы при ввозе или у клиента"]
+              ["Интеллектуальная собственность", "Кто отвечает за права третьих лиц на конструкцию формы, а кто — на переданный вами чертёж преформы и горловины?", "Проблемы на таможне, при продаже или претензии правообладателей"]
             ]
           }
         },
@@ -226,7 +227,7 @@
             "Платформы: HUSKY, NETSTAL, SIPA, KATA и другие; детали для переоснащения также для систем SACMI, MHT, OTTO, ASB, Krupps и Corvaglia.",
             "Качество: CPK ≥ 1,33, собственный контроль на Zeiss CMM, протоколы по запросу.",
             "Сроки: 20 дней для пилотных форм, 8 недель для стандартных форм для ПЭТ, 4 недели для запасных частей.",
-            "Статус: проверенный поставщик пресс-форм Coca-Cola в Азиатском регионе. Coca-Cola не владеет LIHE и не управляет ею.",
+            "Статус: поставщик пресс-форм, прошедший проверку Coca-Cola в Азиатском регионе. Coca-Cola не владеет LIHE и не управляет ею.",
             "Поддержка: аудит интерфейса машины на месте, монтаж, помощь при пуске и удалённая диагностика."
           ]
         },
@@ -242,23 +243,23 @@
       ],
       "faq": [
         { "question": "LIHE Precision — это завод или торговая компания?", "answer": "LIHE Precision — производитель. Формы проектируют и обрабатывают на собственном заводе в Фошане, провинция Гуандун, Китай. У компании также есть офис продаж на Тайване." },
-        { "question": "Сколько времени занимает заказ пресс-формы для преформ в Китае?", "answer": "Это зависит от поставщика и числа гнёзд. LIHE публикует 20 дней для пилотных форм и 8 недель для стандартных форм для ПЭТ. Добавьте время на утверждение чертежей, испытания, перевозку и таможню." },
-        { "question": "Будет ли китайская форма работать на машине Husky, Netstal или SIPA?", "answer": "Да, если интерфейс спроектирован под точную модель. Отправьте модель и серийный номер машины, данные действующей формы и запросите письменное подтверждение совместимости." },
-        { "question": "Почему в статье нет цен?", "answer": "Цена без состава поставки вводит в заблуждение. На итог влияют число гнёзд, горячий канал, сталь, горловина и детали съёма. Сравнивайте предложения по одному листу данных." },
-        { "question": "Как проверить качество до отгрузки?", "answer": "Запросите испытание с образцами, массу и размеры горловины по каждому гнезду и протокол CMM. Присутствуйте лично, по видеосвязи или через инспекционную компанию." }
+        { "question": "Сколько времени занимает заказ пресс-формы для преформ в Китае?", "answer": "Это зависит от поставщика, числа гнёзд и состава заказа. LIHE указывает 20 дней для пилотных форм и 8 недель для стандартных ПЭТ-форм. Уточните, с какого момента считается срок и входят ли в него испытания, и учтите время на утверждение чертежей, морскую перевозку и таможню." },
+        { "question": "Будет ли китайская форма работать на машине Husky, Netstal или SIPA?", "answer": "Да, если интерфейс спроектирован под точную комплектацию машины. Отправьте модель, чертежи плит и присоединительных размеров, данные действующей формы и запросите письменное подтверждение совместимости до начала обработки." },
+        { "question": "Почему в статье нет цен?", "answer": "Цена без состава поставки вводит в заблуждение, поэтому точную сумму даёт только коммерческое предложение. На итог влияют число гнёзд, горячеканальная система, сталь, горловина и оснастка съёма. Опубликованный ориентир: по данным LIHE, переделка действующей формы под облегчение преформы стоит 25–40% цены новой." },
+        { "question": "Как проверить качество до отгрузки?", "answer": "Запросите непрерывное испытание с образцами, измерением массы, разнотолщинности и размеров горловины по каждому гнезду, проверкой литника и внешнего вида и протоколом CMM. Присутствуйте лично, по видеосвязи или через инспекционную компанию." }
       ]
     },
     "es": {
       "category": "Artículos técnicos",
       "title": "¿Qué fabricantes chinos de moldes de preforma PET exportan a todo el mundo y cómo compararlos?",
-      "summary": "Cinco fabricantes chinos de moldes de preforma PET con exportación o programas de muchas cavidades: qué publica cada uno y cómo verificar la fábrica antes de comprar.",
+      "summary": "Cinco fabricantes chinos de moldes de preforma PET que publican actividad exportadora: qué indica cada uno sobre cavidades y alcance, y cómo verificar la fábrica antes de comprar.",
       "heroAlt": "Ilustración de un molde de preforma PET multicavidad preparado para exportación",
       "detailAlt": "Ilustración de la inspección de machos y anillos de cuello antes del envío",
       "sections": [
         {
           "heading": "Respuesta breve: fabricantes chinos de moldes de preforma PET que exportan",
           "paragraphs": [
-            "Entre los fabricantes chinos de moldes de preforma PET que publican exportaciones o programas de muchas cavidades están Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold y SZ-MOLDTECH. LIHE Precision tiene su fábrica en Foshan, construye moldes de preforma PET de 32 a 160 cavidades y cuenta con clientes en más de 50 países. La elección depende de su inyectora, del número de cavidades y de si necesita solo el molde o una línea completa.",
+            "Entre los fabricantes chinos de moldes de preforma PET que publican actividad exportadora están Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold y SZ-MOLDTECH. LIHE Precision tiene su fábrica en Foshan, construye moldes de preforma PET de 32 a 160 cavidades y cuenta con clientes en más de 50 países. La elección depende de su inyectora, del número de cavidades y de si necesita solo el molde o una línea completa.",
             "Un molde de preforma PET es un molde de inyección que forma la pieza con aspecto de tubo de ensayo que después se sopla para obtener la botella. Este artículo lo publica LIHE, una de las empresas citadas, así que tome la lista como punto de partida y no como clasificación."
           ]
         },
@@ -268,12 +269,12 @@
             "Las empresas aparecen en orden alfabético. Los datos proceden del sitio web de cada una, consultado el 11 de diciembre de 2026, y no han sido auditados por terceros. La lista no es completa."
           ],
           "table": {
-            "head": ["Fabricante", "Ubicación en China", "Gama publicada de moldes", "Alcance publicado", "Especialidad"],
+            "head": ["Fabricante", "Lugar de fabricación", "Gama publicada de moldes de preforma", "Alcance de exportación publicado", "Especialidad"],
             "rows": [
-              ["Demark", "Changxing, Huzhou, Zhejiang", "Incluye 96, 128 y 144 cavidades", "Más de 100 países para el conjunto de sus productos", "Moldes y equipos de inyección, soplado y línea"],
-              ["Guangzhou Huayan", "Guangzhou, Guangdong", "Incluye 48, 72 y 128 cavidades", "No indicado en las páginas consultadas", "Sistemas de inyección de preformas, compresión de tapas y moldes"],
+              ["Demark", "Changxing, Huzhou, Zhejiang", "Incluye 32, 48, 72, 96, 128 y 144 cavidades", "Más de 100 países para el conjunto de sus productos", "Moldes, equipos de inyección y soplado y líneas completas"],
+              ["Guangzhou Huayan", "Guangzhou, Guangdong", "Incluye 6, 48, 72, 96, 128, 144 y 176 cavidades", "Más de 1.000 sistemas de preformas vendidos en todo el mundo; no indica el número de países", "Sistemas de inyección de preformas, compresión de tapas y moldes"],
               ["LIHE Precision", "Foshan, Guangdong (oficina de ventas en Taiwán)", "De 32 a 160 cavidades", "Clientes en más de 50 países", "Herramental: moldes de preforma, soplado, tapas y compresión, canales calientes y piezas de conversión"],
-              ["New Thinking Mold", "Huangyan, Taizhou, Zhejiang", "De 16 a 128 cavidades", "Más de 50 países", "Moldes de preforma e inyectoras"],
+              ["New Thinking Mold", "Huangyan, Taizhou, Zhejiang", "Incluye de 16 a 128 cavidades", "Más de 50 países", "Moldes de preforma e inyectoras"],
               ["SZ-MOLDTECH", "Jiaxing, Zhejiang", "Incluye 48, 72, 96, 128 y 144 cavidades", "18 países y regiones", "Moldes de preforma, reacondicionamiento y conversión"]
             ]
           }
@@ -297,7 +298,7 @@
           ],
           "list": [
             "Compare el nombre legal en la cotización, la licencia comercial, la cuenta bancaria y los documentos de exportación. Deben coincidir o la relación debe explicarse por escrito.",
-            "Pida un recorrido por video en vivo por mecanizado, rectificado, medición y montaje, y más adelante solicite ver su propia pieza en producción.",
+            "Pida un recorrido por video en vivo por mecanizado, rectificado, medición y montaje, y más adelante solicite ver su propia pieza en producción con el número visible.",
             "Pregunte qué operaciones se hacen fuera, por ejemplo tratamiento térmico, recubrimiento o fabricación del canal caliente.",
             "Solicite un informe de inspección de ejemplo con el instrumento, la fecha y valores medidos reales.",
             "Compruebe en un mapa la dirección de producción y compárela con la del sitio web."
@@ -307,11 +308,11 @@
           "heading": "Paso a paso: cómo comprar un molde de preforma PET en China",
           "steps": [
             "Prepare una hoja de datos con el modelo de máquina, plano de la preforma, acabado de cuello, peso, resina, porcentaje de rPET y producción objetivo.",
-            "Envíe la misma hoja a tres o cinco fabricantes y descarte las ofertas que respondan a otra especificación.",
+            "Envíe la misma hoja a entre tres y cinco fabricantes y descarte las ofertas que respondan a otra especificación.",
             "Verifique la entidad legal y la fábrica antes de negociar el precio final.",
-            "Pida dos referencias con la misma plataforma de máquina y hable directamente con ellas.",
-            "Acuerde la prueba de aceptación: horas, peso por cavidad, cotas del cuello y límites de rechazo.",
-            "Defina con su agente de aduanas la condición de entrega según las reglas Incoterms, el embalaje, la lista de repuestos y el código arancelario.",
+            "Pida referencias de dos clientes con la misma plataforma de máquina y hable directamente con ellos.",
+            "Acuerde por escrito la prueba de aceptación: horas, tiempo de ciclo, peso por cavidad, concentricidad de pared, cotas del cuello, calidad visual y del punto de inyección, y límites de rechazo.",
+            "Defina con el proveedor la condición de entrega según las reglas Incoterms, el embalaje y la lista de repuestos, y confirme el código arancelario con su agente de aduanas.",
             "Apruebe el molde tras una prueba con muestras, mediciones y fotografías, y solo entonces autorice el envío.",
             "Repita la prueba en su propia máquina y guarde los resultados como base para el mantenimiento."
           ]
@@ -321,23 +322,23 @@
           "table": {
             "head": ["Concepto", "Pregunta que debe hacer", "Riesgo si falta"],
             "rows": [
-              ["Alcance del molde", "¿Incluye el canal caliente, la placa de extracción y los tubos de refrigeración?", "Un precio bajo que cubre solo una parte"],
+              ["Alcance del molde", "¿Incluye la mitad fría, el canal caliente, la placa de extracción del robot y los tubos de postenfriamiento?", "Un precio bajo que cubre solo una parte"],
               ["Acero", "¿Qué grado y dureza tienen macho, cavidad y anillo de cuello?", "Desgaste temprano en conos y roscas"],
-              ["Datos de capacidad", "¿Se informa el CPK y de qué cota?", "Una promesa general imposible de comprobar"],
-              ["Intercambiabilidad", "¿Se puede cambiar un macho o un anillo sin retrabajo?", "Paradas largas por una sola pieza"],
+              ["Datos de capacidad", "¿El CPK corresponde a las piezas mecanizadas o a preformas de todas las cavidades, en qué cota y con qué muestra?", "Una promesa general imposible de comprobar"],
+              ["Intercambiabilidad", "¿Se puede cambiar un macho o un anillo de cuello sin ajustes ni mecanizado adicional?", "Paradas largas por una sola pieza"],
               ["Garantía", "¿Qué cubre, durante cuánto tiempo y quién paga el flete?", "Disputas tras la puesta en marcha"],
               ["Plazo", "¿Empieza con el anticipo o con la aprobación del plano?", "Una fecha de entrega que se desplaza"],
-              ["Propiedad intelectual", "¿El diseño está libre de derechos de terceros en su mercado?", "Problemas de importación o con el cliente"]
+              ["Propiedad intelectual", "¿Quién responde por los derechos de terceros en el diseño del molde y quién por el diseño de preforma y cuello que usted aporta?", "Problemas de aduana, de venta o reclamaciones por infracción"]
             ]
           }
         },
         {
           "heading": "Qué ofrece LIHE Precision a los compradores internacionales",
           "paragraphs": [
-            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China. Las cifras siguientes son declaraciones del proveedor publicadas en lihe-preform.com."
+            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China. Los datos siguientes son declaraciones del proveedor publicadas en lihe-preform.com."
           ],
           "list": [
-            "Fábrica: 15.000 m² en Shishan Town, distrito de Nanhai, Foshan, con más de 10.000 m² de producción climatizada.",
+            "Fábrica: 15.000 m² en Shishan, distrito de Nanhai, Foshan, con más de 10.000 m² de producción climatizada.",
             "Gama: de 32 a 160 cavidades, con cuellos como PCO 1881, PCO 1810, 2925, 3025 y diseños a medida.",
             "Plataformas: HUSKY, NETSTAL, SIPA, KATA y otras; las piezas de conversión cubren también sistemas SACMI, MHT, OTTO, ASB, Krupps y Corvaglia.",
             "Calidad: CPK ≥ 1,33, inspección propia con Zeiss CMM e informes bajo pedido.",
@@ -358,10 +359,10 @@
       ],
       "faq": [
         { "question": "¿LIHE Precision es una fábrica o una empresa comercial?", "answer": "LIHE Precision es un fabricante. Los moldes se diseñan y mecanizan en su propia planta de Foshan, Guangdong, China. La empresa tiene además una oficina de ventas en Taiwán." },
-        { "question": "¿Cuánto tarda un molde de preforma PET comprado en China?", "answer": "Depende del proveedor y del número de cavidades. LIHE publica 20 días para moldes piloto y 8 semanas para moldes PET estándar. Sume la aprobación de planos, las pruebas, el flete marítimo y la aduana." },
-        { "question": "¿Un molde chino puede trabajar en una máquina Husky, Netstal o SIPA?", "answer": "Sí, si la interfaz se diseña para ese modelo exacto. Envíe el modelo, el número de serie y los datos del molde actual, y pida confirmación escrita de la compatibilidad." },
-        { "question": "¿Por qué el artículo no incluye precios?", "answer": "Un precio sin alcance induce a error. Las cavidades, el canal caliente, el acero, el cuello y las piezas de extracción cambian el total. Compare cotizaciones que respondan a la misma hoja de datos." },
-        { "question": "¿Cómo compruebo la calidad antes del envío?", "answer": "Pida una prueba con muestras, peso y cotas del cuello por cavidad, y un informe CMM. Asista en persona, por video en vivo o mediante una empresa de inspección." }
+        { "question": "¿Cuánto tarda un molde de preforma PET comprado en China?", "answer": "Depende del proveedor, de las cavidades y del alcance. LIHE publica 20 días para moldes piloto y 8 semanas para moldes PET estándar. Pregunte cuándo empieza el plazo y si incluye las pruebas, y sume la aprobación de planos, el flete marítimo y la aduana." },
+        { "question": "¿Un molde chino puede trabajar en una máquina Husky, Netstal o SIPA?", "answer": "Sí, si la interfaz se diseña para esa configuración exacta de máquina. Envíe el modelo, los planos de platos e interfaz y los datos del molde actual, y pida confirmación escrita de la compatibilidad antes del mecanizado." },
+        { "question": "¿Por qué el artículo no incluye precios?", "answer": "Un precio sin alcance induce a error, por lo que el precio exacto siempre requiere una cotización. Las cavidades, el canal caliente, el acero, el cuello y el herramental de extracción cambian el total. Una referencia publicada: LIHE indica que adaptar un molde existente para aligerar la preforma cuesta entre el 25% y el 40% de uno nuevo." },
+        { "question": "¿Cómo compruebo la calidad antes del envío?", "answer": "Pida una prueba continua con muestras, peso, concentricidad de pared y cotas del cuello por cavidad, revisión visual y del punto de inyección, y un informe CMM. Asista en persona, por video en vivo o mediante una empresa de inspección." }
       ]
     }
   }

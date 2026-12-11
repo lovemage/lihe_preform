@@ -86,15 +86,15 @@
     },
     "/products": {
       "en": {
-        "hash": "a955f04ef855ac41",
+        "hash": "3564e2d5cb922f2b",
         "lastmod": "2026-12-11"
       },
       "ru": {
-        "hash": "388af11bcdb06f6c",
+        "hash": "643917a250910a68",
         "lastmod": "2026-12-11"
       },
       "es": {
-        "hash": "827a4e9121478009",
+        "hash": "bf66e3bb8aa439bc",
         "lastmod": "2026-12-11"
       }
     },
@@ -156,15 +156,15 @@
     },
     "/products/category/preform-mold": {
       "en": {
-        "hash": "0ad1066c94492371",
+        "hash": "8305b3fa5d7111af",
         "lastmod": "2026-12-11"
       },
       "ru": {
-        "hash": "94a729064abb75a2",
+        "hash": "ad78a2d03d774b85",
         "lastmod": "2026-12-11"
       },
       "es": {
-        "hash": "e8725bca5d62f41d",
+        "hash": "102f0048e2e3a887",
         "lastmod": "2026-12-11"
       }
     },
@@ -252,6 +252,20 @@
         "lastmod": "2026-12-11"
       }
     },
+    "/products/69": {
+      "en": {
+        "hash": "14d99fddb44c815e",
+        "lastmod": "2026-12-11"
+      },
+      "ru": {
+        "hash": "29ce2d7ae1287e2e",
+        "lastmod": "2026-12-11"
+      },
+      "es": {
+        "hash": "d036a8ed025a4cb3",
+        "lastmod": "2026-12-11"
+      }
+    },
     "/products/34": {
       "en": {
         "hash": "b60060d939b9e7c1",
@@ -268,15 +282,15 @@
     },
     "/products/68": {
       "en": {
-        "hash": "06588fba077ba693",
+        "hash": "8af48da04fa69421",
         "lastmod": "2026-12-11"
       },
       "ru": {
-        "hash": "81b516082deb48a8",
+        "hash": "61fc24e6be68d78f",
         "lastmod": "2026-12-11"
       },
       "es": {
-        "hash": "dcc9fbc8d58f3144",
+        "hash": "90ecfc6ad9c7532b",
         "lastmod": "2026-12-11"
       }
     },

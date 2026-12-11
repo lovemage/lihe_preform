@@ -190,3 +190,111 @@ a.categoryBadge {
   font-size: 0.875rem;
   color: var(--color-gray-600);
 }
+
+/* Project pages: a portrait production video replaces the image gallery. */
+.video {
+  margin: 0;
+}
+
+.video video {
+  display: block;
+  width: 100%;
+  height: min(72vh, 680px);
+  background: var(--color-primary-dark);
+  object-fit: contain;
+}
+
+.video video:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.video figcaption,
+.photoGrid figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-gray-600);
+}
+
+.features,
+.photos {
+  margin-top: var(--space-4xl);
+}
+
+.sectionTitle {
+  margin-bottom: var(--space-lg);
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-wrap: balance;
+}
+
+.featureGroups {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: var(--space-2xl) var(--space-3xl);
+}
+
+/* Hot runner and pre-production share the narrow column; the longer cold half list fills the wide one. */
+.featureGroup:nth-child(2) {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.featureGroup h3 {
+  margin-bottom: var(--space-md);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-gray-300);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-gray-900);
+}
+
+.trademarkNote {
+  max-width: 75ch;
+  margin-top: var(--space-xl);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-gray-600);
+}
+
+.photosIntro {
+  max-width: 70ch;
+  margin-bottom: var(--space-xl);
+  line-height: 1.7;
+  color: var(--color-gray-700);
+}
+
+.photoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.photoGrid figure {
+  margin: 0;
+}
+
+.photoGrid img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .video video {
+    height: min(70vh, 600px);
+  }
+
+  .featureGroups,
+  .photoGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .featureGroup:nth-child(2) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}

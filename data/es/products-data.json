@@ -47,6 +47,107 @@
       }
     },
     {
+      "id": 69,
+      "name": "Molde de preforma PET de 32 cavidades para Husky HyPET 400",
+      "category": "Molde de preforma",
+      "detail_url": "",
+      "description": "Molde completo de preforma PET de 32 cavidades fabricado por LIHE Precision para un cliente de Estados Unidos. Trabaja en una Husky HyPET 400, produce una preforma de 28 g con cuello de 55 mm y se suministró con sistema de canal caliente, conjunto EOAT y enfriamiento CoolPik.",
+      "images": [
+        {
+          "src": "/images/products/hypet400-32-cavity-open.webp",
+          "alt": "Molde de preforma LIHE de 32 cavidades abierto en la máquina mientras entra la placa de extracción"
+        }
+      ],
+      "thumbnail": {
+        "src": "/images/products/hypet400-32-cavity-thumb.webp",
+        "alt": "Molde de preforma LIHE de 32 cavidades abierto en la máquina mientras entra la placa de extracción"
+      },
+      "specifications": [
+        {
+          "label": "Máquina de inyección",
+          "value": "Husky HyPET 400"
+        },
+        {
+          "label": "Número de cavidades",
+          "value": "32 cavidades"
+        },
+        {
+          "label": "Cuello",
+          "value": "55 mm"
+        },
+        {
+          "label": "Peso de la preforma",
+          "value": "28 g"
+        },
+        {
+          "label": "Tiempo de ciclo",
+          "value": "11 segundos (especificación del proyecto)"
+        },
+        {
+          "label": "Alcance del suministro",
+          "value": "Molde completo con sistema de canal caliente, conjunto EOAT y CoolPik"
+        },
+        {
+          "label": "Tiempo de fabricación",
+          "value": "55 días"
+        }
+      ],
+      "features": [
+        {
+          "title": "Canal caliente",
+          "items": [
+            "Diseño tipo Ultra con tres placas",
+            "100% compatible con moldes y piezas estándar de Husky",
+            "Sin fugas y sin polvo",
+            "Garantía de 3 años en las placas"
+          ]
+        },
+        {
+          "title": "Mitad fría",
+          "items": [
+            "CPK de 1,33 o superior garantizado en las dimensiones de las piezas y la calidad de la preforma",
+            "Garantía de 8 millones de ciclos",
+            "Herramental de larga vida que facilita un alto porcentaje de rPET",
+            "Paquete de operación sin grasa: ningún punto del molde la necesita, los conjuntos no se sobrecomprimen por suciedad o grasa y el mantenimiento preventivo es más rápido",
+            "Sin insertos de grafito: admite limpieza con hielo seco y el molde se mantiene limpio"
+          ]
+        },
+        {
+          "title": "Antes de la producción en serie",
+          "items": [
+            "Molde piloto de preforma y prueba de molde de soplado sin costo"
+          ]
+        }
+      ],
+      "video": {
+        "src": "/videos/husky-hypet-400-32-cavity-preform-mold.mp4",
+        "poster": "/images/products/hypet400-32-cavity-open.webp",
+        "width": 544,
+        "height": 960,
+        "duration": "PT37S",
+        "uploadDate": "2026-12-11",
+        "caption": "El molde de 32 cavidades en marcha: se abre, la placa de extracción recoge las preformas y se cierra. Video sin sonido."
+      },
+      "photos": {
+        "title": "Otro molde de preforma LIHE en el taller",
+        "intro": "Estas fotos muestran otro proyecto: un molde de preforma de 48 cavidades de la misma producción de LIHE.",
+        "items": [
+          {
+            "src": "/images/products/hypet400-coldhalf-48.webp",
+            "caption": "Lado de machos con cuatro filas de 12 machos y anillos de cuello"
+          },
+          {
+            "src": "/images/products/hypet400-rear-48.webp",
+            "caption": "Placa trasera de la mitad del molde"
+          },
+          {
+            "src": "/images/products/hypet400-eoat-48.webp",
+            "caption": "Placa de extracción con tubos de refrigeración"
+          }
+        ]
+      }
+    },
+    {
       "id": 34,
       "name": "Servicio de conversión de herramental",
       "category": "Molde de preforma",

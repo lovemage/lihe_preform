@@ -6618,12 +6618,12 @@
           "list": [
             "Fine solid contaminants that pass filtration can scratch polished cores and cavities.",
             "Volatile deposits collect in vents and on neck ring faces, so vents need cleaning more often.",
-            "Preforms that stick to the core or gate insert cause ejection marks and interrupted cycles.",
+            "Preforms that stick to the core show drag lines or ejection marks; sticking at the gate insert can stretch the gate area and stop the cycle.",
             "Untreated cooling water attacks channels and sealing faces, whatever resin is running."
           ]
         },
         {
-          "heading": "Coated core, cavity, neck ring and gate insert: what each treatment is for",
+          "heading": "Coated core, cavity, core ring, neck rings and gate insert: what each treatment is for",
           "paragraphs": [
             "Each stack part wears in a different place, so the treatment is chosen per part and not for the whole mold at once. The table lists the purpose LIHE publishes for each coated part and the sign that tells a plant to look at it."
           ],
@@ -6661,7 +6661,7 @@
               ],
               [
                 "Gate insert",
-                "Better release, longer gate vestige life, protection against corrosive water effects",
+                "Better release, longer gate life with a consistent vestige, protection against corrosive water effects",
                 "Long or uneven gate vestige",
                 "Nozzle seat, gate diameter and water side"
               ]
@@ -6685,7 +6685,7 @@
                 "Nitriding",
                 "Nitrogen diffuses into the steel and hardens the surface",
                 "Wear on tapers and sliding faces",
-                "Steel grade and any later repolishing"
+                "Steel grade, because nitriding can lower the corrosion resistance of stainless mold steel, and any later repolishing"
               ],
               [
                 "PVD hard coating",
@@ -6700,10 +6700,10 @@
                 "Operating temperature and cleaning method"
               ],
               [
-                "Nickel or chromium plating",
-                "A metallic layer is deposited on the surface",
-                "Corrosion protection, including water-side faces",
-                "Edge build-up and how the layer is stripped"
+                "Electroless nickel or hard chromium plating",
+                "Nickel is deposited chemically in an even layer; chromium is deposited with electric current",
+                "Corrosion protection; electroless nickel can also cover cooling grooves",
+                "Edge build-up with electroplated chromium, adhesion and how the layer is stripped"
               ]
             ]
           }
@@ -6712,7 +6712,7 @@
           "heading": "Coat, recoat or replace the preform mold part?",
           "list": [
             "Coat a new part when the line is already planned for a high rPET share. The part is machined with the layer in mind, so the finished size stays in tolerance.",
-            "Recoat a used part only if its geometry is still correct. A thin-film coating is typically only a few micrometres thick and cannot rebuild a worn taper or a damaged gate.",
+            "Recoat a used part only if its geometry is still correct. A thin-film coating is typically only a few micrometers thick and cannot rebuild a worn taper or a damaged gate.",
             "Replace the part when measurement shows wear beyond the drawing tolerance. LIHE makes replacement parts from existing Husky, SACMI or Otto parts, with a published lead time of 4 weeks.",
             "Leave the part uncoated when the real cause is elsewhere, for example blocked vents, poor drying or a cold hot runner zone."
           ]
@@ -6724,7 +6724,7 @@
             "List rejects and cleaning stops by cavity number for a period that represents normal production.",
             "Remove one complete stack from a good cavity and one from a poor cavity, then measure both.",
             "Mark the problem on each part: filling, release, taper wear, vent deposits, gate vestige or corrosion.",
-            "Send drawings or sample parts, the photos and the machine model, and state which surfaces must stay uncoated.",
+            "Send sample parts or your own preform and interface drawings, photos of the worn areas, the machine and mold model and the steel grade if known, and state which surfaces must stay uncoated.",
             "Ask the supplier to confirm the treatment, the finished dimensions after coating and the cleaning instructions in writing.",
             "Fit the coated parts in a few cavities first and compare them with uncoated cavities in the same mold.",
             "Extend the treatment to the full mold only after the comparison shows a clear benefit."
@@ -6737,23 +6737,23 @@
             "Do not repolish a coated surface without asking the supplier, because polishing can cut through the layer.",
             "Keep cooling water filtered and treated. A treated surface slows corrosion but does not replace water treatment.",
             "Log shots, rPET share and cleaning dates per stack, so recoating is planned from data and not from a breakdown.",
-            "Keep one spare set of neck rings and gate inserts ready, because these parts usually leave the mold first."
+            "Keep one spare set of neck rings and gate inserts ready, because these parts often need replacement or refurbishment first."
           ]
         },
         {
           "heading": "What a mold coating cannot solve in recycled PET production",
           "paragraphs": [
-            "Coatings protect tooling. They do not change the resin, the dryer or the legal status of the package. Food-contact approval belongs to the recycling process and the finished material: in the European Union it is covered by Regulation (EU) 2022/1616, and in the United States the FDA reviews proposed uses of recycled plastic case by case."
+            "Coatings protect tooling. They do not change the resin, the dryer or the legal status of the package. Food-contact compliance belongs to the recycling process and the finished material: in the European Union it is covered by Regulation (EU) 2022/1616, and in the United States the FDA considers proposed uses of recycled plastic case by case and issues informal advice."
           ],
           "list": [
             "Black specks normally come from contamination or degraded melt, so check filtration and the hot runner first.",
             "Yellowing and high acetaldehyde point to heat history and residence time.",
-            "Haze points to drying or cooling, not to the steel surface.",
+            "Haze inside the wall points to cooling, melt temperature or contamination. Dull patches on the surface can still come from worn polish, deposits or condensation on the mold steel.",
             "Weight variation between lots points to changing intrinsic viscosity."
           ]
         },
         {
-          "heading": "How LIHE supplies rPET-ready coated preform parts",
+          "heading": "How LIHE supplies rPET-ready coated preform mold parts",
           "list": [
             "Treated parts cover the core, cavity, core ring, neck rings and gate insert.",
             "The parts can be ordered for PET preform molds from 32 to 160 cavities or as replacement parts for an existing mold.",
@@ -6773,8 +6773,8 @@
           "answer": "Start with the parts that cause the most stops. Neck rings and gate inserts are common first candidates because they carry vents, tapers and the gate. Confirm this with reject data by cavity."
         },
         {
-          "question": "Can LIHE coat parts for a mold made by another supplier?",
-          "answer": "LIHE makes replacement parts from existing Husky, SACMI and Otto parts. Send sample parts or drawings, and LIHE will confirm whether the treated version is possible for that mold."
+          "question": "Can LIHE supply coated replacement parts for a mold made by another supplier?",
+          "answer": "LIHE makes new replacement parts that match existing Husky, SACMI and Otto parts. Send sample parts or your own preform and interface drawings, not confidential drawings from the original maker, and LIHE will confirm whether the treated version is possible for that mold."
         },
         {
           "question": "Does a coating change the size of the preform?",
@@ -6803,8 +6803,8 @@
           "url": "https://en.wikipedia.org/wiki/Diamond-like_carbon"
         },
         {
-          "label": "Wikipedia — Pitting corrosion",
-          "url": "https://en.wikipedia.org/wiki/Pitting_corrosion"
+          "label": "Wikipedia — Electroless nickel-phosphorus plating",
+          "url": "https://en.wikipedia.org/wiki/Electroless_nickel-phosphorus_plating"
         },
         {
           "label": "EUR-Lex — Commission Regulation (EU) 2022/1616 on recycled plastic food-contact materials",
@@ -6813,6 +6813,215 @@
         {
           "label": "U.S. FDA — Recycled Plastics in Food Packaging",
           "url": "https://www.fda.gov/food/packaging-food-contact-substances-fcs/recycled-plastics-food-packaging"
+        }
+      ]
+    },
+    "product-69": {
+      "key": "product-69",
+      "updated": "2026-12-11",
+      "heading": "Planning a 32-cavity PET preform mold for a Husky HyPET 400: output, scope, maintenance and data to send",
+      "intro": "A 32-cavity PET preform mold is an injection mold that forms 32 preforms in every machine cycle. This guide uses the LIHE project above, a 28 g preform with a 55 mm neck on a Husky HyPET 400, to show how to read a mold specification, what belongs in a complete scope and which data a plant needs for a similar request. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China.",
+      "sections": [
+        {
+          "heading": "What the project numbers mean for preform output",
+          "paragraphs": [
+            "The values below are calculated from the project specification. They are theoretical figures before rejects, color changes and planned stops, so use them for a first capacity check and not as a production guarantee."
+          ],
+          "table": {
+            "head": [
+              "Value",
+              "Calculation",
+              "Result"
+            ],
+            "rows": [
+              [
+                "Cycles per hour",
+                "3,600 seconds ÷ 11 seconds",
+                "About 327 cycles"
+              ],
+              [
+                "Preforms per hour",
+                "327 cycles × 32 cavities",
+                "About 10,470 preforms"
+              ],
+              [
+                "PET per shot",
+                "32 preforms × 28 g",
+                "896 g"
+              ],
+              [
+                "PET per hour",
+                "896 g × 327 cycles",
+                "About 293 kg"
+              ]
+            ]
+          },
+          "list": [
+            "Compare the hourly PET demand with the plasticizing and dryer capacity of your line.",
+            "Recalculate with your own cycle time, because wall thickness and cooling decide it.",
+            "Check that the blow molder can use the hourly preform quantity."
+          ]
+        },
+        {
+          "heading": "What belongs in a complete preform mold scope",
+          "paragraphs": [
+            "This project was supplied as one complete set. When you compare offers, check that every row below is either included or clearly excluded."
+          ],
+          "table": {
+            "head": [
+              "Part of the scope",
+              "Function",
+              "Question for the supplier"
+            ],
+            "rows": [
+              [
+                "Cold half",
+                "Holds cores, cavities, neck rings and gate inserts",
+                "Which stack parts are interchangeable between cavities?"
+              ],
+              [
+                "Hot runner system",
+                "Keeps the PET molten and feeds each gate",
+                "Which nozzle, heater and valve pin spares are included?"
+              ],
+              [
+                "EOAT assembly",
+                "End-of-arm tooling: the robot plate that takes the preforms out",
+                "Is it built for the same pitch and preform length?"
+              ],
+              [
+                "CoolPik post-mold cooling",
+                "Cools the preforms from the inside after they leave the mold",
+                "Is it matched to the preform drawing and the machine?"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Why a 55 mm neck needs its own review",
+          "list": [
+            "The neck is formed by neck rings and the upper part of the core, so a wide neck changes the whole stack and not only one part.",
+            "A wider neck needs more space between cavities, which limits how many cavities fit on the same platen.",
+            "Neck cooling has to be checked early, because thick areas stay hot the longest.",
+            "Closure, capper and handling parts must be approved for the same neck drawing.",
+            "Send the full neck drawing. The diameter alone does not define the thread or the sealing surface."
+          ]
+        },
+        {
+          "heading": "Grease-free operation and dry-ice cleaning explained",
+          "paragraphs": [
+            "Grease on tapers and guide parts collects dust and PET residue. The layer can press the stack parts more than intended and has to be removed during maintenance. The mold in this project uses a grease-free operation package and has no graphite inlays."
+          ],
+          "list": [
+            "No grease on the complete mold means there is less dirt to remove before parts are checked.",
+            "Without graphite inlays, dry-ice blasting can be used as a cleaning method.",
+            "Dry-ice blasting uses solid carbon dioxide particles that turn into gas, so no blasting medium stays in the mold.",
+            "Operators still need ventilation, protective equipment and a written cleaning procedure.",
+            "Follow the maintenance instructions supplied with your own mold, because other molds may need lubrication."
+          ]
+        },
+        {
+          "heading": "32 cavities or a higher cavitation?",
+          "table": {
+            "head": [
+              "Question",
+              "32 cavities fits when",
+              "A higher cavitation fits when"
+            ],
+            "rows": [
+              [
+                "Annual volume",
+                "Demand is moderate or split over several preforms",
+                "One preform runs for most of the year"
+              ],
+              [
+                "Neck size",
+                "The neck is wide and needs a large pitch",
+                "The neck is small, for example a 28 mm finish"
+              ],
+              [
+                "Product changes",
+                "The line changes products often",
+                "Changes are rare"
+              ],
+              [
+                "Spare parts",
+                "A smaller spare set is preferred",
+                "The plant can stock parts for many stacks"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Step by step: request a similar preform mold",
+          "steps": [
+            "Send the machine model, year, serial number and the platen or interface drawing.",
+            "Add the preform drawing with weight, length, wall thickness and the complete neck drawing.",
+            "State the resin grade, the planned rPET share and the color.",
+            "Give the required output per hour or per year and the cycle time you expect.",
+            "List the scope you need: cold half, hot runner, EOAT, post-mold cooling, spare parts and start-up.",
+            "Ask for a pilot mold to test the preform and the blown bottle before the production mold is built.",
+            "Agree the acceptance test with cycle time, weight per cavity, neck dimensions and reject limits.",
+            "Confirm the manufacturing time, the delivery term and all warranty conditions in the quotation."
+          ]
+        },
+        {
+          "heading": "How the project compares with LIHE's standard range",
+          "list": [
+            "LIHE builds PET preform molds from 32 to 160 cavities, so this mold is at the lower end of the range.",
+            "The published lead time for standard PET molds is 8 weeks. This project was manufactured in 55 days.",
+            "Pilot molds have a published lead time of 20 days.",
+            "Parts are measured in the in-house Zeiss CMM lab, and inspection reports are supplied on request.",
+            "After delivery, LIHE offers installation and start-up support, remote troubleshooting and spare parts."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is the 11-second cycle valid for every 28 g preform?",
+          "answer": "No. It is the specification of this project. Cycle time depends on wall thickness, neck, resin, cooling water and machine condition, and it has to be confirmed in a trial of your own preform."
+        },
+        {
+          "question": "Can this mold design run on another Husky machine?",
+          "answer": "The design was made for a HyPET 400. For another model, LIHE checks the machine and interface data first and confirms the fit in writing."
+        },
+        {
+          "question": "What does the 55-day period include?",
+          "answer": "It is the manufacturing time of this project. Ask in your quotation whether drawing approval, trials, shipping and customs are included or added."
+        },
+        {
+          "question": "Do the workshop photos show the 32-cavity mold?",
+          "answer": "No. The video shows the 32-cavity mold. The three workshop photos show another LIHE preform mold with 48 cavities."
+        },
+        {
+          "question": "Is the pilot mold test free for every order?",
+          "answer": "LIHE offers a free pilot test for the preform and blow mold. Confirm the conditions for your project in the quotation."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Husky — HyPET 6e preform injection molding system",
+          "url": "https://www.husky.co/en/solutions/systems/hypet6e-preform-injection-molding-machine/"
+        },
+        {
+          "label": "Wikipedia — Hot runner",
+          "url": "https://en.wikipedia.org/wiki/Hot_runner"
+        },
+        {
+          "label": "Wikipedia — Dry-ice blasting",
+          "url": "https://en.wikipedia.org/wiki/Dry-ice_blasting"
+        },
+        {
+          "label": "Wikipedia — Robot end effector",
+          "url": "https://en.wikipedia.org/wiki/Robot_end_effector"
+        },
+        {
+          "label": "Wikipedia — Process capability index",
+          "url": "https://en.wikipedia.org/wiki/Process_capability_index"
+        },
+        {
+          "label": "Wikipedia — Blow molding (injection stretch blow molding)",
+          "url": "https://en.wikipedia.org/wiki/Blow_molding"
         }
       ]
     }

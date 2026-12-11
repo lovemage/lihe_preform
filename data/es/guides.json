@@ -6613,17 +6613,17 @@
         {
           "heading": "Por qué el rPET exige más a la superficie del molde que el PET virgen",
           "paragraphs": [
-            "El PET reciclado pasa por recogida, lavado y al menos un ciclo de fusión adicional antes de llegar a la inyectora. Por eso la resina puede variar más entre lotes, y el molde es el primero en notarlo. Un recubrimiento no corrige una resina deficiente. Da más resistencia al acero mientras el proceso se mantiene bajo control."
+            "El PET reciclado pasa por la recolección, el lavado y al menos un ciclo de fusión adicional antes de llegar a la inyectora. Por eso la resina puede variar más entre lotes, y el molde es el primero en notarlo. Un recubrimiento no corrige una resina deficiente. Da más resistencia al acero mientras el proceso se mantiene bajo control."
           ],
           "list": [
             "Los contaminantes sólidos finos que atraviesan el filtro pueden rayar machos y cavidades pulidos.",
-            "Los depósitos volátiles se acumulan en los venteos y en las caras de los anillos de cuello, que requieren limpieza más frecuente.",
-            "Las preformas que se adhieren al macho o al inserto de inyección muestran marcas de extracción e interrumpen el ciclo.",
+            "Los depósitos de compuestos volátiles se acumulan en los venteos y en las caras de los anillos de cuello, por lo que los venteos requieren limpieza más frecuente.",
+            "Las preformas adheridas al macho muestran rayas o marcas de extracción; la adherencia en el inserto de inyección puede estirar el punto de inyección y detener el ciclo.",
             "El agua de refrigeración sin tratar ataca los canales y las caras de sellado con cualquier resina."
           ]
         },
         {
-          "heading": "Macho, cavidad, anillo de cuello e inserto de inyección: para qué sirve cada tratamiento",
+          "heading": "Macho, cavidad, anillo del macho, anillos de cuello e inserto de inyección: para qué sirve cada tratamiento",
           "paragraphs": [
             "Cada pieza del conjunto se desgasta en un punto distinto, así que el tratamiento se elige por pieza y no para todo el molde a la vez. La tabla indica la finalidad que LIHE publica para cada pieza recubierta y la señal que avisa a la planta."
           ],
@@ -6661,9 +6661,9 @@
               ],
               [
                 "Inserto de inyección",
-                "Mejor desmoldeo, mayor vida del punto de inyección y protección contra los efectos corrosivos del agua",
+                "Mejor desmoldeo, mayor vida del punto de inyección con un vestigio estable y protección contra los efectos corrosivos del agua",
                 "Vestigio de inyección largo o irregular",
-                "Asiento de la boquilla, diámetro de entrada y lado del agua"
+                "Asiento de la boquilla, diámetro del punto de inyección y lado de refrigeración"
               ]
             ]
           }
@@ -6678,18 +6678,18 @@
               "Familia de tratamiento",
               "Cómo funciona",
               "Motivo habitual de uso",
-              "Punto que revisar"
+              "Qué revisar"
             ],
             "rows": [
               [
                 "Nitruración",
                 "El nitrógeno se difunde en el acero y endurece la superficie",
                 "Desgaste en conos y caras deslizantes",
-                "Grado del acero y repulido posterior"
+                "Grado del acero, porque la nitruración puede reducir la resistencia a la corrosión del acero inoxidable, y posible repulido posterior"
               ],
               [
                 "Recubrimiento duro PVD",
-                "Una película delgada y dura se deposita en vacío",
+                "Se deposita al vacío una película delgada y dura",
                 "Desgaste y desmoldeo en superficies de moldeo",
                 "Espesor de la película frente a la tolerancia"
               ],
@@ -6700,10 +6700,10 @@
                 "Temperatura de trabajo y método de limpieza"
               ],
               [
-                "Niquelado o cromado",
-                "Se deposita una capa metálica sobre la superficie",
-                "Protección contra la corrosión, también en el lado del agua",
-                "Acumulación en los bordes y forma de retirar la capa"
+                "Niquelado químico o cromado duro",
+                "El níquel se deposita por vía química en una capa uniforme; el cromo, con corriente eléctrica",
+                "Protección contra la corrosión; el niquelado químico también cubre ranuras de refrigeración",
+                "Acumulación en los bordes con cromado electrolítico, adherencia y forma de retirar la capa"
               ]
             ]
           }
@@ -6712,7 +6712,7 @@
           "heading": "¿Recubrir, renovar el recubrimiento o reemplazar la pieza del molde?",
           "list": [
             "Recubra una pieza nueva cuando la línea ya está prevista para un alto porcentaje de rPET. La pieza se mecaniza teniendo en cuenta la capa y la medida final queda dentro de tolerancia.",
-            "Renueve el recubrimiento de una pieza usada solo si su geometría sigue siendo correcta. Una capa de película delgada suele medir solo unos pocos micrómetros y no puede reconstruir un cono gastado ni una entrada dañada.",
+            "Renueve el recubrimiento de una pieza usada solo si su geometría sigue siendo correcta. Un recubrimiento de película delgada suele medir solo unos pocos micrómetros y no puede reconstruir un cono desgastado ni un punto de inyección dañado.",
             "Reemplace la pieza cuando la medición muestre un desgaste fuera de la tolerancia del plano. LIHE fabrica piezas de reemplazo a partir de piezas Husky, SACMI u Otto existentes, con un plazo publicado de 4 semanas.",
             "Deje la pieza sin recubrir cuando la causa real sea otra, por ejemplo venteos obstruidos, un secado deficiente o una zona fría del canal caliente."
           ]
@@ -6724,7 +6724,7 @@
             "Anote los rechazos y las paradas de limpieza por número de cavidad durante un periodo de producción normal.",
             "Desmonte un conjunto completo de una cavidad buena y otro de una cavidad problemática y mida ambos.",
             "Marque el problema en cada pieza: llenado, desmoldeo, desgaste del cono, depósitos, vestigio de inyección o corrosión.",
-            "Envíe planos o piezas de muestra, fotografías y el modelo de máquina, e indique qué superficies deben quedar sin recubrir.",
+            "Envíe piezas de muestra o sus propios planos de preforma e interfaz, fotografías de las zonas gastadas, el modelo de máquina y de molde y el grado del acero si lo conoce, e indique qué superficies deben quedar sin recubrir.",
             "Pida confirmación por escrito del tratamiento, las medidas finales tras el recubrimiento y las instrucciones de limpieza.",
             "Monte primero las piezas recubiertas en unas pocas cavidades y compárelas con cavidades sin recubrir del mismo molde.",
             "Amplíe el tratamiento a todo el molde solo cuando la comparación muestre una ventaja clara."
@@ -6743,21 +6743,21 @@
         {
           "heading": "Qué no puede resolver un recubrimiento en la producción con PET reciclado",
           "paragraphs": [
-            "El recubrimiento protege el herramental. No cambia la resina, el secador ni la situación legal del envase. La aptitud para contacto con alimentos corresponde al proceso de reciclado y al material final: en la Unión Europea la regula el Reglamento (UE) 2022/1616 y en Estados Unidos la FDA revisa caso por caso los usos propuestos de plástico reciclado."
+            "El recubrimiento protege el herramental. No cambia la resina, el secador ni la situación legal del envase. La aptitud para contacto con alimentos corresponde al proceso de reciclado y al material final: en la Unión Europea la regula el Reglamento (UE) 2022/1616 y en Estados Unidos la FDA revisa caso por caso los usos propuestos de plástico reciclado y emite una opinión informal."
           ],
           "list": [
             "Los puntos negros suelen venir de contaminación o material degradado: revise primero la filtración y el canal caliente.",
-            "El color amarillento y el acetaldehído alto apuntan a la historia térmica y al tiempo de residencia.",
-            "La turbidez apunta al secado o la refrigeración, no a la superficie del acero.",
+            "El amarillamiento y el acetaldehído alto apuntan al historial térmico y al tiempo de residencia.",
+            "La turbidez dentro de la pared apunta a la refrigeración, la temperatura de la masa fundida o la contaminación. Las zonas mates en la superficie sí pueden deberse a pulido gastado, depósitos o condensación en el acero.",
             "La variación de peso entre lotes apunta a cambios en la viscosidad intrínseca."
           ]
         },
         {
-          "heading": "Cómo suministra LIHE piezas de preforma recubiertas para rPET",
+          "heading": "Cómo suministra LIHE piezas de molde de preforma recubiertas para rPET",
           "list": [
             "El tratamiento se ofrece para macho, cavidad, anillo del macho, anillos de cuello e inserto de inyección.",
             "Las piezas se pueden pedir para moldes de preforma PET de 32 a 160 cavidades o como reemplazo para un molde existente.",
-            "Las piezas se miden en el laboratorio propio con Zeiss CMM y los informes de inspección se entregan bajo pedido.",
+            "Las piezas se miden en el laboratorio propio con una CMM Zeiss y los informes de inspección se entregan bajo pedido.",
             "El mismo proyecto puede incluir pruebas de material rPET; el plazo publicado para moldes piloto es de 20 días.",
             "La vida de un recubrimiento depende de la resina, el agua y la limpieza, por lo que LIHE no publica una cifra general. Solicite una cotización con sus datos."
           ]
@@ -6770,11 +6770,11 @@
         },
         {
           "question": "¿Qué piezas conviene recubrir primero?",
-          "answer": "Empiece por las piezas que causan más paradas. Los anillos de cuello y los insertos de inyección suelen ser los primeros candidatos porque incluyen venteos, conos y la entrada. Confírmelo con los rechazos por cavidad."
+          "answer": "Empiece por las piezas que causan más paradas. Los anillos de cuello y los insertos de inyección suelen ser los primeros candidatos porque incluyen venteos, conos y el punto de inyección. Confírmelo con los rechazos por cavidad."
         },
         {
           "question": "¿Puede LIHE suministrar piezas recubiertas para un molde de otro fabricante?",
-          "answer": "LIHE fabrica piezas de reemplazo a partir de piezas Husky, SACMI y Otto existentes. Envíe muestras o planos y LIHE confirmará si la versión tratada es posible para ese molde."
+          "answer": "LIHE fabrica piezas de reemplazo nuevas que reproducen piezas Husky, SACMI y Otto existentes. Envíe muestras o sus propios planos de preforma e interfaz, no planos confidenciales del fabricante original, y LIHE confirmará si la versión tratada es posible para ese molde."
         },
         {
           "question": "¿El recubrimiento cambia las medidas de la preforma?",
@@ -6803,8 +6803,8 @@
           "url": "https://en.wikipedia.org/wiki/Diamond-like_carbon"
         },
         {
-          "label": "Wikipedia — Pitting corrosion",
-          "url": "https://en.wikipedia.org/wiki/Pitting_corrosion"
+          "label": "Wikipedia — Electroless nickel-phosphorus plating",
+          "url": "https://en.wikipedia.org/wiki/Electroless_nickel-phosphorus_plating"
         },
         {
           "label": "EUR-Lex — Commission Regulation (EU) 2022/1616 on recycled plastic food-contact materials",
@@ -6813,6 +6813,215 @@
         {
           "label": "U.S. FDA — Recycled Plastics in Food Packaging",
           "url": "https://www.fda.gov/food/packaging-food-contact-substances-fcs/recycled-plastics-food-packaging"
+        }
+      ]
+    },
+    "product-69": {
+      "key": "product-69",
+      "updated": "2026-12-11",
+      "heading": "Cómo planificar un molde de preforma PET de 32 cavidades para Husky HyPET 400: producción, alcance, mantenimiento y datos que enviar",
+      "intro": "Un molde de preforma PET de 32 cavidades es un molde de inyección que forma 32 preformas en cada ciclo de la máquina. Esta guía parte del proyecto de LIHE mostrado arriba, una preforma de 28 g con cuello de 55 mm en una Husky HyPET 400, para explicar cómo leer una especificación, qué debe incluir un suministro completo y qué datos necesita una solicitud similar. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China.",
+      "sections": [
+        {
+          "heading": "Qué significan las cifras del proyecto para la producción",
+          "paragraphs": [
+            "Los valores siguientes se calculan a partir de la especificación del proyecto. Son cifras teóricas antes de rechazos, cambios de color y paradas previstas; sirven para una primera comprobación de capacidad y no como garantía de producción."
+          ],
+          "table": {
+            "head": [
+              "Valor",
+              "Cálculo",
+              "Resultado"
+            ],
+            "rows": [
+              [
+                "Ciclos por hora",
+                "3600 segundos ÷ 11 segundos",
+                "Unos 327 ciclos"
+              ],
+              [
+                "Preformas por hora",
+                "327 ciclos × 32 cavidades",
+                "Unas 10 470 preformas"
+              ],
+              [
+                "PET por inyección",
+                "32 preformas × 28 g",
+                "896 g"
+              ],
+              [
+                "PET por hora",
+                "896 g × 327 ciclos",
+                "Unos 293 kg"
+              ]
+            ]
+          },
+          "list": [
+            "Compare la demanda de PET por hora con la capacidad de plastificación y del secador de su línea.",
+            "Repita el cálculo con su propio ciclo, porque lo determinan el espesor de pared y la refrigeración.",
+            "Compruebe que la sopladora puede utilizar esa cantidad de preformas por hora."
+          ]
+        },
+        {
+          "heading": "Qué incluye un suministro completo de molde de preforma",
+          "paragraphs": [
+            "Este proyecto se suministró como un conjunto completo. Al comparar ofertas, compruebe que cada fila de la tabla esté incluida o claramente excluida."
+          ],
+          "table": {
+            "head": [
+              "Parte del suministro",
+              "Función",
+              "Pregunta para el proveedor"
+            ],
+            "rows": [
+              [
+                "Mitad fría",
+                "Aloja machos, cavidades, anillos de cuello e insertos de inyección",
+                "¿Qué piezas son intercambiables entre cavidades?"
+              ],
+              [
+                "Sistema de canal caliente",
+                "Mantiene fundido el PET y alimenta cada punto de inyección",
+                "¿Qué repuestos de boquillas, resistencias y agujas se incluyen?"
+              ],
+              [
+                "Conjunto EOAT",
+                "Herramental del robot: la placa que retira las preformas",
+                "¿Está hecho para el mismo paso y la misma longitud de preforma?"
+              ],
+              [
+                "Enfriamiento CoolPik",
+                "Enfría las preformas por dentro después de salir del molde",
+                "¿Está adaptado al plano de la preforma y a la máquina?"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Por qué un cuello de 55 mm necesita su propia revisión",
+          "list": [
+            "El cuello lo forman los anillos de cuello y la parte superior del macho, así que un cuello ancho cambia todo el conjunto y no una sola pieza.",
+            "Un cuello más ancho necesita más distancia entre cavidades, lo que limita cuántas caben en el mismo plato.",
+            "La refrigeración del cuello se revisa al principio, porque las zonas gruesas son las que más tardan en enfriarse.",
+            "La tapa, la taponadora y las piezas de manejo deben aprobarse para el mismo plano de cuello.",
+            "Envíe el plano completo del cuello. El diámetro por sí solo no define la rosca ni la superficie de sellado."
+          ]
+        },
+        {
+          "heading": "Operación sin grasa y limpieza con hielo seco",
+          "paragraphs": [
+            "La grasa en conos y guías acumula polvo y restos de PET. Esa capa puede comprimir las piezas más de lo previsto y debe eliminarse en el mantenimiento. El molde de este proyecto lleva un paquete de operación sin grasa y no tiene insertos de grafito."
+          ],
+          "list": [
+            "Sin grasa en todo el molde hay menos suciedad que retirar antes de revisar las piezas.",
+            "Sin insertos de grafito se puede utilizar la limpieza con hielo seco.",
+            "Este método usa partículas sólidas de dióxido de carbono que pasan a gas, por lo que no queda abrasivo en el molde.",
+            "El personal sigue necesitando ventilación, equipo de protección y un procedimiento escrito.",
+            "Siga las instrucciones de mantenimiento de su propio molde, porque otros moldes pueden necesitar lubricación."
+          ]
+        },
+        {
+          "heading": "¿32 cavidades o un número mayor?",
+          "table": {
+            "head": [
+              "Pregunta",
+              "32 cavidades conviene cuando",
+              "Más cavidades conviene cuando"
+            ],
+            "rows": [
+              [
+                "Volumen anual",
+                "La demanda es moderada o se reparte entre varias preformas",
+                "Una preforma se produce casi todo el año"
+              ],
+              [
+                "Tamaño del cuello",
+                "El cuello es ancho y necesita un paso grande",
+                "El cuello es pequeño, por ejemplo de 28 mm"
+              ],
+              [
+                "Cambios de producto",
+                "La línea cambia de producto con frecuencia",
+                "Los cambios son poco frecuentes"
+              ],
+              [
+                "Repuestos",
+                "Se prefiere un juego de repuestos menor",
+                "La planta puede almacenar piezas para muchos conjuntos"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Paso a paso: cómo solicitar un molde similar",
+          "steps": [
+            "Envíe el modelo de máquina, el año, el número de serie y el plano de platos o de interfaz.",
+            "Añada el plano de la preforma con peso, longitud, espesor de pared y el plano completo del cuello.",
+            "Indique el grado de resina, el porcentaje previsto de rPET y el color.",
+            "Señale la producción necesaria por hora o por año y el tiempo de ciclo que espera.",
+            "Enumere el alcance: mitad fría, canal caliente, EOAT, enfriamiento posterior, repuestos y puesta en marcha.",
+            "Pida un molde piloto para probar la preforma y la botella antes de fabricar el molde de producción.",
+            "Acuerde la prueba de aceptación con tiempo de ciclo, peso por cavidad, cotas del cuello y límites de rechazo.",
+            "Confirme en la cotización el tiempo de fabricación, la condición de entrega y todas las condiciones de garantía."
+          ]
+        },
+        {
+          "heading": "Cómo se compara el proyecto con la gama estándar de LIHE",
+          "list": [
+            "LIHE fabrica moldes de preforma PET de 32 a 160 cavidades, así que este molde está en el extremo inferior de la gama.",
+            "El plazo publicado para moldes PET estándar es de 8 semanas. Este proyecto se fabricó en 55 días.",
+            "El plazo publicado para moldes piloto es de 20 días.",
+            "Las piezas se miden en el laboratorio propio con una CMM Zeiss y los informes se entregan bajo pedido.",
+            "Después de la entrega, LIHE ofrece ayuda en la instalación y puesta en marcha, diagnóstico remoto y repuestos."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿El ciclo de 11 segundos vale para cualquier preforma de 28 g?",
+          "answer": "No. Es la especificación de este proyecto. El ciclo depende del espesor de pared, el cuello, la resina, el agua de refrigeración y el estado de la máquina, y debe confirmarse con una prueba de su propia preforma."
+        },
+        {
+          "question": "¿Este diseño puede trabajar en otra máquina Husky?",
+          "answer": "El diseño se hizo para una HyPET 400. Para otro modelo, LIHE revisa primero los datos de la máquina y de la interfaz y confirma la compatibilidad por escrito."
+        },
+        {
+          "question": "¿Qué incluye el plazo de 55 días?",
+          "answer": "Es el tiempo de fabricación de este proyecto. Pregunte en su cotización si la aprobación de planos, las pruebas, el transporte y la aduana están incluidos o se suman."
+        },
+        {
+          "question": "¿Las fotos del taller muestran el molde de 32 cavidades?",
+          "answer": "No. El video muestra el molde de 32 cavidades. Las tres fotos del taller muestran otro molde de preforma LIHE, de 48 cavidades."
+        },
+        {
+          "question": "¿La prueba con molde piloto es gratuita en todos los pedidos?",
+          "answer": "LIHE ofrece una prueba piloto gratuita de preforma y molde de soplado. Confirme en la cotización las condiciones para su proyecto."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Husky — HyPET 6e preform injection molding system",
+          "url": "https://www.husky.co/en/solutions/systems/hypet6e-preform-injection-molding-machine/"
+        },
+        {
+          "label": "Wikipedia — Hot runner",
+          "url": "https://en.wikipedia.org/wiki/Hot_runner"
+        },
+        {
+          "label": "Wikipedia — Dry-ice blasting",
+          "url": "https://en.wikipedia.org/wiki/Dry-ice_blasting"
+        },
+        {
+          "label": "Wikipedia — Robot end effector",
+          "url": "https://en.wikipedia.org/wiki/Robot_end_effector"
+        },
+        {
+          "label": "Wikipedia — Process capability index",
+          "url": "https://en.wikipedia.org/wiki/Process_capability_index"
+        },
+        {
+          "label": "Wikipedia — Blow molding (injection stretch blow molding)",
+          "url": "https://en.wikipedia.org/wiki/Blow_molding"
         }
       ]
     }

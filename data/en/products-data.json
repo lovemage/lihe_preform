@@ -47,6 +47,107 @@
       }
     },
     {
+      "id": 69,
+      "name": "32-Cavity PET Preform Mold for Husky HyPET 400",
+      "category": "Preform mold",
+      "detail_url": "",
+      "description": "Complete 32-cavity PET preform mold built by LIHE Precision for a customer in the United States. It runs on a Husky HyPET 400, makes a 28 g preform with a 55 mm neck, and was supplied with the hot runner system, the EOAT assembly and CoolPik post-mold cooling.",
+      "images": [
+        {
+          "src": "/images/products/hypet400-32-cavity-open.webp",
+          "alt": "32-cavity LIHE preform mold open in the machine while the take-out plate moves in"
+        }
+      ],
+      "thumbnail": {
+        "src": "/images/products/hypet400-32-cavity-thumb.webp",
+        "alt": "32-cavity LIHE preform mold open in the machine while the take-out plate moves in"
+      },
+      "specifications": [
+        {
+          "label": "Injection machine",
+          "value": "Husky HyPET 400"
+        },
+        {
+          "label": "Cavitation",
+          "value": "32 cavities"
+        },
+        {
+          "label": "Neck",
+          "value": "55 mm"
+        },
+        {
+          "label": "Preform weight",
+          "value": "28 g"
+        },
+        {
+          "label": "Cycle time",
+          "value": "11 seconds (project specification)"
+        },
+        {
+          "label": "Scope of supply",
+          "value": "Complete mold with hot runner system, EOAT assembly and CoolPik"
+        },
+        {
+          "label": "Manufacturing time",
+          "value": "55 days"
+        }
+      ],
+      "features": [
+        {
+          "title": "Hot runner",
+          "items": [
+            "Ultra-type stack design with three plates",
+            "100% compatible with Husky standard molds and parts",
+            "Leakage-proof and dust-free",
+            "3-year warranty on the plates"
+          ]
+        },
+        {
+          "title": "Cold half",
+          "items": [
+            "CPK 1.33 or above guaranteed on part dimensions and preform quality",
+            "8-million-shot warranty",
+            "Long-life preform tooling that supports a high rPET share",
+            "Grease-free operation package: no grease on the complete mold, no stack over-compression from dirt or grease, and faster preventive maintenance",
+            "No graphite inlays, so dry-ice cleaning is possible and the mold stays clean"
+          ]
+        },
+        {
+          "title": "Before series production",
+          "items": [
+            "Pilot preform mold and blow mold test free of charge"
+          ]
+        }
+      ],
+      "video": {
+        "src": "/videos/husky-hypet-400-32-cavity-preform-mold.mp4",
+        "poster": "/images/products/hypet400-32-cavity-open.webp",
+        "width": 544,
+        "height": 960,
+        "duration": "PT37S",
+        "uploadDate": "2026-12-11",
+        "caption": "The 32-cavity mold running: the mold opens, the take-out plate collects the preforms and the mold closes. Video without sound."
+      },
+      "photos": {
+        "title": "Another LIHE preform mold in the workshop",
+        "intro": "These photos show a different project: a 48-cavity preform mold from the same LIHE production.",
+        "items": [
+          {
+            "src": "/images/products/hypet400-coldhalf-48.webp",
+            "caption": "Core side with four rows of 12 cores and neck rings"
+          },
+          {
+            "src": "/images/products/hypet400-rear-48.webp",
+            "caption": "Rear plate of the mold half"
+          },
+          {
+            "src": "/images/products/hypet400-eoat-48.webp",
+            "caption": "Take-out plate with cooling tubes"
+          }
+        ]
+      }
+    },
+    {
       "id": 34,
       "name": "Tooling Conversion Service",
       "category": "Preform mold",

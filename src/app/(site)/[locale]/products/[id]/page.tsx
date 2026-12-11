@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
@@ -105,11 +106,30 @@ export default async function ProductDetailPage({
       "@type": "Organization",
       name: "Foshan Lihe Precision Machinery Co.,Ltd.",
     },
+    ...(product.specifications && {
+      additionalProperty: product.specifications.map((row: { label: string; value: string }) => ({
+        "@type": "PropertyValue",
+        name: row.label,
+        value: row.value,
+      })),
+    }),
+  };
+
+  const videoJsonLd = product.video && {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: product.name,
+    description: product.video.caption,
+    thumbnailUrl: `https://lihe-preform.com${product.video.poster}`,
+    contentUrl: `https://lihe-preform.com${product.video.src}`,
+    uploadDate: product.video.uploadDate,
+    duration: product.video.duration,
   };
 
   return (
     <div className={styles.page}>
       <JsonLd data={productJsonLd} />
+      {videoJsonLd && <JsonLd data={videoJsonLd} />}
       <div className={styles.container}>
         <Breadcrumb
           items={[
@@ -124,8 +144,28 @@ export default async function ProductDetailPage({
 
         <div className={styles.layout}>
           <div className={styles.galleryColumn}>
-            <ImageGallery images={product.images} />
-            <AiImageNotice />
+            {product.video ? (
+              <figure className={styles.video}>
+                <video
+                  controls
+                  muted
+                  playsInline
+                  preload="none"
+                  poster={product.video.poster}
+                  width={product.video.width}
+                  height={product.video.height}
+                  aria-label={product.video.caption}
+                >
+                  <source src={product.video.src} type="video/mp4" />
+                </video>
+                <figcaption>{product.video.caption}</figcaption>
+              </figure>
+            ) : (
+              <>
+                <ImageGallery images={product.images} />
+                <AiImageNotice />
+              </>
+            )}
           </div>
 
           <div className={styles.infoColumn}>
@@ -143,6 +183,18 @@ export default async function ProductDetailPage({
                 <caption>{t("preformSpecificationsTitle")}</caption>
                 <tbody>
                   {(t.raw("preformSpecifications") as { label: string; value: string }[]).map((row) => (
+                    <tr key={row.label}>
+                      <th scope="row">{row.label}</th>
+                      <td>{row.value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            ) : product.specifications ? (
+              <table className={styles.specifications}>
+                <caption>{t("projectSpecificationsTitle")}</caption>
+                <tbody>
+                  {product.specifications.map((row: { label: string; value: string }) => (
                     <tr key={row.label}>
                       <th scope="row">{row.label}</th>
                       <td>{row.value}</td>
@@ -172,6 +224,40 @@ export default async function ProductDetailPage({
             <p className={styles.directContact}>{t("directContact")}</p>
           </div>
         </div>
+
+        {product.features && (
+          <section className={styles.features}>
+            <h2 className={styles.sectionTitle}>{t("projectFeaturesTitle")}</h2>
+            <div className={styles.featureGroups}>
+              {product.features.map((group: { title: string; items: string[] }) => (
+                <div key={group.title} className={styles.featureGroup}>
+                  <h3>{group.title}</h3>
+                  <ul className={styles.bulletList}>
+                    {group.items.map((item) => (
+                      <li key={item} className={styles.bulletItem}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <p className={styles.trademarkNote}>{t("projectTrademarkNote")}</p>
+          </section>
+        )}
+
+        {product.photos && (
+          <section className={styles.photos}>
+            <h2 className={styles.sectionTitle}>{product.photos.title}</h2>
+            <p className={styles.photosIntro}>{product.photos.intro}</p>
+            <div className={styles.photoGrid}>
+              {product.photos.items.map((photo: { src: string; caption: string }) => (
+                <figure key={photo.src}>
+                  <Image src={photo.src} alt={photo.caption} width={1080} height={1350} sizes="(max-width: 768px) 100vw, 380px" />
+                  <figcaption>{photo.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
 
         {relatedProducts.length > 0 && (
           <section className={styles.related}>
