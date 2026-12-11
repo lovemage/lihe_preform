@@ -6901,7 +6901,7 @@
           "heading": "Por qué un cuello de 55 mm necesita su propia revisión",
           "list": [
             "El cuello lo forman los anillos de cuello y la parte superior del macho, así que un cuello ancho cambia todo el conjunto y no una sola pieza.",
-            "Un cuello más ancho necesita más distancia entre cavidades, lo que limita cuántas caben en el mismo plato.",
+            "Un cuello más ancho necesita más distancia entre cavidades, lo que limita cuántas caben en el mismo plato. Este molde usa un paso de 85 × 180 mm.",
             "La refrigeración del cuello se revisa al principio, porque las zonas gruesas son las que más tardan en enfriarse.",
             "La tapa, la taponadora y las piezas de manejo deben aprobarse para el mismo plano de cuello.",
             "Envíe el plano completo del cuello. El diámetro por sí solo no define la rosca ni la superficie de sellado."
@@ -6969,7 +6969,7 @@
           "heading": "Cómo se compara el proyecto con la gama estándar de LIHE",
           "list": [
             "LIHE fabrica moldes de preforma PET de 32 a 160 cavidades, así que este molde está en el extremo inferior de la gama.",
-            "El plazo publicado para moldes PET estándar es de 8 semanas. Este proyecto se fabricó en 55 días.",
+            "El plazo publicado para moldes PET estándar es de 8 semanas. Este proyecto se fabricó en 55 días desde la aprobación del plano del producto, sin incluir pruebas.",
             "El plazo publicado para moldes piloto es de 20 días.",
             "Las piezas se miden en el laboratorio propio con una CMM Zeiss y los informes se entregan bajo pedido.",
             "Después de la entrega, LIHE ofrece ayuda en la instalación y puesta en marcha, diagnóstico remoto y repuestos."
@@ -6987,15 +6987,15 @@
         },
         {
           "question": "¿Qué incluye el plazo de 55 días?",
-          "answer": "Es el tiempo de fabricación de este proyecto. Pregunte en su cotización si la aprobación de planos, las pruebas, el transporte y la aduana están incluidos o se suman."
+          "answer": "Es el tiempo de fabricación de este proyecto. Empieza con la aprobación del plano del producto y no incluye pruebas. El transporte y la aduana también van aparte."
         },
         {
-          "question": "¿Las fotos del taller muestran el molde de 32 cavidades?",
-          "answer": "No. El video muestra el molde de 32 cavidades. Las tres fotos del taller muestran otro molde de preforma LIHE, de 48 cavidades."
+          "question": "¿Este molde ya está en producción?",
+          "answer": "Sí. El cliente de Estados Unidos lo utiliza en producción en serie. El video de esta página muestra la prueba anterior."
         },
         {
           "question": "¿La prueba con molde piloto es gratuita en todos los pedidos?",
-          "answer": "LIHE ofrece una prueba piloto gratuita de preforma y molde de soplado. Confirme en la cotización las condiciones para su proyecto."
+          "answer": "Sí. En todos los pedidos de moldes, LIHE fabrica un molde piloto y prueba la preforma y el molde de soplado sin costo."
         }
       ],
       "sources": [

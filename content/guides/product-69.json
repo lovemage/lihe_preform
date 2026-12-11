@@ -111,7 +111,7 @@
           "heading": "Why a 55 mm neck needs its own review",
           "list": [
             "The neck is formed by neck rings and the upper part of the core, so a wide neck changes the whole stack and not only one part.",
-            "A wider neck needs more space between cavities, which limits how many cavities fit on the same platen.",
+            "A wider neck needs more space between cavities, which limits how many cavities fit on the same platen. This mold uses a pitch of 85 × 180 mm.",
             "Neck cooling has to be checked early, because thick areas stay hot the longest.",
             "Closure, capper and handling parts must be approved for the same neck drawing.",
             "Send the full neck drawing. The diameter alone does not define the thread or the sealing surface."
@@ -179,7 +179,7 @@
           "heading": "How the project compares with LIHE's standard range",
           "list": [
             "LIHE builds PET preform molds from 32 to 160 cavities, so this mold is at the lower end of the range.",
-            "The published lead time for standard PET molds is 8 weeks. This project was manufactured in 55 days.",
+            "The published lead time for standard PET molds is 8 weeks. This project was manufactured in 55 days from approval of the product drawing, testing not included.",
             "Pilot molds have a published lead time of 20 days.",
             "Parts are measured in the in-house Zeiss CMM lab, and inspection reports are supplied on request.",
             "After delivery, LIHE offers installation and start-up support, remote troubleshooting and spare parts."
@@ -197,15 +197,15 @@
         },
         {
           "question": "What does the 55-day period include?",
-          "answer": "It is the manufacturing time of this project. Ask in your quotation whether drawing approval, trials, shipping and customs are included or added."
+          "answer": "It is the manufacturing time of this project. It starts when the product drawing is approved and does not include testing. Shipping and customs are also separate."
         },
         {
-          "question": "Do the workshop photos show the 32-cavity mold?",
-          "answer": "No. The video shows the 32-cavity mold. The three workshop photos show another LIHE preform mold with 48 cavities."
+          "question": "Is this mold already in production?",
+          "answer": "Yes. The customer in the United States is running it in series production. The video on this page shows the trial run before that."
         },
         {
           "question": "Is the pilot mold test free for every order?",
-          "answer": "LIHE offers a free pilot test for the preform and blow mold. Confirm the conditions for your project in the quotation."
+          "answer": "Yes. LIHE makes a pilot mold and tests the preform and the blow mold free of charge with every mold order."
         }
       ]
     },
@@ -292,7 +292,7 @@
           "heading": "Почему горловина 55 мм требует отдельной проверки",
           "list": [
             "Горловину формируют горловые кольца и верхняя часть знака, поэтому широкая горловина меняет весь пакет, а не одну деталь.",
-            "Широкой горловине нужен больший шаг, и на той же плите помещается меньше гнёзд.",
+            "Широкой горловине нужен больший шаг, и на той же плите помещается меньше гнёзд. В этой форме шаг составляет 85 × 180 мм.",
             "Охлаждение горловины проверяют в начале проекта: толстые зоны дольше всего остаются горячими.",
             "Колпачок, укупорочная машина и детали транспортировки должны подходить к одному и тому же чертежу горловины.",
             "Отправьте полный чертёж горловины. Один диаметр не определяет резьбу и поверхность уплотнения."
@@ -360,7 +360,7 @@
           "heading": "Как проект соотносится со стандартной программой LIHE",
           "list": [
             "LIHE выпускает пресс-формы для ПЭТ-преформ от 32 до 160 гнёзд, эта форма находится в начале диапазона.",
-            "Заявленный срок для стандартных ПЭТ-форм — 8 недель. Этот проект изготовлен за 55 дней.",
+            "Заявленный срок для стандартных ПЭТ-форм — 8 недель. Этот проект изготовлен за 55 дней с момента утверждения чертежа изделия, без учёта испытаний.",
             "Заявленный срок для пилотных форм — 20 дней.",
             "Детали измеряют в собственной лаборатории на Zeiss CMM, протоколы предоставляются по запросу.",
             "После поставки LIHE предлагает помощь при монтаже и пуске, удалённую диагностику и запасные части."
@@ -378,15 +378,15 @@
         },
         {
           "question": "Что входит в срок 55 дней?",
-          "answer": "Это срок изготовления данного проекта. Уточните в предложении, включены ли утверждение чертежей, испытания, перевозка и таможня."
+          "answer": "Это срок изготовления данного проекта. Он считается с момента утверждения чертежа изделия и не включает испытания. Перевозка и таможня также учитываются отдельно."
         },
         {
-          "question": "Показана ли на фотографиях 32-гнёздная форма?",
-          "answer": "Нет. 32-гнёздная форма показана в видео. На трёх фотографиях из цеха — другая форма LIHE для преформ, на 48 гнёзд."
+          "question": "Работает ли эта форма уже в производстве?",
+          "answer": "Да. Заказчик в США использует её в серийном производстве. На видео на этой странице показан предшествующий пробный запуск."
         },
         {
           "question": "Бесплатно ли испытание пилотной формы для каждого заказа?",
-          "answer": "LIHE предлагает бесплатное пилотное испытание преформы и выдувной формы. Условия для вашего проекта уточните в предложении."
+          "answer": "Да. При каждом заказе пресс-формы LIHE бесплатно изготавливает пилотную форму и испытывает преформу и выдувную форму."
         }
       ]
     },
@@ -473,7 +473,7 @@
           "heading": "Por qué un cuello de 55 mm necesita su propia revisión",
           "list": [
             "El cuello lo forman los anillos de cuello y la parte superior del macho, así que un cuello ancho cambia todo el conjunto y no una sola pieza.",
-            "Un cuello más ancho necesita más distancia entre cavidades, lo que limita cuántas caben en el mismo plato.",
+            "Un cuello más ancho necesita más distancia entre cavidades, lo que limita cuántas caben en el mismo plato. Este molde usa un paso de 85 × 180 mm.",
             "La refrigeración del cuello se revisa al principio, porque las zonas gruesas son las que más tardan en enfriarse.",
             "La tapa, la taponadora y las piezas de manejo deben aprobarse para el mismo plano de cuello.",
             "Envíe el plano completo del cuello. El diámetro por sí solo no define la rosca ni la superficie de sellado."
@@ -541,7 +541,7 @@
           "heading": "Cómo se compara el proyecto con la gama estándar de LIHE",
           "list": [
             "LIHE fabrica moldes de preforma PET de 32 a 160 cavidades, así que este molde está en el extremo inferior de la gama.",
-            "El plazo publicado para moldes PET estándar es de 8 semanas. Este proyecto se fabricó en 55 días.",
+            "El plazo publicado para moldes PET estándar es de 8 semanas. Este proyecto se fabricó en 55 días desde la aprobación del plano del producto, sin incluir pruebas.",
             "El plazo publicado para moldes piloto es de 20 días.",
             "Las piezas se miden en el laboratorio propio con una CMM Zeiss y los informes se entregan bajo pedido.",
             "Después de la entrega, LIHE ofrece ayuda en la instalación y puesta en marcha, diagnóstico remoto y repuestos."
@@ -559,15 +559,15 @@
         },
         {
           "question": "¿Qué incluye el plazo de 55 días?",
-          "answer": "Es el tiempo de fabricación de este proyecto. Pregunte en su cotización si la aprobación de planos, las pruebas, el transporte y la aduana están incluidos o se suman."
+          "answer": "Es el tiempo de fabricación de este proyecto. Empieza con la aprobación del plano del producto y no incluye pruebas. El transporte y la aduana también van aparte."
         },
         {
-          "question": "¿Las fotos del taller muestran el molde de 32 cavidades?",
-          "answer": "No. El video muestra el molde de 32 cavidades. Las tres fotos del taller muestran otro molde de preforma LIHE, de 48 cavidades."
+          "question": "¿Este molde ya está en producción?",
+          "answer": "Sí. El cliente de Estados Unidos lo utiliza en producción en serie. El video de esta página muestra la prueba anterior."
         },
         {
           "question": "¿La prueba con molde piloto es gratuita en todos los pedidos?",
-          "answer": "LIHE ofrece una prueba piloto gratuita de preforma y molde de soplado. Confirme en la cotización las condiciones para su proyecto."
+          "answer": "Sí. En todos los pedidos de moldes, LIHE fabrica un molde piloto y prueba la preforma y el molde de soplado sin costo."
         }
       ]
     }

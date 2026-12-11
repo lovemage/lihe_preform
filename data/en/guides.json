@@ -6901,7 +6901,7 @@
           "heading": "Why a 55 mm neck needs its own review",
           "list": [
             "The neck is formed by neck rings and the upper part of the core, so a wide neck changes the whole stack and not only one part.",
-            "A wider neck needs more space between cavities, which limits how many cavities fit on the same platen.",
+            "A wider neck needs more space between cavities, which limits how many cavities fit on the same platen. This mold uses a pitch of 85 × 180 mm.",
             "Neck cooling has to be checked early, because thick areas stay hot the longest.",
             "Closure, capper and handling parts must be approved for the same neck drawing.",
             "Send the full neck drawing. The diameter alone does not define the thread or the sealing surface."
@@ -6969,7 +6969,7 @@
           "heading": "How the project compares with LIHE's standard range",
           "list": [
             "LIHE builds PET preform molds from 32 to 160 cavities, so this mold is at the lower end of the range.",
-            "The published lead time for standard PET molds is 8 weeks. This project was manufactured in 55 days.",
+            "The published lead time for standard PET molds is 8 weeks. This project was manufactured in 55 days from approval of the product drawing, testing not included.",
             "Pilot molds have a published lead time of 20 days.",
             "Parts are measured in the in-house Zeiss CMM lab, and inspection reports are supplied on request.",
             "After delivery, LIHE offers installation and start-up support, remote troubleshooting and spare parts."
@@ -6987,15 +6987,15 @@
         },
         {
           "question": "What does the 55-day period include?",
-          "answer": "It is the manufacturing time of this project. Ask in your quotation whether drawing approval, trials, shipping and customs are included or added."
+          "answer": "It is the manufacturing time of this project. It starts when the product drawing is approved and does not include testing. Shipping and customs are also separate."
         },
         {
-          "question": "Do the workshop photos show the 32-cavity mold?",
-          "answer": "No. The video shows the 32-cavity mold. The three workshop photos show another LIHE preform mold with 48 cavities."
+          "question": "Is this mold already in production?",
+          "answer": "Yes. The customer in the United States is running it in series production. The video on this page shows the trial run before that."
         },
         {
           "question": "Is the pilot mold test free for every order?",
-          "answer": "LIHE offers a free pilot test for the preform and blow mold. Confirm the conditions for your project in the quotation."
+          "answer": "Yes. LIHE makes a pilot mold and tests the preform and the blow mold free of charge with every mold order."
         }
       ],
       "sources": [

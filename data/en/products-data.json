@@ -51,16 +51,28 @@
       "name": "32-Cavity PET Preform Mold for Husky HyPET 400",
       "category": "Preform mold",
       "detail_url": "",
-      "description": "Complete 32-cavity PET preform mold built by LIHE Precision for a customer in the United States. It runs on a Husky HyPET 400, makes a 28 g preform with a 55 mm neck, and was supplied with the hot runner system, the EOAT assembly and CoolPik post-mold cooling.",
+      "description": "Complete 32-cavity PET preform mold built by LIHE Precision for a customer in the United States, where it is now in series production. It is designed for a Husky HyPET 400, makes a 28 g preform with a 55 mm neck, and was supplied with the hot runner system, the EOAT assembly and CoolPik post-mold cooling.",
       "images": [
         {
-          "src": "/images/products/hypet400-32-cavity-open.webp",
-          "alt": "32-cavity LIHE preform mold open in the machine while the take-out plate moves in"
+          "src": "/images/products/preform-mold-32-cavity-28g-take-out.webp",
+          "alt": "Take-out plate with cooling tubes between the open halves of the 32-cavity LIHE preform mold"
+        },
+        {
+          "src": "/images/products/preform-mold-32-cavity-28g-side.webp",
+          "alt": "Side view with nameplate"
+        },
+        {
+          "src": "/images/products/preform-mold-32-cavity-28g-machine-side.webp",
+          "alt": "Machine side of the mold"
+        },
+        {
+          "src": "/images/products/preform-mold-32-cavity-28g-cavity-plate.webp",
+          "alt": "Hot runner side: four rows of eight gate positions"
         }
       ],
       "thumbnail": {
-        "src": "/images/products/hypet400-32-cavity-thumb.webp",
-        "alt": "32-cavity LIHE preform mold open in the machine while the take-out plate moves in"
+        "src": "/images/products/preform-mold-32-cavity-28g-thumb.webp",
+        "alt": "Take-out plate with cooling tubes between the open halves of the 32-cavity LIHE preform mold"
       },
       "specifications": [
         {
@@ -69,7 +81,7 @@
         },
         {
           "label": "Cavitation",
-          "value": "32 cavities"
+          "value": "32 cavities (4 × 8)"
         },
         {
           "label": "Neck",
@@ -77,11 +89,23 @@
         },
         {
           "label": "Preform weight",
-          "value": "28 g"
+          "value": "28.0 ± 0.30 g"
         },
         {
           "label": "Cycle time",
-          "value": "11 seconds (project specification)"
+          "value": "11.0 seconds"
+        },
+        {
+          "label": "Cavity pitch",
+          "value": "85 × 180 mm"
+        },
+        {
+          "label": "Clamping force",
+          "value": "360 t recommended, 390 t maximum"
+        },
+        {
+          "label": "Cooling water",
+          "value": "6–14 °C"
         },
         {
           "label": "Scope of supply",
@@ -89,7 +113,11 @@
         },
         {
           "label": "Manufacturing time",
-          "value": "55 days"
+          "value": "55 days from approval of the product drawing, testing not included"
+        },
+        {
+          "label": "Status",
+          "value": "In series production in the United States"
         }
       ],
       "features": [
@@ -115,34 +143,34 @@
         {
           "title": "Before series production",
           "items": [
-            "Pilot preform mold and blow mold test free of charge"
+            "Free pilot mold test for the preform and the blow mold with every mold order"
           ]
         }
       ],
       "video": {
-        "src": "/videos/husky-hypet-400-32-cavity-preform-mold.mp4",
-        "poster": "/images/products/hypet400-32-cavity-open.webp",
-        "width": 544,
-        "height": 960,
-        "duration": "PT37S",
+        "src": "/videos/32-cavity-preform-mold-28g-trial-run.mp4",
+        "poster": "/images/products/preform-mold-32-cavity-28g-take-out.webp",
+        "width": 720,
+        "height": 900,
+        "duration": "PT15S",
         "uploadDate": "2026-12-11",
-        "caption": "The 32-cavity mold running: the mold opens, the take-out plate collects the preforms and the mold closes. Video without sound."
+        "caption": "Trial run of this mold: nameplate, opening and preform take-out. The control panel at the end shows a total cycle time of 11.0 seconds. Video without sound."
       },
       "photos": {
-        "title": "Another LIHE preform mold in the workshop",
-        "intro": "These photos show a different project: a 48-cavity preform mold from the same LIHE production.",
+        "title": "The 32-cavity mold in the workshop",
+        "intro": "The photos show the mold of this project before installation.",
         "items": [
           {
-            "src": "/images/products/hypet400-coldhalf-48.webp",
-            "caption": "Core side with four rows of 12 cores and neck rings"
+            "src": "/images/products/preform-mold-32-cavity-28g-side.webp",
+            "caption": "Side view with nameplate"
           },
           {
-            "src": "/images/products/hypet400-rear-48.webp",
-            "caption": "Rear plate of the mold half"
+            "src": "/images/products/preform-mold-32-cavity-28g-machine-side.webp",
+            "caption": "Machine side of the mold"
           },
           {
-            "src": "/images/products/hypet400-eoat-48.webp",
-            "caption": "Take-out plate with cooling tubes"
+            "src": "/images/products/preform-mold-32-cavity-28g-cavity-plate.webp",
+            "caption": "Hot runner side: four rows of eight gate positions"
           }
         ]
       }

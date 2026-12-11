@@ -51,16 +51,28 @@
       "name": "Molde de preforma PET de 32 cavidades para Husky HyPET 400",
       "category": "Molde de preforma",
       "detail_url": "",
-      "description": "Molde completo de preforma PET de 32 cavidades fabricado por LIHE Precision para un cliente de Estados Unidos. Trabaja en una Husky HyPET 400, produce una preforma de 28 g con cuello de 55 mm y se suministró con sistema de canal caliente, conjunto EOAT y enfriamiento CoolPik.",
+      "description": "Molde completo de preforma PET de 32 cavidades fabricado por LIHE Precision para un cliente de Estados Unidos, donde ya está en producción en serie. Está diseñado para una Husky HyPET 400, produce una preforma de 28 g con cuello de 55 mm y se suministró con sistema de canal caliente, conjunto EOAT y enfriamiento CoolPik.",
       "images": [
         {
-          "src": "/images/products/hypet400-32-cavity-open.webp",
-          "alt": "Molde de preforma LIHE de 32 cavidades abierto en la máquina mientras entra la placa de extracción"
+          "src": "/images/products/preform-mold-32-cavity-28g-take-out.webp",
+          "alt": "Placa de extracción con tubos de refrigeración entre las mitades abiertas del molde LIHE de 32 cavidades"
+        },
+        {
+          "src": "/images/products/preform-mold-32-cavity-28g-side.webp",
+          "alt": "Vista lateral con la placa de datos"
+        },
+        {
+          "src": "/images/products/preform-mold-32-cavity-28g-machine-side.webp",
+          "alt": "Lado de la máquina"
+        },
+        {
+          "src": "/images/products/preform-mold-32-cavity-28g-cavity-plate.webp",
+          "alt": "Lado del canal caliente: cuatro filas de ocho puntos de inyección"
         }
       ],
       "thumbnail": {
-        "src": "/images/products/hypet400-32-cavity-thumb.webp",
-        "alt": "Molde de preforma LIHE de 32 cavidades abierto en la máquina mientras entra la placa de extracción"
+        "src": "/images/products/preform-mold-32-cavity-28g-thumb.webp",
+        "alt": "Placa de extracción con tubos de refrigeración entre las mitades abiertas del molde LIHE de 32 cavidades"
       },
       "specifications": [
         {
@@ -69,7 +81,7 @@
         },
         {
           "label": "Número de cavidades",
-          "value": "32 cavidades"
+          "value": "32 cavidades (4 × 8)"
         },
         {
           "label": "Cuello",
@@ -77,11 +89,23 @@
         },
         {
           "label": "Peso de la preforma",
-          "value": "28 g"
+          "value": "28,0 ± 0,30 g"
         },
         {
           "label": "Tiempo de ciclo",
-          "value": "11 segundos (especificación del proyecto)"
+          "value": "11,0 segundos"
+        },
+        {
+          "label": "Paso entre cavidades",
+          "value": "85 × 180 mm"
+        },
+        {
+          "label": "Fuerza de cierre",
+          "value": "360 t recomendadas, 390 t como máximo"
+        },
+        {
+          "label": "Agua de refrigeración",
+          "value": "6–14 °C"
         },
         {
           "label": "Alcance del suministro",
@@ -89,7 +113,11 @@
         },
         {
           "label": "Tiempo de fabricación",
-          "value": "55 días"
+          "value": "55 días desde la aprobación del plano del producto, sin incluir pruebas"
+        },
+        {
+          "label": "Estado",
+          "value": "En producción en serie en Estados Unidos"
         }
       ],
       "features": [
@@ -115,34 +143,34 @@
         {
           "title": "Antes de la producción en serie",
           "items": [
-            "Molde piloto de preforma y prueba de molde de soplado sin costo"
+            "Prueba gratuita con molde piloto para la preforma y el molde de soplado en todos los pedidos de moldes"
           ]
         }
       ],
       "video": {
-        "src": "/videos/husky-hypet-400-32-cavity-preform-mold.mp4",
-        "poster": "/images/products/hypet400-32-cavity-open.webp",
-        "width": 544,
-        "height": 960,
-        "duration": "PT37S",
+        "src": "/videos/32-cavity-preform-mold-28g-trial-run.mp4",
+        "poster": "/images/products/preform-mold-32-cavity-28g-take-out.webp",
+        "width": 720,
+        "height": 900,
+        "duration": "PT15S",
         "uploadDate": "2026-12-11",
-        "caption": "El molde de 32 cavidades en marcha: se abre, la placa de extracción recoge las preformas y se cierra. Video sin sonido."
+        "caption": "Prueba de este molde: placa de datos, apertura y extracción de preformas. Al final, el panel de control muestra un tiempo de ciclo total de 11,0 segundos. Video sin sonido."
       },
       "photos": {
-        "title": "Otro molde de preforma LIHE en el taller",
-        "intro": "Estas fotos muestran otro proyecto: un molde de preforma de 48 cavidades de la misma producción de LIHE.",
+        "title": "El molde de 32 cavidades en el taller",
+        "intro": "Las fotos muestran el molde de este proyecto antes de su instalación.",
         "items": [
           {
-            "src": "/images/products/hypet400-coldhalf-48.webp",
-            "caption": "Lado de machos con cuatro filas de 12 machos y anillos de cuello"
+            "src": "/images/products/preform-mold-32-cavity-28g-side.webp",
+            "caption": "Vista lateral con la placa de datos"
           },
           {
-            "src": "/images/products/hypet400-rear-48.webp",
-            "caption": "Placa trasera de la mitad del molde"
+            "src": "/images/products/preform-mold-32-cavity-28g-machine-side.webp",
+            "caption": "Lado de la máquina"
           },
           {
-            "src": "/images/products/hypet400-eoat-48.webp",
-            "caption": "Placa de extracción con tubos de refrigeración"
+            "src": "/images/products/preform-mold-32-cavity-28g-cavity-plate.webp",
+            "caption": "Lado del canal caliente: cuatro filas de ocho puntos de inyección"
           }
         ]
       }

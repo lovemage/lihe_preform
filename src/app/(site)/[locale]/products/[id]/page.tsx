@@ -251,7 +251,7 @@ export default async function ProductDetailPage({
             <div className={styles.photoGrid}>
               {product.photos.items.map((photo: { src: string; caption: string }) => (
                 <figure key={photo.src}>
-                  <Image src={photo.src} alt={photo.caption} width={1080} height={1350} sizes="(max-width: 768px) 100vw, 380px" />
+                  <Image src={photo.src} alt={photo.caption} width={1000} height={1333} sizes="(max-width: 768px) 100vw, 380px" />
                   <figcaption>{photo.caption}</figcaption>
                 </figure>
               ))}

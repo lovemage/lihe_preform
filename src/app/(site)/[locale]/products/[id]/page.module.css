@@ -191,7 +191,7 @@ a.categoryBadge {
   color: var(--color-gray-600);
 }
 
-/* Project pages: a portrait production video replaces the image gallery. */
+/* Project pages: a 4:5 production video replaces the image gallery. */
 .video {
   margin: 0;
 }
@@ -199,7 +199,9 @@ a.categoryBadge {
 .video video {
   display: block;
   width: 100%;
-  height: min(72vh, 680px);
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 82vh;
   background: var(--color-primary-dark);
   object-fit: contain;
 }
@@ -284,10 +286,6 @@ a.categoryBadge {
 }
 
 @media (max-width: 768px) {
-  .video video {
-    height: min(70vh, 600px);
-  }
-
   .featureGroups,
   .photoGrid {
     grid-template-columns: minmax(0, 1fr);
