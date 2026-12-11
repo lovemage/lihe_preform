@@ -6824,7 +6824,7 @@
       "key": "product-69",
       "updated": "2026-12-11",
       "heading": "Cómo planificar un molde de preforma PET de 32 cavidades para Husky HyPET 400: producción, alcance, mantenimiento y datos que enviar",
-      "intro": "Un molde de preforma PET de 32 cavidades es un molde de inyección que forma 32 preformas en cada ciclo de la máquina. Esta guía parte del proyecto de LIHE mostrado arriba, una preforma de 28 g con cuello de 55 mm en una Husky HyPET 400, para explicar cómo leer una especificación, qué debe incluir un suministro completo y qué datos necesita una solicitud similar. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China.",
+      "intro": "Un molde de preforma PET de 32 cavidades es un molde de inyección que forma 32 preformas en cada ciclo de la máquina. Esta guía parte del proyecto de LIHE mostrado arriba, una preforma de 28 g con cuello de 52 mm en una Husky HyPET 400, para explicar cómo leer una especificación, qué debe incluir un suministro completo y qué datos necesita una solicitud similar. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China.",
       "sections": [
         {
           "heading": "Qué significan las cifras del proyecto para la producción",
@@ -6902,7 +6902,7 @@
           }
         },
         {
-          "heading": "Por qué un cuello de 55 mm necesita su propia revisión",
+          "heading": "Por qué un cuello de 52 mm necesita su propia revisión",
           "list": [
             "El cuello lo forman los anillos de cuello y la parte superior del macho, así que un cuello ancho cambia todo el conjunto y no una sola pieza.",
             "Un cuello más ancho necesita más distancia entre cavidades, lo que limita cuántas caben en el mismo plato. Este molde usa un paso de 85 × 180 mm.",

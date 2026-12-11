@@ -30,7 +30,7 @@
   "locales": {
     "en": {
       "heading": "Planning a 32-cavity PET preform mold for a Husky HyPET 400: output, scope, maintenance and data to send",
-      "intro": "A 32-cavity PET preform mold is an injection mold that forms 32 preforms in every machine cycle. This guide uses the LIHE project above, a 28 g preform with a 55 mm neck on a Husky HyPET 400, to show how to read a mold specification, what belongs in a complete scope and which data a plant needs for a similar request. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China.",
+      "intro": "A 32-cavity PET preform mold is an injection mold that forms 32 preforms in every machine cycle. This guide uses the LIHE project above, a 28 g preform with a 52 mm neck on a Husky HyPET 400, to show how to read a mold specification, what belongs in a complete scope and which data a plant needs for a similar request. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China.",
       "sections": [
         {
           "heading": "What the project numbers mean for preform output",
@@ -108,7 +108,7 @@
           }
         },
         {
-          "heading": "Why a 55 mm neck needs its own review",
+          "heading": "Why a 52 mm neck needs its own review",
           "list": [
             "The neck is formed by neck rings and the upper part of the core, so a wide neck changes the whole stack and not only one part.",
             "A wider neck needs more space between cavities, which limits how many cavities fit on the same platen. This mold uses a pitch of 85 × 180 mm.",
@@ -211,7 +211,7 @@
     },
     "ru": {
       "heading": "Как спланировать 32-гнёздную пресс-форму для ПЭТ-преформ для Husky HyPET 400: производительность, комплект, обслуживание и данные для запроса",
-      "intro": "32-гнёздная пресс-форма для ПЭТ-преформ — это литьевая форма, которая даёт 32 преформы за каждый цикл машины. На примере проекта LIHE, представленного выше (преформа 28 г, горловина 55 мм, Husky HyPET 400), это руководство показывает, как читать спецификацию формы, что должно входить в полный комплект и какие данные нужны для похожего запроса. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) — это производитель пресс-форм для ПЭТ-преформ, выдувных форм, форм для колпачков и компрессионных форм, горячеканальных систем и комплектующих для производства напитков и упаковки, с производством в Фошане, Китай.",
+      "intro": "32-гнёздная пресс-форма для ПЭТ-преформ — это литьевая форма, которая даёт 32 преформы за каждый цикл машины. На примере проекта LIHE, представленного выше (преформа 28 г, горловина 52 мм, Husky HyPET 400), это руководство показывает, как читать спецификацию формы, что должно входить в полный комплект и какие данные нужны для похожего запроса. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) — это производитель пресс-форм для ПЭТ-преформ, выдувных форм, форм для колпачков и компрессионных форм, горячеканальных систем и комплектующих для производства напитков и упаковки, с производством в Фошане, Китай.",
       "sections": [
         {
           "heading": "Что цифры проекта означают для выпуска преформ",
@@ -289,7 +289,7 @@
           }
         },
         {
-          "heading": "Почему горловина 55 мм требует отдельной проверки",
+          "heading": "Почему горловина 52 мм требует отдельной проверки",
           "list": [
             "Горловину формируют горловые кольца и верхняя часть знака, поэтому широкая горловина меняет весь пакет, а не одну деталь.",
             "Широкой горловине нужен больший шаг, и на той же плите помещается меньше гнёзд. В этой форме шаг составляет 85 × 180 мм.",
@@ -392,7 +392,7 @@
     },
     "es": {
       "heading": "Cómo planificar un molde de preforma PET de 32 cavidades para Husky HyPET 400: producción, alcance, mantenimiento y datos que enviar",
-      "intro": "Un molde de preforma PET de 32 cavidades es un molde de inyección que forma 32 preformas en cada ciclo de la máquina. Esta guía parte del proyecto de LIHE mostrado arriba, una preforma de 28 g con cuello de 55 mm en una Husky HyPET 400, para explicar cómo leer una especificación, qué debe incluir un suministro completo y qué datos necesita una solicitud similar. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China.",
+      "intro": "Un molde de preforma PET de 32 cavidades es un molde de inyección que forma 32 preformas en cada ciclo de la máquina. Esta guía parte del proyecto de LIHE mostrado arriba, una preforma de 28 g con cuello de 52 mm en una Husky HyPET 400, para explicar cómo leer una especificación, qué debe incluir un suministro completo y qué datos necesita una solicitud similar. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China.",
       "sections": [
         {
           "heading": "Qué significan las cifras del proyecto para la producción",
@@ -470,7 +470,7 @@
           }
         },
         {
-          "heading": "Por qué un cuello de 55 mm necesita su propia revisión",
+          "heading": "Por qué un cuello de 52 mm necesita su propia revisión",
           "list": [
             "El cuello lo forman los anillos de cuello y la parte superior del macho, así que un cuello ancho cambia todo el conjunto y no una sola pieza.",
             "Un cuello más ancho necesita más distancia entre cavidades, lo que limita cuántas caben en el mismo plato. Este molde usa un paso de 85 × 180 mm.",

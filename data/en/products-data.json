@@ -52,7 +52,7 @@
       "name": "32-Cavity PET Preform Mold for Husky HyPET 400",
       "category": "Preform mold",
       "detail_url": "",
-      "description": "Complete 32-cavity PET preform mold built by LIHE Precision for a customer in the United States, where it is now in series production. It is designed for a Husky HyPET 400, makes a 28 g preform with a 55 mm neck, and was supplied with the hot runner system, the EOAT assembly and CoolPik post-mold cooling.",
+      "description": "Complete 32-cavity PET preform mold built by LIHE Precision for a customer in the United States, where it is now in series production. It is designed for a Husky HyPET 400, makes a 28 g preform with a 52 mm neck, and was supplied with the hot runner system, the EOAT assembly and CoolPik post-mold cooling.",
       "images": [
         {
           "src": "/images/products/preform-mold-32-cavity-28g-take-out.webp",
@@ -86,7 +86,7 @@
         },
         {
           "label": "Neck",
-          "value": "55 mm"
+          "value": "52 mm"
         },
         {
           "label": "Preform weight",
@@ -128,14 +128,14 @@
             "Ultra-type stack design with three plates",
             "100% compatible with Husky standard molds and parts",
             "Leakage-proof and dust-free",
-            "3-year warranty on the plates"
+            "3-year leakage-proof warranty on the hot runner"
           ]
         },
         {
           "title": "Cold half",
           "items": [
             "CPK 1.33 or above guaranteed on part dimensions and preform quality",
-            "8-million-shot warranty",
+            "8-million-shot warranty on the cold half",
             "Long-life preform tooling that supports a high rPET share",
             "Grease-free operation package: no grease on the complete mold, no stack over-compression from dirt or grease, and faster preventive maintenance",
             "No graphite inlays, so dry-ice cleaning is possible and the mold stays clean"

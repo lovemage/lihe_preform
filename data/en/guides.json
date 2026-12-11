@@ -6824,7 +6824,7 @@
       "key": "product-69",
       "updated": "2026-12-11",
       "heading": "Planning a 32-cavity PET preform mold for a Husky HyPET 400: output, scope, maintenance and data to send",
-      "intro": "A 32-cavity PET preform mold is an injection mold that forms 32 preforms in every machine cycle. This guide uses the LIHE project above, a 28 g preform with a 55 mm neck on a Husky HyPET 400, to show how to read a mold specification, what belongs in a complete scope and which data a plant needs for a similar request. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China.",
+      "intro": "A 32-cavity PET preform mold is an injection mold that forms 32 preforms in every machine cycle. This guide uses the LIHE project above, a 28 g preform with a 52 mm neck on a Husky HyPET 400, to show how to read a mold specification, what belongs in a complete scope and which data a plant needs for a similar request. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China.",
       "sections": [
         {
           "heading": "What the project numbers mean for preform output",
@@ -6902,7 +6902,7 @@
           }
         },
         {
-          "heading": "Why a 55 mm neck needs its own review",
+          "heading": "Why a 52 mm neck needs its own review",
           "list": [
             "The neck is formed by neck rings and the upper part of the core, so a wide neck changes the whole stack and not only one part.",
             "A wider neck needs more space between cavities, which limits how many cavities fit on the same platen. This mold uses a pitch of 85 × 180 mm.",

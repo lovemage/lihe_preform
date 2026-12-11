@@ -68,11 +68,11 @@ data) disagree, the admin data wins (owner decision, 2026-10-13).
 
 Project-specific values. Use them only for this project, never as general LIHE specifications.
 
-- 32-cavity (4 × 8) PET preform mold for a customer in the USA (name not public), now in series production there. Husky HyPET 400, 55 mm neck, 28.0 ± 0.30 g preform, 11.0-second cycle (shown on the control panel), pitch 85 × 180 mm, clamping force 360 t recommended / 390 t maximum, cooling water 6–14 °C (nameplate).
+- 32-cavity (4 × 8) PET preform mold for a customer in the USA (name not public), now in series production there. Husky HyPET 400, 52 mm neck (confirmed by the owner, 2026-12-11), 28.0 ± 0.30 g preform, 11.0-second cycle (shown on the control panel), pitch 85 × 180 mm, clamping force 360 t recommended / 390 t maximum, cooling water 6–14 °C (nameplate).
 - Manufacturing time 55 days, counted from approval of the product drawing, testing not included.
 - Scope: complete mold with hot runner system, EOAT assembly and CoolPik.
-- Hot runner: Ultra-type three-plate design; 100% compatible with Husky standard molds and parts; leakage-proof and dust-free; 3-year warranty on the plates.
-- Cold half: CPK ≥ 1.33 guaranteed on part dimensions and preform quality; 8-million-shot warranty; long-life tooling for a high rPET share; grease-free operation package; no graphite inlays (dry-ice cleaning possible).
+- Hot runner: Ultra-type three-plate design; 100% compatible with Husky standard molds and parts; leakage-proof and dust-free; 3-year leakage-proof warranty on the hot runner (confirmed by the owner, 2026-12-11; not a separate platen warranty).
+- Cold half: CPK ≥ 1.33 guaranteed on part dimensions and preform quality; 8-million-shot warranty on the cold half; long-life tooling for a high rPET share; grease-free operation package; no graphite inlays (dry-ice cleaning possible).
 - Photos and video on the page show this mold.
 
 General offer (confirmed by the owner, 2026-12-11): free pilot mold test for the preform and blow mold with every mold order.

@@ -52,7 +52,7 @@
       "name": "Molde de preforma PET de 32 cavidades para Husky HyPET 400",
       "category": "Molde de preforma",
       "detail_url": "",
-      "description": "Molde completo de preforma PET de 32 cavidades fabricado por LIHE Precision para un cliente de Estados Unidos, donde ya está en producción en serie. Está diseñado para una Husky HyPET 400, produce una preforma de 28 g con cuello de 55 mm y se suministró con sistema de canal caliente, conjunto EOAT y enfriamiento CoolPik.",
+      "description": "Molde completo de preforma PET de 32 cavidades fabricado por LIHE Precision para un cliente de Estados Unidos, donde ya está en producción en serie. Está diseñado para una Husky HyPET 400, produce una preforma de 28 g con cuello de 52 mm y se suministró con sistema de canal caliente, conjunto EOAT y enfriamiento CoolPik.",
       "images": [
         {
           "src": "/images/products/preform-mold-32-cavity-28g-take-out.webp",
@@ -86,7 +86,7 @@
         },
         {
           "label": "Cuello",
-          "value": "55 mm"
+          "value": "52 mm"
         },
         {
           "label": "Peso de la preforma",
@@ -128,14 +128,14 @@
             "Diseño tipo Ultra con tres placas",
             "100% compatible con moldes y piezas estándar de Husky",
             "Sin fugas y sin polvo",
-            "Garantía de 3 años en las placas"
+            "Garantía de 3 años contra fugas en el canal caliente"
           ]
         },
         {
           "title": "Mitad fría",
           "items": [
             "CPK de 1,33 o superior garantizado en las dimensiones de las piezas y la calidad de la preforma",
-            "Garantía de 8 millones de ciclos",
+            "Garantía de 8 millones de ciclos en la mitad fría",
             "Herramental de larga vida que facilita un alto porcentaje de rPET",
             "Paquete de operación sin grasa: ningún punto del molde la necesita, los conjuntos no se sobrecomprimen por suciedad o grasa y el mantenimiento preventivo es más rápido",
             "Sin insertos de grafito: admite limpieza con hielo seco y el molde se mantiene limpio"
