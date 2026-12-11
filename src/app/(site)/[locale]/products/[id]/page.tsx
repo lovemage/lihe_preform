@@ -209,6 +209,12 @@ export default async function ProductDetailPage({
                 ))}
               </ul>
             )}
+            {product.pilotMoldOffer && (
+              <div className={styles.pilotOffer}>
+                <h2>{t("pilotMoldTitle")}</h2>
+                <p>{t("pilotMoldText")}</p>
+              </div>
+            )}
             <div className={styles.actions}>
               <Button href={`/contact/?product=${product.id}`} variant="primary" size="lg">
                 {t("requestQuote")}

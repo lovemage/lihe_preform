@@ -44,7 +44,8 @@
       "thumbnail": {
         "src": "/images/products/17391796912408500.webp",
         "alt": "Пресс-форма для ПЭТ-преформ — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 69,
@@ -266,7 +267,8 @@
       "thumbnail": {
         "src": "/images/products/17370982241948178.webp",
         "alt": "Компрессионная пресс-форма — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 20,
@@ -294,7 +296,8 @@
       "thumbnail": {
         "src": "/images/products/17370980811159636.webp",
         "alt": "Пресс-форма для колпачков — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 22,
@@ -322,7 +325,8 @@
       "thumbnail": {
         "src": "/images/products/17394423716636995.webp",
         "alt": "Выдувная форма — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 23,
@@ -346,7 +350,8 @@
       "thumbnail": {
         "src": "/images/products/17370983675539011.webp",
         "alt": "Выдувная форма для холодного розлива — платформа KHS — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 24,
@@ -370,7 +375,8 @@
       "thumbnail": {
         "src": "/images/products/17370984414715322.webp",
         "alt": "Выдувная форма для одноразовой бутилированной воды — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 25,
@@ -394,7 +400,8 @@
       "thumbnail": {
         "src": "/images/products/17394346798823197.webp",
         "alt": "Разъёмная выдувная форма с быстрой сменой — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 26,
@@ -418,7 +425,8 @@
       "thumbnail": {
         "src": "/images/products/17394346245816742.webp",
         "alt": "Выдувная форма для холодного розлива — платформа Krones — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 31,
@@ -446,7 +454,8 @@
       "thumbnail": {
         "src": "/images/products/17394345855069746.webp",
         "alt": "Выдувная форма для горячего розлива — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 27,

@@ -5,6 +5,7 @@ import { buildMetaDescription, getLocaleAlternates } from "@/lib/seo";
 import { getPageGuide } from "@/lib/guides";
 import HeroBanner from "@/components/home/HeroBanner";
 import Stats from "@/components/home/Stats";
+import PilotMoldOffer from "@/components/home/PilotMoldOffer/PilotMoldOffer";
 import MoldHighlights from "@/components/home/MoldHighlights";
 import CategoryShowcase from "@/components/home/CategoryShowcase";
 import FeaturedProducts from "@/components/home/FeaturedProducts";
@@ -40,6 +41,7 @@ export default async function HomePage({
   setRequestLocale(locale);
   const t = await getTranslations("home");
   const tStats = await getTranslations("stats");
+  const tProducts = await getTranslations("products");
   const homeData = getHomeData(locale);
   const productsData = getProductsData(locale);
   const productsById = new Map(
@@ -83,6 +85,11 @@ export default async function HomePage({
         description={homeData.moldHighlights.description}
         accordionTitle={homeData.moldHighlights.accordionTitle}
         items={homeData.moldHighlights.items}
+      />
+      <PilotMoldOffer
+        title={tProducts("pilotMoldTitle")}
+        text={tProducts("pilotMoldText")}
+        ctaLabel={tProducts("requestQuote")}
       />
       <CategoryShowcase
         categories={homeData.showcaseCategories}

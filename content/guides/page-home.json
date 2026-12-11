@@ -1,12 +1,27 @@
 {
   "key": "page-home",
-  "updated": "2026-10-13",
+  "updated": "2026-12-11",
   "sources": [
-    { "label": "Wikipedia — Polyethylene terephthalate", "url": "https://en.wikipedia.org/wiki/Polyethylene_terephthalate" },
-    { "label": "Wikipedia — Preform", "url": "https://en.wikipedia.org/wiki/Preform" },
-    { "label": "Wikipedia — Injection moulding", "url": "https://en.wikipedia.org/wiki/Injection_moulding" },
-    { "label": "Wikipedia — Blow molding", "url": "https://en.wikipedia.org/wiki/Blow_molding" },
-    { "label": "Wikipedia — Hot runner", "url": "https://en.wikipedia.org/wiki/Hot_runner" }
+    {
+      "label": "Wikipedia — Polyethylene terephthalate",
+      "url": "https://en.wikipedia.org/wiki/Polyethylene_terephthalate"
+    },
+    {
+      "label": "Wikipedia — Preform",
+      "url": "https://en.wikipedia.org/wiki/Preform"
+    },
+    {
+      "label": "Wikipedia — Injection moulding",
+      "url": "https://en.wikipedia.org/wiki/Injection_moulding"
+    },
+    {
+      "label": "Wikipedia — Blow molding",
+      "url": "https://en.wikipedia.org/wiki/Blow_molding"
+    },
+    {
+      "label": "Wikipedia — Hot runner",
+      "url": "https://en.wikipedia.org/wiki/Hot_runner"
+    }
   ],
   "locales": {
     "en": {
@@ -33,17 +48,57 @@
             "The figures below are the ones buyers most often ask for in a first conversation. They are LIHE's published values; the figures for a specific project are confirmed in its quotation."
           ],
           "table": {
-            "head": ["Item", "LIHE figure", "Why it matters to a buyer"],
+            "head": [
+              "Item",
+              "LIHE figure",
+              "Why it matters to a buyer"
+            ],
             "rows": [
-              ["Maximum preform mold cavitation", "160 cavities", "Higher cavitation raises output per machine cycle"],
-              ["Preform mold cavities produced", "Over 12,000 per year", "Shows production volume and experience with repeat cavities"],
-              ["Pilot mold lead time", "20 days", "Lets you test a new preform or bottle design quickly"],
-              ["Standard PET mold lead time", "8 weeks", "Basis for planning a new line or product launch"],
-              ["Replacement parts and cap mold parts", "4 weeks", "Limits downtime when worn parts must be replaced"],
-              ["Process capability", "CPK ≥ 1.33", "Critical dimensions stay within tolerance with margin"],
-              ["Operational defect rate", "As low as 0.0064%", "Fewer rejected preforms and less scrap"],
-              ["Mold durability", "Up to 8 million shots", "Built for Husky, SACMI and Netstal platforms"],
-              ["Production facility", "15,000 sqm", "Design, machining, assembly and inspection on one site"]
+              [
+                "Maximum preform mold cavitation",
+                "160 cavities",
+                "Higher cavitation raises output per machine cycle"
+              ],
+              [
+                "Preform mold cavities produced",
+                "Over 12,000 per year",
+                "Shows production volume and experience with repeat cavities"
+              ],
+              [
+                "Pilot mold lead time",
+                "20 days",
+                "Lets you test a new preform or bottle design quickly"
+              ],
+              [
+                "Standard PET mold lead time",
+                "8 weeks",
+                "Basis for planning a new line or product launch"
+              ],
+              [
+                "Replacement parts and cap mold parts",
+                "4 weeks",
+                "Limits downtime when worn parts must be replaced"
+              ],
+              [
+                "Process capability",
+                "CPK ≥ 1.33",
+                "Critical dimensions stay within tolerance with margin"
+              ],
+              [
+                "Operational defect rate",
+                "As low as 0.0064%",
+                "Fewer rejected preforms and less scrap"
+              ],
+              [
+                "Mold durability",
+                "Up to 8 million shots",
+                "Built for Husky, SACMI and Netstal platforms"
+              ],
+              [
+                "Production facility",
+                "15,000 sqm",
+                "Design, machining, assembly and inspection on one site"
+              ]
             ]
           }
         },
@@ -123,6 +178,10 @@
           "answer": "LIHE has customers in more than 50 countries across Asia, Europe, the Americas, Africa and the Middle East."
         },
         {
+          "question": "Is there a free test before the production mold is made?",
+          "answer": "Yes. With every mold order, LIHE builds a pilot mold and tests it free of charge. The published lead time for pilot molds is 20 days."
+        },
+        {
           "question": "What guarantee does LIHE offer?",
           "answer": "The published guarantee is a 3-year leakage-proof guarantee on LIHE's Husky Ultra-type hot runner systems. Other commercial terms are set in each quotation."
         },
@@ -156,17 +215,57 @@
             "Ниже собраны цифры, о которых покупатели спрашивают чаще всего при первом контакте. Это опубликованные значения LIHE; цифры для конкретного проекта подтверждаются в коммерческом предложении."
           ],
           "table": {
-            "head": ["Показатель", "Значение LIHE", "Почему это важно покупателю"],
+            "head": [
+              "Показатель",
+              "Значение LIHE",
+              "Почему это важно покупателю"
+            ],
             "rows": [
-              ["Максимальная гнёздность пресс-формы для преформ", "160 гнёзд", "Больше гнёзд — выше выпуск за один цикл машины"],
-              ["Изготовлено гнёзд пресс-форм для преформ", "Более 12 000 в год", "Показывает объём производства и опыт серийного изготовления гнёзд"],
-              ["Срок изготовления пилотной формы", "20 дней", "Позволяет быстро проверить новую преформу или бутылку"],
-              ["Срок изготовления стандартной формы ПЭТ", "8 недель", "Основа для планирования новой линии или запуска продукта"],
-              ["Запасные части и детали форм для колпачков", "4 недели", "Сокращает простой при замене изношенных деталей"],
-              ["Воспроизводимость процесса", "CPK ≥ 1,33", "Критические размеры остаются в допуске с запасом"],
-              ["Уровень брака в эксплуатации", "Всего 0,0064%", "Меньше отбракованных преформ и отходов"],
-              ["Ресурс пресс-формы", "До 8 млн циклов", "На платформах Husky, SACMI и Netstal"],
-              ["Производственная площадка", "15 000 кв. м", "Проектирование, обработка, сборка и контроль в одном месте"]
+              [
+                "Максимальная гнёздность пресс-формы для преформ",
+                "160 гнёзд",
+                "Больше гнёзд — выше выпуск за один цикл машины"
+              ],
+              [
+                "Изготовлено гнёзд пресс-форм для преформ",
+                "Более 12 000 в год",
+                "Показывает объём производства и опыт серийного изготовления гнёзд"
+              ],
+              [
+                "Срок изготовления пилотной формы",
+                "20 дней",
+                "Позволяет быстро проверить новую преформу или бутылку"
+              ],
+              [
+                "Срок изготовления стандартной формы ПЭТ",
+                "8 недель",
+                "Основа для планирования новой линии или запуска продукта"
+              ],
+              [
+                "Запасные части и детали форм для колпачков",
+                "4 недели",
+                "Сокращает простой при замене изношенных деталей"
+              ],
+              [
+                "Воспроизводимость процесса",
+                "CPK ≥ 1,33",
+                "Критические размеры остаются в допуске с запасом"
+              ],
+              [
+                "Уровень брака в эксплуатации",
+                "Всего 0,0064%",
+                "Меньше отбракованных преформ и отходов"
+              ],
+              [
+                "Ресурс пресс-формы",
+                "До 8 млн циклов",
+                "На платформах Husky, SACMI и Netstal"
+              ],
+              [
+                "Производственная площадка",
+                "15 000 кв. м",
+                "Проектирование, обработка, сборка и контроль в одном месте"
+              ]
             ]
           }
         },
@@ -246,6 +345,10 @@
           "answer": "У LIHE есть клиенты более чем в 50 странах Азии, Европы, Америки, Африки и Ближнего Востока."
         },
         {
+          "question": "Есть ли бесплатное испытание до изготовления серийной формы?",
+          "answer": "Да. При каждом заказе пресс-формы LIHE бесплатно изготавливает и испытывает пилотную форму. Заявленный срок изготовления пилотной формы — 20 дней."
+        },
+        {
           "question": "Какую гарантию даёт LIHE?",
           "answer": "Опубликованная гарантия — 3 года на отсутствие протечек для горячеканальных систем LIHE конструкции типа Husky Ultra. Прочие коммерческие условия фиксируются в каждом предложении."
         },
@@ -279,17 +382,57 @@
             "Estas son las cifras que más se piden en una primera conversación. Son valores publicados por LIHE; las cifras de cada proyecto concreto se confirman en su cotización."
           ],
           "table": {
-            "head": ["Concepto", "Cifra de LIHE", "Por qué importa al comprador"],
+            "head": [
+              "Concepto",
+              "Cifra de LIHE",
+              "Por qué importa al comprador"
+            ],
             "rows": [
-              ["Número máximo de cavidades en molde de preforma", "160 cavidades", "Más cavidades significa más producción por ciclo de máquina"],
-              ["Cavidades de molde de preforma fabricadas", "Más de 12.000 al año", "Muestra volumen de producción y experiencia en cavidades repetitivas"],
-              ["Plazo de molde piloto", "20 días", "Permite probar rápidamente una nueva preforma o botella"],
-              ["Plazo de molde PET estándar", "8 semanas", "Base para planificar una nueva línea o un lanzamiento"],
-              ["Piezas de repuesto y piezas de molde de tapas", "4 semanas", "Reduce el tiempo de parada al cambiar piezas desgastadas"],
-              ["Capacidad de proceso", "CPK ≥ 1,33", "Las cotas críticas se mantienen dentro de tolerancia con margen"],
-              ["Tasa de defectos en operación", "Tan baja como 0,0064%", "Menos preformas rechazadas y menos desperdicio"],
-              ["Durabilidad del molde", "Hasta 8 millones de ciclos", "En plataformas Husky, SACMI y Netstal"],
-              ["Planta de producción", "15.000 m²", "Diseño, mecanizado, montaje e inspección en un mismo lugar"]
+              [
+                "Número máximo de cavidades en molde de preforma",
+                "160 cavidades",
+                "Más cavidades significa más producción por ciclo de máquina"
+              ],
+              [
+                "Cavidades de molde de preforma fabricadas",
+                "Más de 12.000 al año",
+                "Muestra volumen de producción y experiencia en cavidades repetitivas"
+              ],
+              [
+                "Plazo de molde piloto",
+                "20 días",
+                "Permite probar rápidamente una nueva preforma o botella"
+              ],
+              [
+                "Plazo de molde PET estándar",
+                "8 semanas",
+                "Base para planificar una nueva línea o un lanzamiento"
+              ],
+              [
+                "Piezas de repuesto y piezas de molde de tapas",
+                "4 semanas",
+                "Reduce el tiempo de parada al cambiar piezas desgastadas"
+              ],
+              [
+                "Capacidad de proceso",
+                "CPK ≥ 1,33",
+                "Las cotas críticas se mantienen dentro de tolerancia con margen"
+              ],
+              [
+                "Tasa de defectos en operación",
+                "Tan baja como 0,0064%",
+                "Menos preformas rechazadas y menos desperdicio"
+              ],
+              [
+                "Durabilidad del molde",
+                "Hasta 8 millones de ciclos",
+                "En plataformas Husky, SACMI y Netstal"
+              ],
+              [
+                "Planta de producción",
+                "15.000 m²",
+                "Diseño, mecanizado, montaje e inspección en un mismo lugar"
+              ]
             ]
           }
         },
@@ -367,6 +510,10 @@
         {
           "question": "¿A qué países suministra LIHE?",
           "answer": "LIHE tiene clientes en más de 50 países de Asia, Europa, América, África y Oriente Medio."
+        },
+        {
+          "question": "¿Hay una prueba gratuita antes de fabricar el molde de producción?",
+          "answer": "Sí. En todos los pedidos de moldes, LIHE fabrica un molde piloto y lo prueba sin costo. El plazo publicado para moldes piloto es de 20 días."
         },
         {
           "question": "¿Qué garantía ofrece LIHE?",

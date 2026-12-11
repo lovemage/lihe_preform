@@ -44,7 +44,8 @@
       "thumbnail": {
         "src": "/images/products/17391796912408500.webp",
         "alt": "Molde de preforma PET — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 69,
@@ -266,7 +267,8 @@
       "thumbnail": {
         "src": "/images/products/17370982241948178.webp",
         "alt": "Molde de compresión — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 20,
@@ -294,7 +296,8 @@
       "thumbnail": {
         "src": "/images/products/17370980811159636.webp",
         "alt": "Molde de tapas — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 22,
@@ -322,7 +325,8 @@
       "thumbnail": {
         "src": "/images/products/17394423716636995.webp",
         "alt": "Molde de soplado — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 23,
@@ -346,7 +350,8 @@
       "thumbnail": {
         "src": "/images/products/17370983675539011.webp",
         "alt": "Molde de soplado para llenado en frío — plataforma KHS — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 24,
@@ -370,7 +375,8 @@
       "thumbnail": {
         "src": "/images/products/17370984414715322.webp",
         "alt": "Molde de soplado para agua embotellada desechable — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 25,
@@ -394,7 +400,8 @@
       "thumbnail": {
         "src": "/images/products/17394346798823197.webp",
         "alt": "Molde de soplado de cambio rápido tipo dividido — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 26,
@@ -418,7 +425,8 @@
       "thumbnail": {
         "src": "/images/products/17394346245816742.webp",
         "alt": "Molde de soplado para llenado en frío — plataforma Krones — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 31,
@@ -446,7 +454,8 @@
       "thumbnail": {
         "src": "/images/products/17394345855069746.webp",
         "alt": "Molde de soplado para llenado en caliente — LIHE Precision"
-      }
+      },
+      "pilotMoldOffer": true
     },
     {
       "id": 27,
