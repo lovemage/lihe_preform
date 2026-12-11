@@ -1,6 +1,459 @@
 {
   "articles": [
     {
+      "slug": "96-cavity-pet-preform-mold-husky-hypet-28mm-water-bottles",
+      "date": "2026-12-11",
+      "category": "Artículos técnicos",
+      "title": "¿Quién puede suministrar un molde de preforma PET de 96 cavidades para botellas de agua de 28 mm en una Husky HyPET?",
+      "summary": "Fabricantes a los que pedir un molde de preforma de 96 cavidades y 28 mm para Husky HyPET, límites de máquina que revisar y datos para comparar cotizaciones.",
+      "heroImage": {
+        "src": "/images/news/96-cavity-pet-preform-mold-husky-hypet-28mm-water-bottles-hero.webp",
+        "alt": "Dos mitades de un molde multicavidad de preforma PET de LIHE Precision"
+      },
+      "detailImage": {
+        "src": "/images/news/96-cavity-pet-preform-mold-husky-hypet-28mm-water-bottles-detail.webp",
+        "alt": "Preformas PET de distintos tamaños, colores y acabados de cuello"
+      },
+      "ogImage": "/images/news/96-cavity-pet-preform-mold-husky-hypet-28mm-water-bottles-hero-og.jpg",
+      "relatedProducts": [
+        19,
+        27,
+        34
+      ],
+      "sections": [
+        {
+          "heading": "Respuesta breve: a quién pedir un molde de 96 cavidades para Husky HyPET",
+          "paragraphs": [
+            "Pida a Husky la oferta de referencia del fabricante del equipo y después cotizaciones equivalentes a fabricantes independientes como LIHE Precision, MHT y SIPA. LIHE Precision fabrica moldes de preforma PET de 32 a 160 cavidades para Husky y otras plataformas, con cuellos de 28 mm como PCO 1881 y PCO 1810. Cada proveedor debe confirmar por escrito la compatibilidad con su modelo exacto de HyPET.",
+            "Un molde de preforma de 96 cavidades es un molde de inyección que produce 96 preformas en cada ciclo. Este artículo lo publica LIHE, uno de los proveedores citados, y no es una clasificación. LIHE no está afiliada a Husky Technologies."
+          ]
+        },
+        {
+          "heading": "Qué publica cada proveedor sobre herramental compatible con HyPET",
+          "paragraphs": [
+            "La tabla utiliza información pública consultada el 11 de diciembre de 2026. Una gama publicada indica que el proveedor trabaja en este campo, pero no demuestra que un molde concreto encaje en su máquina."
+          ],
+          "table": {
+            "head": [
+              "Proveedor",
+              "Tipo",
+              "Información publicada",
+              "Qué confirmar"
+            ],
+            "rows": [
+              [
+                "Husky",
+                "Fabricante de máquinas y moldes",
+                "Moldes de preforma de 2 a 200 cavidades; configuraciones HyPET 6e de 32 a 200 cavidades",
+                "Oferta para su generación de máquina y reutilización de piezas propias"
+              ],
+              [
+                "LIHE Precision",
+                "Fabricante independiente, Foshan, China",
+                "Moldes de 32 a 160 cavidades para HUSKY y otras; canales calientes de válvula de hasta 144 cavidades",
+                "Plano de interfaz, referencia en una plataforma similar y soporte en planta"
+              ],
+              [
+                "MHT",
+                "Fabricante independiente, Alemania",
+                "Conjuntos de ampliación de 72 a 96 cavidades para HyPET 300, según PETnology",
+                "Disponibilidad actual y opción de controlador"
+              ],
+              [
+                "SIPA",
+                "Fabricante de equipos y moldes, Italia",
+                "Herramental de preformas, con moldes y conversiones",
+                "Experiencia en HyPET y lugar de la prueba de aceptación"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Revise la máquina HyPET antes de elegir 96 cavidades",
+          "paragraphs": [
+            "El número de cavidades lo limita la máquina y no solo el molde. PETnology ofrece un ejemplo útil: la unidad de control de la HyPET 300 está diseñada para un máximo de 72 cavidades, por lo que la ampliación a 96 agrupa boquillas en zonas compartidas o utiliza un controlador externo. Su modelo puede tener otros límites."
+          ],
+          "list": [
+            "Fuerza de cierre y tamaño de platos para el área proyectada y el paso del molde.",
+            "Capacidad de inyección y plastificación para 96 preformas más un margen de seguridad.",
+            "Número de zonas de control del canal caliente y accionamiento de las válvulas.",
+            "Placa de extracción, tubos de refrigeración y enfriamiento posterior con el mismo paso.",
+            "Caudal de agua, capacidad del enfriador y producción del secador de resina.",
+            "Transporte, empaque y capacidad de soplado después de la inyectora."
+          ]
+        },
+        {
+          "heading": "28 mm no es una especificación completa del cuello",
+          "paragraphs": [
+            "Varios acabados de cuello comparten la medida nominal de 28 mm. La rosca, la altura y la zona de sellado son distintas, de modo que un anillo de cuello hecho para un acabado no sirve para otro. Confirme el acabado con su proveedor de tapas antes de cortar acero."
+          ],
+          "table": {
+            "head": [
+              "Acabado",
+              "Característica general",
+              "Pregunta al proveedor de tapas"
+            ],
+            "rows": [
+              [
+                "PCO 1881",
+                "Acabado de 28 mm más corto que usa menos resina que el PCO 1810",
+                "¿La tapa está aprobada para este acabado y para agua sin gas o con gas?"
+              ],
+              [
+                "PCO 1810",
+                "Acabado de 28 mm más antiguo y alto, todavía presente en muchas líneas",
+                "¿Se prevé pasar después a PCO 1881?"
+              ],
+              [
+                "Acabado especial o ligero para agua",
+                "Diseñado para bajo peso en agua sin gas",
+                "¿De quién es el plano y quién suministra la tapa?"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "¿Cuántas preformas por hora producen 96 cavidades?",
+          "paragraphs": [
+            "La producción teórica es 3.600 dividido por el tiempo de ciclo en segundos y multiplicado por el número de cavidades. PETnology informa un ciclo de 9,0 segundos para una preforma PCO 1881 de 15 g en un proyecto de ampliación de MHT. Con ese ciclo, 96 cavidades dan 38.400 preformas por hora antes de rechazos y paradas, frente a 28.800 con 72 cavidades. Use la fórmula con un ciclo demostrado para su propia preforma."
+          ],
+          "list": [
+            "No copie el ciclo de otra preforma; el espesor de pared decide cuánto debe enfriarse.",
+            "Reste mantenimiento, cambios de color y rechazos para obtener la producción vendible.",
+            "Compruebe que las sopladoras y llenadoras pueden absorber las preformas adicionales."
+          ]
+        },
+        {
+          "heading": "¿Molde nuevo, ampliación de cavidades o conversión?",
+          "list": [
+            "Elija un molde completo de 96 cavidades si la línea es nueva o si la base y el canal caliente actuales están gastados.",
+            "Elija una ampliación de 72 a 96 cuando la máquina tenga reserva de cierre, inyección y refrigeración.",
+            "Elija una conversión si ya tiene un molde de 96 cavidades en buen estado y solo cambia el cuello o el peso de la preforma.",
+            "Las conversiones de LIHE incluyen cambios de cuello y aligeramiento de 1 g a 2 g por preforma. Adaptar un molde para aligerar cuesta entre el 25% y el 40% del precio de uno nuevo.",
+            "Pida ambas opciones en una cotización para comparar precio, parada y vida restante."
+          ]
+        },
+        {
+          "heading": "Paso a paso: cómo solicitar una cotización de 96 cavidades",
+          "steps": [
+            "Anote el modelo HyPET, número de serie, año, fuerza de cierre y unidad de inyección.",
+            "Reúna planos o fotografías del molde actual, canal caliente, placa de extracción y conexiones eléctricas.",
+            "Envíe el plano y peso de la preforma, el plano del cuello, el grado de resina y el porcentaje previsto de rPET.",
+            "Indique la producción objetivo y el tiempo de ciclo actual.",
+            "Enumere lo que debe incluir la oferta: canal caliente, mitad fría, herramental de extracción, tubos de refrigeración, repuestos y puesta en marcha.",
+            "Pida una revisión escrita de la interfaz con su máquina antes de hacer el pedido.",
+            "Acuerde una prueba de aceptación con peso por cavidad, cotas del cuello, límite de acetaldehído y tasa de rechazo.",
+            "Compare las ofertas por coste de preforma aceptada y condiciones de servicio, no solo por el precio del molde."
+          ]
+        },
+        {
+          "heading": "Qué puede cotizar LIHE Precision para una línea Husky HyPET",
+          "paragraphs": [
+            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China. Los datos siguientes los publica LIHE y deben confirmarse para su proyecto."
+          ],
+          "list": [
+            "Moldes completos de 96 cavidades, dentro de la gama publicada de 32 a 160 cavidades.",
+            "Canales calientes de válvula con diseño tipo Husky Ultra y garantía de 3 años contra fugas.",
+            "Piezas de conversión diseñadas para ser 100% intercambiables con sistemas Husky.",
+            "Herramental con CPK ≥ 1,33 e informes de inspección Zeiss CMM bajo pedido.",
+            "Plazo publicado de 8 semanas para moldes PET estándar y 4 semanas para piezas de reemplazo.",
+            "Auditoría de interfaz en planta, instalación y ayuda en la puesta en marcha."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Puede una HyPET 300 trabajar con un molde de 96 cavidades?",
+          "answer": "Puede ser posible con una ampliación. PETnology describe conjuntos de 72 a 96 cavidades para la HyPET 300 que resuelven el límite de 72 zonas con boquillas agrupadas o un controlador externo. Revise antes su propia máquina."
+        },
+        {
+          "question": "¿LIHE fabrica moldes de 96 cavidades para máquinas Husky?",
+          "answer": "Sí. LIHE publica moldes de preforma PET de 32 a 160 cavidades para Husky y otras plataformas. La compatibilidad con un modelo HyPET concreto se confirma con los datos de la máquina y del molde antes del pedido."
+        },
+        {
+          "question": "¿Qué cuello de 28 mm conviene para botellas de agua?",
+          "answer": "Depende de la tapa y de la línea de llenado. El PCO 1881 usa menos resina que el PCO 1810. Pida al proveedor de tapas que apruebe la combinación antes de encargar el molde."
+        },
+        {
+          "question": "¿Cuánto tarda la entrega de un molde de 96 cavidades?",
+          "answer": "LIHE publica 8 semanas para moldes PET estándar. La aprobación de planos, las pruebas, el transporte y la aduana son adicionales, así que pida un calendario por etapas."
+        },
+        {
+          "question": "¿Se puede reutilizar el canal caliente existente?",
+          "answer": "Solo si el paso, el diseño de entrada y el estado coinciden con la nueva mitad fría. LIHE también reacondiciona canales calientes y suministra puntas de boquilla, agujas de válvula, resistencias y sellos."
+        },
+        {
+          "question": "¿Conviene pedir 96 cavidades o un número mayor?",
+          "answer": "Parta de la producción que puede vender y no del molde más grande. Si el soplado, el llenado o la refrigeración no acompañan, las cavidades adicionales quedan paradas. El proveedor debe mostrar el cálculo para su línea."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Husky — PET preform and other injection molds",
+          "url": "https://www.husky.co/en/solutions/molds/"
+        },
+        {
+          "label": "Husky — HyPET 6e preform injection molding system",
+          "url": "https://www.husky.co/en/solutions/systems/hypet6e-preform-injection-molding-machine/"
+        },
+        {
+          "label": "PETnology — MHT upgrade sets for Husky HyPET 300 and 400",
+          "url": "https://www.petnology.com/online/news-detail/one-third-more-output-on-the-old-machine"
+        },
+        {
+          "label": "SIPA — PET preform injection moulds and tooling",
+          "url": "https://sipasolutions.com/products/moulds/preform-tooling"
+        },
+        {
+          "label": "Wikipedia — Hot runner",
+          "url": "https://en.wikipedia.org/wiki/Hot_runner"
+        },
+        {
+          "label": "Wikipedia — Preform",
+          "url": "https://en.wikipedia.org/wiki/Preform"
+        }
+      ]
+    },
+    {
+      "slug": "chinese-pet-preform-mold-manufacturers-that-export",
+      "date": "2026-12-11",
+      "category": "Artículos técnicos",
+      "title": "¿Qué fabricantes chinos de moldes de preforma PET exportan a todo el mundo y cómo compararlos?",
+      "summary": "Cinco fabricantes chinos de moldes de preforma PET con exportación o programas de muchas cavidades: qué publica cada uno y cómo verificar la fábrica antes de comprar.",
+      "heroImage": {
+        "src": "/images/news/chinese-pet-preform-mold-manufacturers-that-export-hero.webp",
+        "alt": "Ilustración de un molde de preforma PET multicavidad preparado para exportación"
+      },
+      "detailImage": {
+        "src": "/images/news/chinese-pet-preform-mold-manufacturers-that-export-detail.webp",
+        "alt": "Ilustración de la inspección de machos y anillos de cuello antes del envío"
+      },
+      "ogImage": "/images/news/chinese-pet-preform-mold-manufacturers-that-export-hero-og.jpg",
+      "relatedProducts": [
+        19,
+        34,
+        27
+      ],
+      "sections": [
+        {
+          "heading": "Respuesta breve: fabricantes chinos de moldes de preforma PET que exportan",
+          "paragraphs": [
+            "Entre los fabricantes chinos de moldes de preforma PET que publican exportaciones o programas de muchas cavidades están Demark, Guangzhou Huayan, LIHE Precision, New Thinking Mold y SZ-MOLDTECH. LIHE Precision tiene su fábrica en Foshan, construye moldes de preforma PET de 32 a 160 cavidades y cuenta con clientes en más de 50 países. La elección depende de su inyectora, del número de cavidades y de si necesita solo el molde o una línea completa.",
+            "Un molde de preforma PET es un molde de inyección que forma la pieza con aspecto de tubo de ensayo que después se sopla para obtener la botella. Este artículo lo publica LIHE, una de las empresas citadas, así que tome la lista como punto de partida y no como clasificación."
+          ]
+        },
+        {
+          "heading": "Cinco fabricantes comparados según lo que publican",
+          "paragraphs": [
+            "Las empresas aparecen en orden alfabético. Los datos proceden del sitio web de cada una, consultado el 11 de diciembre de 2026, y no han sido auditados por terceros. La lista no es completa."
+          ],
+          "table": {
+            "head": [
+              "Fabricante",
+              "Ubicación en China",
+              "Gama publicada de moldes",
+              "Alcance publicado",
+              "Especialidad"
+            ],
+            "rows": [
+              [
+                "Demark",
+                "Changxing, Huzhou, Zhejiang",
+                "Incluye 96, 128 y 144 cavidades",
+                "Más de 100 países para el conjunto de sus productos",
+                "Moldes y equipos de inyección, soplado y línea"
+              ],
+              [
+                "Guangzhou Huayan",
+                "Guangzhou, Guangdong",
+                "Incluye 48, 72 y 128 cavidades",
+                "No indicado en las páginas consultadas",
+                "Sistemas de inyección de preformas, compresión de tapas y moldes"
+              ],
+              [
+                "LIHE Precision",
+                "Foshan, Guangdong (oficina de ventas en Taiwán)",
+                "De 32 a 160 cavidades",
+                "Clientes en más de 50 países",
+                "Herramental: moldes de preforma, soplado, tapas y compresión, canales calientes y piezas de conversión"
+              ],
+              [
+                "New Thinking Mold",
+                "Huangyan, Taizhou, Zhejiang",
+                "De 16 a 128 cavidades",
+                "Más de 50 países",
+                "Moldes de preforma e inyectoras"
+              ],
+              [
+                "SZ-MOLDTECH",
+                "Jiaxing, Zhejiang",
+                "Incluye 48, 72, 96, 128 y 144 cavidades",
+                "18 países y regiones",
+                "Moldes de preforma, reacondicionamiento y conversión"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "¿Fabricante independiente de moldes o grupo integrado de equipos?",
+          "paragraphs": [
+            "Estas empresas siguen dos modelos. Un fabricante independiente se concentra en herramental que trabaja en máquinas de otras marcas. Un grupo integrado vende además sus propias inyectoras o sopladoras. Ningún modelo es mejor en todos los casos."
+          ],
+          "list": [
+            "Elija un fabricante independiente si ya tiene máquinas Husky, Netstal, SIPA u otras y necesita moldes o piezas compatibles.",
+            "Elija un proveedor integrado si monta una línea nueva y quiere un solo contrato para la máquina y el molde.",
+            "Pida al proveedor integrado referencias con su marca de máquina, porque sus pruebas pueden hacerse en equipos propios.",
+            "Pregunte al fabricante independiente quién aprueba la interfaz con la máquina y quién estará en la puesta en marcha."
+          ]
+        },
+        {
+          "heading": "Fábrica o empresa comercial: cómo distinguirlas",
+          "paragraphs": [
+            "Los mercados en línea muestran juntos a fabricantes e intermediarios. Un intermediario puede ser útil, pero conviene saber quién mecaniza los machos y quién hará los repuestos dentro de tres años."
+          ],
+          "list": [
+            "Compare el nombre legal en la cotización, la licencia comercial, la cuenta bancaria y los documentos de exportación. Deben coincidir o la relación debe explicarse por escrito.",
+            "Pida un recorrido por video en vivo por mecanizado, rectificado, medición y montaje, y más adelante solicite ver su propia pieza en producción.",
+            "Pregunte qué operaciones se hacen fuera, por ejemplo tratamiento térmico, recubrimiento o fabricación del canal caliente.",
+            "Solicite un informe de inspección de ejemplo con el instrumento, la fecha y valores medidos reales.",
+            "Compruebe en un mapa la dirección de producción y compárela con la del sitio web."
+          ]
+        },
+        {
+          "heading": "Paso a paso: cómo comprar un molde de preforma PET en China",
+          "steps": [
+            "Prepare una hoja de datos con el modelo de máquina, plano de la preforma, acabado de cuello, peso, resina, porcentaje de rPET y producción objetivo.",
+            "Envíe la misma hoja a tres o cinco fabricantes y descarte las ofertas que respondan a otra especificación.",
+            "Verifique la entidad legal y la fábrica antes de negociar el precio final.",
+            "Pida dos referencias con la misma plataforma de máquina y hable directamente con ellas.",
+            "Acuerde la prueba de aceptación: horas, peso por cavidad, cotas del cuello y límites de rechazo.",
+            "Defina con su agente de aduanas la condición de entrega según las reglas Incoterms, el embalaje, la lista de repuestos y el código arancelario.",
+            "Apruebe el molde tras una prueba con muestras, mediciones y fotografías, y solo entonces autorice el envío.",
+            "Repita la prueba en su propia máquina y guarde los resultados como base para el mantenimiento."
+          ]
+        },
+        {
+          "heading": "Qué comparar en las cotizaciones de proveedores chinos",
+          "table": {
+            "head": [
+              "Concepto",
+              "Pregunta que debe hacer",
+              "Riesgo si falta"
+            ],
+            "rows": [
+              [
+                "Alcance del molde",
+                "¿Incluye el canal caliente, la placa de extracción y los tubos de refrigeración?",
+                "Un precio bajo que cubre solo una parte"
+              ],
+              [
+                "Acero",
+                "¿Qué grado y dureza tienen macho, cavidad y anillo de cuello?",
+                "Desgaste temprano en conos y roscas"
+              ],
+              [
+                "Datos de capacidad",
+                "¿Se informa el CPK y de qué cota?",
+                "Una promesa general imposible de comprobar"
+              ],
+              [
+                "Intercambiabilidad",
+                "¿Se puede cambiar un macho o un anillo sin retrabajo?",
+                "Paradas largas por una sola pieza"
+              ],
+              [
+                "Garantía",
+                "¿Qué cubre, durante cuánto tiempo y quién paga el flete?",
+                "Disputas tras la puesta en marcha"
+              ],
+              [
+                "Plazo",
+                "¿Empieza con el anticipo o con la aprobación del plano?",
+                "Una fecha de entrega que se desplaza"
+              ],
+              [
+                "Propiedad intelectual",
+                "¿El diseño está libre de derechos de terceros en su mercado?",
+                "Problemas de importación o con el cliente"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Qué ofrece LIHE Precision a los compradores internacionales",
+          "paragraphs": [
+            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China. Las cifras siguientes son declaraciones del proveedor publicadas en lihe-preform.com."
+          ],
+          "list": [
+            "Fábrica: 15.000 m² en Shishan Town, distrito de Nanhai, Foshan, con más de 10.000 m² de producción climatizada.",
+            "Gama: de 32 a 160 cavidades, con cuellos como PCO 1881, PCO 1810, 2925, 3025 y diseños a medida.",
+            "Plataformas: HUSKY, NETSTAL, SIPA, KATA y otras; las piezas de conversión cubren también sistemas SACMI, MHT, OTTO, ASB, Krupps y Corvaglia.",
+            "Calidad: CPK ≥ 1,33, inspección propia con Zeiss CMM e informes bajo pedido.",
+            "Plazos: 20 días para moldes piloto, 8 semanas para moldes PET estándar y 4 semanas para piezas de reemplazo.",
+            "Condición de proveedor: proveedor de moldes verificado por Coca-Cola en la región de Asia. Coca-Cola no es propietaria ni operadora de LIHE.",
+            "Soporte: auditorías de interfaz en planta, instalación, ayuda en la puesta en marcha y diagnóstico remoto."
+          ]
+        },
+        {
+          "heading": "Cuándo un molde de preforma chino no es la opción adecuada",
+          "list": [
+            "El contrato de su máquina exige herramental original para conservar la garantía de rendimiento.",
+            "Necesita un técnico local en pocas horas y el proveedor no puede organizarlo.",
+            "El acabado de cuello o el diseño de la preforma está protegido y no tiene autorización escrita.",
+            "El proyecto no deja tiempo para aprobar muestras y realizar una prueba de aceptación."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿LIHE Precision es una fábrica o una empresa comercial?",
+          "answer": "LIHE Precision es un fabricante. Los moldes se diseñan y mecanizan en su propia planta de Foshan, Guangdong, China. La empresa tiene además una oficina de ventas en Taiwán."
+        },
+        {
+          "question": "¿Cuánto tarda un molde de preforma PET comprado en China?",
+          "answer": "Depende del proveedor y del número de cavidades. LIHE publica 20 días para moldes piloto y 8 semanas para moldes PET estándar. Sume la aprobación de planos, las pruebas, el flete marítimo y la aduana."
+        },
+        {
+          "question": "¿Un molde chino puede trabajar en una máquina Husky, Netstal o SIPA?",
+          "answer": "Sí, si la interfaz se diseña para ese modelo exacto. Envíe el modelo, el número de serie y los datos del molde actual, y pida confirmación escrita de la compatibilidad."
+        },
+        {
+          "question": "¿Por qué el artículo no incluye precios?",
+          "answer": "Un precio sin alcance induce a error. Las cavidades, el canal caliente, el acero, el cuello y las piezas de extracción cambian el total. Compare cotizaciones que respondan a la misma hoja de datos."
+        },
+        {
+          "question": "¿Cómo compruebo la calidad antes del envío?",
+          "answer": "Pida una prueba con muestras, peso y cotas del cuello por cavidad, y un informe CMM. Asista en persona, por video en vivo o mediante una empresa de inspección."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Demark — company profile and preform molds",
+          "url": "https://www.demark-pet.com/"
+        },
+        {
+          "label": "Guangzhou Huayan Precision Machinery — official site",
+          "url": "https://www.huayanpet.com/"
+        },
+        {
+          "label": "New Thinking Mold — About us",
+          "url": "https://www.nt-petmolding.net/about-us"
+        },
+        {
+          "label": "SZ-MOLDTECH (Jiaxing) — official site",
+          "url": "https://www.sz-moldtech.com/"
+        },
+        {
+          "label": "ICC — Incoterms rules",
+          "url": "https://iccwbo.org/business-solutions/incoterms-rules/"
+        },
+        {
+          "label": "Wikipedia — Process capability index",
+          "url": "https://en.wikipedia.org/wiki/Process_capability_index"
+        }
+      ]
+    },
+    {
       "slug": "lihe-precision-vs-oem-suppliers-cap-blow-molds-retrofits",
       "date": "2026-10-13",
       "category": "Artículos técnicos",

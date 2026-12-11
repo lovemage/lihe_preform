@@ -139,16 +139,32 @@ for (const loc of LOCALES) {
     `${JSON.stringify({ articles: out }, null, 2)}\n`,
   );
 }
-// Keep the article list in public/llms.txt in sync with the published articles.
+// Keep the article lists in public/llms.txt (one section per locale) in sync with the
+// published articles. The section headings must already exist in the file.
+const LLMS_SECTIONS = {
+  en: "Technical articles",
+  ru: "Технические статьи (Russian)",
+  es: "Artículos técnicos (Spanish)",
+};
 const llmsPath = path.join(ROOT, "public", "llms.txt");
 if (fs.existsSync(llmsPath)) {
-  const list = articles
+  const sorted = articles
     .slice()
-    .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
-    .map((a) => `- [${a.locales.en.title}](https://lihe-preform.com/en/news/${a.slug}/): ${a.locales.en.summary}`)
-    .join("\n");
+    .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
   const llms = fs.readFileSync(llmsPath, "utf8");
-  const next = llms.replace(/## Technical articles\n\n[\s\S]*?(?=\n## |$)/, `## Technical articles\n\n${list}\n`);
+  let next = llms;
+  for (const [loc, heading] of Object.entries(LLMS_SECTIONS)) {
+    const list = sorted
+      .map((a) => `- [${a.locales[loc].title}](https://lihe-preform.com/${loc}/news/${a.slug}/): ${a.locales[loc].summary}`)
+      .join("\n");
+    const start = next.indexOf(`## ${heading}\n`);
+    if (start === -1) {
+      console.warn(`build-news: section "## ${heading}" not found in llms.txt`);
+      continue;
+    }
+    const end = next.indexOf("\n## ", start);
+    next = `${next.slice(0, start)}## ${heading}\n\n${list}\n${end === -1 ? "" : next.slice(end)}`;
+  }
   if (next !== llms) fs.writeFileSync(llmsPath, next);
 }
 

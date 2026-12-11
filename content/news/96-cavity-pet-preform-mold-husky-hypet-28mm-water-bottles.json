@@ -1,0 +1,365 @@
+{
+  "slug": "96-cavity-pet-preform-mold-husky-hypet-28mm-water-bottles",
+  "date": "2026-12-11",
+  "relatedProducts": [19, 27, 34],
+  "images": {
+    "hero": "/images/news/96-cavity-pet-preform-mold-husky-hypet-28mm-water-bottles-hero.webp",
+    "detail": "/images/news/96-cavity-pet-preform-mold-husky-hypet-28mm-water-bottles-detail.webp",
+    "og": "/images/news/96-cavity-pet-preform-mold-husky-hypet-28mm-water-bottles-hero-og.jpg"
+  },
+  "sources": [
+    { "label": "Husky — PET preform and other injection molds", "url": "https://www.husky.co/en/solutions/molds/" },
+    { "label": "Husky — HyPET 6e preform injection molding system", "url": "https://www.husky.co/en/solutions/systems/hypet6e-preform-injection-molding-machine/" },
+    { "label": "PETnology — MHT upgrade sets for Husky HyPET 300 and 400", "url": "https://www.petnology.com/online/news-detail/one-third-more-output-on-the-old-machine" },
+    { "label": "SIPA — PET preform injection moulds and tooling", "url": "https://sipasolutions.com/products/moulds/preform-tooling" },
+    { "label": "Wikipedia — Hot runner", "url": "https://en.wikipedia.org/wiki/Hot_runner" },
+    { "label": "Wikipedia — Preform", "url": "https://en.wikipedia.org/wiki/Preform" }
+  ],
+  "locales": {
+    "en": {
+      "category": "Technical Insights",
+      "title": "Who Can Supply a 96-Cavity PET Preform Mold for 28mm Water Bottles on a Husky HyPET?",
+      "summary": "Toolmakers to ask for a 96-cavity 28mm preform mold on a Husky HyPET, the machine limits to check first and the data a comparable quotation needs.",
+      "heroAlt": "Two halves of a multi-cavity PET preform mold by LIHE Precision",
+      "detailAlt": "PET preforms in several sizes, colors and neck finishes",
+      "sections": [
+        {
+          "heading": "Short answer: toolmakers for a 96-cavity Husky HyPET preform mold",
+          "paragraphs": [
+            "Ask Husky for the original-equipment baseline, then request matching quotations from independent toolmakers such as LIHE Precision, MHT and SIPA. LIHE Precision makes PET preform molds from 32 to 160 cavities for Husky and other platforms, including 28mm finishes such as PCO 1881 and PCO 1810. Each supplier must confirm the fit for your exact HyPET model in writing.",
+            "A 96-cavity preform mold is an injection mold that produces 96 preforms in every cycle. This article is published by LIHE, one of the suppliers named, and is not a ranking. LIHE is not affiliated with Husky Technologies."
+          ]
+        },
+        {
+          "heading": "What each supplier publishes about HyPET-compatible tooling",
+          "paragraphs": [
+            "The table uses public statements checked on 11 December 2026. A published range shows that a supplier works in this field. It does not prove that a specific mold fits your machine."
+          ],
+          "table": {
+            "head": ["Supplier", "Type", "Published information", "What to confirm"],
+            "rows": [
+              ["Husky", "Machine and mold maker", "Preform molds from 2 to 200 cavities; HyPET 6e configurations from 32 to 200 cavities", "Offer for your machine generation and reuse of parts you own"],
+              ["LIHE Precision", "Independent toolmaker, Foshan, China", "Preform molds from 32 to 160 cavities for HUSKY and others; valve gate hot runners up to 144 cavities", "Interface drawing, reference on a similar platform, on-site support"],
+              ["MHT", "Independent toolmaker, Germany", "Upgrade sets from 72 to 96 cavities for HyPET 300, as reported by PETnology", "Current availability and controller option"],
+              ["SIPA", "Equipment and mold maker, Italy", "Preform tooling, including molds and conversions", "Experience on HyPET and place of the acceptance trial"]
+            ]
+          }
+        },
+        {
+          "heading": "Check the HyPET machine before you choose 96 cavities",
+          "paragraphs": [
+            "Cavitation is limited by the machine, not only by the mold. PETnology gives a useful example: the control unit of the HyPET 300 is designed for a maximum of 72 cavities, so the 96-cavity upgrade either combines nozzles into shared control groups or uses an external controller. Your model may have different limits."
+          ],
+          "list": [
+            "Clamping force and platen size for the projected area and the mold pitch.",
+            "Shot size and plasticizing capacity for 96 preforms plus a safety margin.",
+            "Number of hot runner control zones and valve gate actuation.",
+            "Take-out plate, cooling tubes and post-mold cooling for the same pitch.",
+            "Cooling water flow, chiller capacity and resin dryer throughput.",
+            "Conveying, boxing and blow molding capacity after the injection machine."
+          ]
+        },
+        {
+          "heading": "28mm is not a complete neck specification",
+          "paragraphs": [
+            "Several neck finishes share the nominal 28mm size. The thread, height and sealing area are different, so a neck ring made for one finish cannot run another. Confirm the finish with your closure supplier before any steel is cut."
+          ],
+          "table": {
+            "head": ["Finish", "General character", "Question for the closure supplier"],
+            "rows": [
+              ["PCO 1881", "Shorter 28mm finish that uses less resin than PCO 1810", "Is the cap approved for this finish and for still or carbonated water?"],
+              ["PCO 1810", "Older and taller 28mm finish, still used on many lines", "Is a later change to PCO 1881 planned?"],
+              ["Custom or light water finish", "Designed for low weight on still water", "Who owns the drawing and who supplies the cap?"]
+            ]
+          }
+        },
+        {
+          "heading": "How many preforms per hour can 96 cavities produce?",
+          "paragraphs": [
+            "Theoretical output equals 3,600 divided by the cycle time in seconds, multiplied by the number of cavities. PETnology reports a cycle time of 9.0 seconds for a 15 g PCO 1881 preform in an MHT upgrade project. At that cycle, 96 cavities give 38,400 preforms per hour before rejects and stops, compared with 28,800 for 72 cavities. Use the formula with a cycle time proven for your own preform."
+          ],
+          "list": [
+            "Do not copy a cycle time from another preform; wall thickness decides how long it must cool.",
+            "Subtract planned maintenance, color changes and rejects to get saleable output.",
+            "Check that blow molders and fillers can use the additional preforms."
+          ]
+        },
+        {
+          "heading": "New mold, cavity upgrade or conversion?",
+          "list": [
+            "Choose a complete 96-cavity mold when the line is new, or when the present mold base and hot runner are worn.",
+            "Choose a cavity upgrade from 72 to 96 when the machine has spare clamping force, shot capacity and cooling.",
+            "Choose a conversion when you already own a sound 96-cavity mold and only the neck or preform weight changes.",
+            "LIHE conversion work covers neck finish changes and lightweighting of 1g to 2g per preform. Lightweighting retrofits cost 25%–40% of a new mold price.",
+            "Ask for both options in one quotation, so the price, downtime and remaining life can be compared."
+          ]
+        },
+        {
+          "heading": "Step by step: request a 96-cavity quotation",
+          "steps": [
+            "Record the HyPET model, serial number, year, clamping force and injection unit.",
+            "Collect drawings or photographs of the present mold, hot runner, take-out plate and electrical connections.",
+            "Send the preform drawing, weight, neck finish drawing, resin grade and planned rPET share.",
+            "State the target output and the cycle time you run today.",
+            "List what the offer must include: hot runner, cold half, take-out tooling, cooling tubes, spare parts and start-up.",
+            "Ask for a written interface check for your machine before the order is placed.",
+            "Agree an acceptance run with weight per cavity, neck dimensions, acetaldehyde limit and reject rate.",
+            "Compare offers by cost per accepted preform and by service terms, not by mold price alone."
+          ]
+        },
+        {
+          "heading": "What LIHE Precision can quote for a Husky HyPET line",
+          "paragraphs": [
+            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China. The statements below are published by LIHE and should be confirmed for your project."
+          ],
+          "list": [
+            "Complete preform molds with 96 cavities, inside the published range of 32 to 160 cavities.",
+            "Valve gate hot runners of a Husky Ultra-type design, with a 3-year leakage-proof guarantee.",
+            "Conversion parts designed to be 100% interchangeable with Husky systems.",
+            "Tooling that achieves CPK ≥ 1.33, with Zeiss CMM inspection reports on request.",
+            "Published lead time of 8 weeks for standard PET molds and 4 weeks for replacement parts.",
+            "On-site machine interface audit, installation and start-up support."
+          ]
+        }
+      ],
+      "faq": [
+        { "question": "Can a HyPET 300 run a 96-cavity preform mold?", "answer": "It can be possible with an upgrade. PETnology describes 72 to 96 cavity sets for the HyPET 300 that solve the 72-zone control limit with combined nozzles or an external controller. Have your own machine checked first." },
+        { "question": "Does LIHE make 96-cavity preform molds for Husky machines?", "answer": "Yes. LIHE publishes PET preform molds from 32 to 160 cavities for Husky and other platforms. The fit for a specific HyPET model is confirmed from machine and mold data before the order." },
+        { "question": "Which 28mm neck finish is better for water bottles?", "answer": "It depends on the cap and filling line. PCO 1881 uses less resin than PCO 1810. Ask the closure supplier to approve the combination before you order the mold." },
+        { "question": "How long does a 96-cavity mold take to deliver?", "answer": "LIHE publishes 8 weeks for standard PET molds. Drawing approval, trials, shipping and customs are additional, so ask for a schedule that shows each stage." },
+        { "question": "Can the existing hot runner be reused?", "answer": "Only if its pitch, gate design and condition match the new cold half. LIHE also refurbishes existing hot runners and supplies nozzle tips, valve pins, heaters and seals." },
+        { "question": "Should I ask for 96 cavities or a higher number?", "answer": "Start from the output you can sell, not from the largest mold. If blow molding, filling or cooling cannot follow, extra cavities stay idle. A supplier should show the calculation for your line before recommending a size." }
+      ]
+    },
+    "ru": {
+      "category": "Технические статьи",
+      "title": "Кто может поставить 96-гнёздную пресс-форму для ПЭТ-преформ 28 мм под воду для Husky HyPET?",
+      "summary": "У кого запросить 96-гнёздную форму для преформ 28 мм на Husky HyPET, какие ограничения машины проверить и какие данные нужны для сопоставимых предложений.",
+      "heroAlt": "Две половины многогнёздной пресс-формы LIHE Precision для ПЭТ-преформ",
+      "detailAlt": "ПЭТ-преформы разных размеров, цветов и типов горловины",
+      "sections": [
+        {
+          "heading": "Кратко: у кого запросить 96-гнёздную форму для Husky HyPET",
+          "paragraphs": [
+            "Запросите у Husky базовое предложение производителя оборудования, а затем сопоставимые предложения у независимых изготовителей оснастки, например LIHE Precision, MHT и SIPA. LIHE Precision выпускает пресс-формы для ПЭТ-преформ от 32 до 160 гнёзд для Husky и других платформ, включая горловины 28 мм PCO 1881 и PCO 1810. Каждый поставщик должен письменно подтвердить совместимость с вашей моделью HyPET.",
+            "Пресс-форма на 96 гнёзд — это литьевая форма, которая даёт 96 преформ за цикл. Статью публикует LIHE, один из названных поставщиков; это не рейтинг. LIHE не связана с Husky Technologies."
+          ]
+        },
+        {
+          "heading": "Что поставщики публикуют об оснастке, совместимой с HyPET",
+          "paragraphs": [
+            "В таблице использованы открытые данные, проверенные 11 декабря 2026 года. Опубликованный диапазон показывает, что поставщик работает в этой области, но не доказывает, что конкретная форма подойдёт вашей машине."
+          ],
+          "table": {
+            "head": ["Поставщик", "Тип", "Опубликованные данные", "Что подтвердить"],
+            "rows": [
+              ["Husky", "Производитель машин и форм", "Формы для преформ от 2 до 200 гнёзд; конфигурации HyPET 6e от 32 до 200 гнёзд", "Предложение для вашего поколения машины и использование имеющихся деталей"],
+              ["LIHE Precision", "Независимый изготовитель, Фошань, Китай", "Формы от 32 до 160 гнёзд для HUSKY и других; горячие каналы с запорными иглами до 144 гнёзд", "Чертёж интерфейса, отзыв по похожей платформе, поддержка на месте"],
+              ["MHT", "Независимый изготовитель, Германия", "Комплекты перехода с 72 на 96 гнёзд для HyPET 300, по данным PETnology", "Доступность сейчас и вариант контроллера"],
+              ["SIPA", "Производитель оборудования и форм, Италия", "Оснастка для преформ, включая формы и переоснащение", "Опыт работы с HyPET и место приёмочного испытания"]
+            ]
+          }
+        },
+        {
+          "heading": "Проверьте машину HyPET, прежде чем выбирать 96 гнёзд",
+          "paragraphs": [
+            "Число гнёзд ограничивает не только форма, но и машина. Полезный пример приводит PETnology: блок управления HyPET 300 рассчитан максимум на 72 гнезда, поэтому при переходе на 96 гнёзд сопла объединяют в общие группы или ставят внешний контроллер. У вашей модели ограничения могут быть другими."
+          ],
+          "list": [
+            "Усилие смыкания и размер плит для площади проекции и шага формы.",
+            "Объём впрыска и производительность пластикации на 96 преформ с запасом.",
+            "Число зон управления горячим каналом и привод запорных игл.",
+            "Плита съёма, охлаждающие втулки и дополнительное охлаждение с тем же шагом.",
+            "Расход воды, мощность чиллера и производительность сушилки.",
+            "Транспортировка, упаковка и мощность выдувных машин после литья."
+          ]
+        },
+        {
+          "heading": "28 мм — это ещё не полная спецификация горловины",
+          "paragraphs": [
+            "Номинальный размер 28 мм имеют несколько стандартов горловины. Резьба, высота и зона уплотнения у них различаются, поэтому горловое кольцо для одного стандарта не подходит для другого. Подтвердите стандарт у поставщика колпачков до начала обработки стали."
+          ],
+          "table": {
+            "head": ["Горловина", "Общая характеристика", "Вопрос поставщику колпачка"],
+            "rows": [
+              ["PCO 1881", "Более короткая горловина 28 мм, расходует меньше сырья, чем PCO 1810", "Одобрен ли колпачок для этой горловины и для негазированной или газированной воды?"],
+              ["PCO 1810", "Более старая и высокая горловина 28 мм, всё ещё применяется на многих линиях", "Планируется ли переход на PCO 1881?"],
+              ["Специальная или облегчённая", "Рассчитана на малую массу для негазированной воды", "Кому принадлежит чертёж и кто поставляет колпачок?"]
+            ]
+          }
+        },
+        {
+          "heading": "Сколько преформ в час дают 96 гнёзд?",
+          "paragraphs": [
+            "Теоретическая производительность равна 3600, делённым на время цикла в секундах и умноженным на число гнёзд. PETnology сообщает о цикле 9,0 секунды для преформы 15 г с горловиной PCO 1881 в проекте MHT. При таком цикле 96 гнёзд дают 38 400 преформ в час без учёта брака и остановок, а 72 гнезда — 28 800. Подставляйте в формулу цикл, подтверждённый для вашей преформы."
+          ],
+          "list": [
+            "Не переносите цикл с другой преформы: время охлаждения определяет толщина стенки.",
+            "Вычтите обслуживание, смену цвета и брак, чтобы получить выпуск годной продукции.",
+            "Проверьте, смогут ли выдувные машины и розлив принять дополнительные преформы."
+          ]
+        },
+        {
+          "heading": "Новая форма, увеличение гнёздности или переоснащение?",
+          "list": [
+            "Новая 96-гнёздная форма нужна для новой линии или при износе плит и горячего канала.",
+            "Переход с 72 на 96 гнёзд возможен, если у машины есть запас усилия смыкания, впрыска и охлаждения.",
+            "Переоснащение подходит, если исправная форма на 96 гнёзд уже есть и меняется только горловина или масса преформы.",
+            "LIHE выполняет смену горловины и облегчение преформы на 1–2 г. Переделка под облегчение стоит 25–40% цены новой формы.",
+            "Запросите оба варианта в одном предложении, чтобы сравнить цену, простой и оставшийся ресурс."
+          ]
+        },
+        {
+          "heading": "Пошагово: запрос предложения на 96 гнёзд",
+          "steps": [
+            "Запишите модель HyPET, серийный номер, год выпуска, усилие смыкания и узел впрыска.",
+            "Соберите чертежи или фотографии действующей формы, горячего канала, плиты съёма и электрических разъёмов.",
+            "Отправьте чертёж и массу преформы, чертёж горловины, марку сырья и планируемую долю rPET.",
+            "Укажите нужную производительность и текущее время цикла.",
+            "Перечислите состав предложения: горячий канал, холодная половина, оснастка съёма, охлаждающие втулки, запасные части и пуск.",
+            "Попросите письменную проверку интерфейса с вашей машиной до размещения заказа.",
+            "Согласуйте приёмочное испытание: масса по гнёздам, размеры горловины, предел ацетальдегида и доля брака.",
+            "Сравнивайте предложения по стоимости годной преформы и условиям сервиса, а не только по цене формы."
+          ]
+        },
+        {
+          "heading": "Что LIHE Precision может предложить для линии Husky HyPET",
+          "paragraphs": [
+            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) — это производитель пресс-форм для ПЭТ-преформ, выдувных форм, форм для колпачков и компрессионных форм, горячеканальных систем и комплектующих для производства напитков и упаковки, с производством в Фошане, Китай. Данные ниже опубликованы LIHE, их следует подтвердить для вашего проекта."
+          ],
+          "list": [
+            "Полные формы на 96 гнёзд в рамках опубликованного диапазона от 32 до 160 гнёзд.",
+            "Горячие каналы с запорными иглами конструкции типа Husky Ultra с 3-летней гарантией от протечек.",
+            "Детали для переоснащения, рассчитанные на 100% взаимозаменяемость с системами Husky.",
+            "Оснастка с CPK ≥ 1,33; протоколы измерений на Zeiss CMM по запросу.",
+            "Опубликованный срок: 8 недель для стандартных форм для ПЭТ и 4 недели для запасных частей.",
+            "Аудит интерфейса машины на месте, монтаж и помощь при пуске."
+          ]
+        }
+      ],
+      "faq": [
+        { "question": "Может ли HyPET 300 работать с формой на 96 гнёзд?", "answer": "Это возможно после модернизации. PETnology описывает комплекты с 72 на 96 гнёзд для HyPET 300: ограничение в 72 зоны обходят объединением сопел или внешним контроллером. Сначала проверьте свою машину." },
+        { "question": "Изготавливает ли LIHE 96-гнёздные формы для машин Husky?", "answer": "Да. LIHE публикует диапазон от 32 до 160 гнёзд для Husky и других платформ. Совместимость с конкретной моделью HyPET подтверждается по данным машины и формы до заказа." },
+        { "question": "Какая горловина 28 мм лучше для воды?", "answer": "Это зависит от колпачка и линии розлива. PCO 1881 расходует меньше сырья, чем PCO 1810. До заказа формы получите одобрение сочетания у поставщика колпачков." },
+        { "question": "Какой срок поставки формы на 96 гнёзд?", "answer": "LIHE публикует 8 недель для стандартных форм для ПЭТ. Утверждение чертежей, испытания, перевозка и таможня занимают дополнительное время, поэтому запросите поэтапный график." },
+        { "question": "Можно ли использовать существующий горячий канал?", "answer": "Только если шаг, конструкция впуска и состояние подходят новой холодной половине. LIHE также восстанавливает горячие каналы и поставляет наконечники сопел, запорные иглы, нагреватели и уплотнения." },
+        { "question": "Выбрать 96 гнёзд или больше?", "answer": "Исходите из объёма, который вы можете продать, а не из самой большой формы. Если выдув, розлив или охлаждение не справляются, дополнительные гнёзда простаивают. Поставщик должен показать расчёт для вашей линии." }
+      ]
+    },
+    "es": {
+      "category": "Artículos técnicos",
+      "title": "¿Quién puede suministrar un molde de preforma PET de 96 cavidades para botellas de agua de 28 mm en una Husky HyPET?",
+      "summary": "Fabricantes a los que pedir un molde de preforma de 96 cavidades y 28 mm para Husky HyPET, límites de máquina que revisar y datos para comparar cotizaciones.",
+      "heroAlt": "Dos mitades de un molde multicavidad de preforma PET de LIHE Precision",
+      "detailAlt": "Preformas PET de distintos tamaños, colores y acabados de cuello",
+      "sections": [
+        {
+          "heading": "Respuesta breve: a quién pedir un molde de 96 cavidades para Husky HyPET",
+          "paragraphs": [
+            "Pida a Husky la oferta de referencia del fabricante del equipo y después cotizaciones equivalentes a fabricantes independientes como LIHE Precision, MHT y SIPA. LIHE Precision fabrica moldes de preforma PET de 32 a 160 cavidades para Husky y otras plataformas, con cuellos de 28 mm como PCO 1881 y PCO 1810. Cada proveedor debe confirmar por escrito la compatibilidad con su modelo exacto de HyPET.",
+            "Un molde de preforma de 96 cavidades es un molde de inyección que produce 96 preformas en cada ciclo. Este artículo lo publica LIHE, uno de los proveedores citados, y no es una clasificación. LIHE no está afiliada a Husky Technologies."
+          ]
+        },
+        {
+          "heading": "Qué publica cada proveedor sobre herramental compatible con HyPET",
+          "paragraphs": [
+            "La tabla utiliza información pública consultada el 11 de diciembre de 2026. Una gama publicada indica que el proveedor trabaja en este campo, pero no demuestra que un molde concreto encaje en su máquina."
+          ],
+          "table": {
+            "head": ["Proveedor", "Tipo", "Información publicada", "Qué confirmar"],
+            "rows": [
+              ["Husky", "Fabricante de máquinas y moldes", "Moldes de preforma de 2 a 200 cavidades; configuraciones HyPET 6e de 32 a 200 cavidades", "Oferta para su generación de máquina y reutilización de piezas propias"],
+              ["LIHE Precision", "Fabricante independiente, Foshan, China", "Moldes de 32 a 160 cavidades para HUSKY y otras; canales calientes de válvula de hasta 144 cavidades", "Plano de interfaz, referencia en una plataforma similar y soporte en planta"],
+              ["MHT", "Fabricante independiente, Alemania", "Conjuntos de ampliación de 72 a 96 cavidades para HyPET 300, según PETnology", "Disponibilidad actual y opción de controlador"],
+              ["SIPA", "Fabricante de equipos y moldes, Italia", "Herramental de preformas, con moldes y conversiones", "Experiencia en HyPET y lugar de la prueba de aceptación"]
+            ]
+          }
+        },
+        {
+          "heading": "Revise la máquina HyPET antes de elegir 96 cavidades",
+          "paragraphs": [
+            "El número de cavidades lo limita la máquina y no solo el molde. PETnology ofrece un ejemplo útil: la unidad de control de la HyPET 300 está diseñada para un máximo de 72 cavidades, por lo que la ampliación a 96 agrupa boquillas en zonas compartidas o utiliza un controlador externo. Su modelo puede tener otros límites."
+          ],
+          "list": [
+            "Fuerza de cierre y tamaño de platos para el área proyectada y el paso del molde.",
+            "Capacidad de inyección y plastificación para 96 preformas más un margen de seguridad.",
+            "Número de zonas de control del canal caliente y accionamiento de las válvulas.",
+            "Placa de extracción, tubos de refrigeración y enfriamiento posterior con el mismo paso.",
+            "Caudal de agua, capacidad del enfriador y producción del secador de resina.",
+            "Transporte, empaque y capacidad de soplado después de la inyectora."
+          ]
+        },
+        {
+          "heading": "28 mm no es una especificación completa del cuello",
+          "paragraphs": [
+            "Varios acabados de cuello comparten la medida nominal de 28 mm. La rosca, la altura y la zona de sellado son distintas, de modo que un anillo de cuello hecho para un acabado no sirve para otro. Confirme el acabado con su proveedor de tapas antes de cortar acero."
+          ],
+          "table": {
+            "head": ["Acabado", "Característica general", "Pregunta al proveedor de tapas"],
+            "rows": [
+              ["PCO 1881", "Acabado de 28 mm más corto que usa menos resina que el PCO 1810", "¿La tapa está aprobada para este acabado y para agua sin gas o con gas?"],
+              ["PCO 1810", "Acabado de 28 mm más antiguo y alto, todavía presente en muchas líneas", "¿Se prevé pasar después a PCO 1881?"],
+              ["Acabado especial o ligero para agua", "Diseñado para bajo peso en agua sin gas", "¿De quién es el plano y quién suministra la tapa?"]
+            ]
+          }
+        },
+        {
+          "heading": "¿Cuántas preformas por hora producen 96 cavidades?",
+          "paragraphs": [
+            "La producción teórica es 3.600 dividido por el tiempo de ciclo en segundos y multiplicado por el número de cavidades. PETnology informa un ciclo de 9,0 segundos para una preforma PCO 1881 de 15 g en un proyecto de ampliación de MHT. Con ese ciclo, 96 cavidades dan 38.400 preformas por hora antes de rechazos y paradas, frente a 28.800 con 72 cavidades. Use la fórmula con un ciclo demostrado para su propia preforma."
+          ],
+          "list": [
+            "No copie el ciclo de otra preforma; el espesor de pared decide cuánto debe enfriarse.",
+            "Reste mantenimiento, cambios de color y rechazos para obtener la producción vendible.",
+            "Compruebe que las sopladoras y llenadoras pueden absorber las preformas adicionales."
+          ]
+        },
+        {
+          "heading": "¿Molde nuevo, ampliación de cavidades o conversión?",
+          "list": [
+            "Elija un molde completo de 96 cavidades si la línea es nueva o si la base y el canal caliente actuales están gastados.",
+            "Elija una ampliación de 72 a 96 cuando la máquina tenga reserva de cierre, inyección y refrigeración.",
+            "Elija una conversión si ya tiene un molde de 96 cavidades en buen estado y solo cambia el cuello o el peso de la preforma.",
+            "Las conversiones de LIHE incluyen cambios de cuello y aligeramiento de 1 g a 2 g por preforma. Adaptar un molde para aligerar cuesta entre el 25% y el 40% del precio de uno nuevo.",
+            "Pida ambas opciones en una cotización para comparar precio, parada y vida restante."
+          ]
+        },
+        {
+          "heading": "Paso a paso: cómo solicitar una cotización de 96 cavidades",
+          "steps": [
+            "Anote el modelo HyPET, número de serie, año, fuerza de cierre y unidad de inyección.",
+            "Reúna planos o fotografías del molde actual, canal caliente, placa de extracción y conexiones eléctricas.",
+            "Envíe el plano y peso de la preforma, el plano del cuello, el grado de resina y el porcentaje previsto de rPET.",
+            "Indique la producción objetivo y el tiempo de ciclo actual.",
+            "Enumere lo que debe incluir la oferta: canal caliente, mitad fría, herramental de extracción, tubos de refrigeración, repuestos y puesta en marcha.",
+            "Pida una revisión escrita de la interfaz con su máquina antes de hacer el pedido.",
+            "Acuerde una prueba de aceptación con peso por cavidad, cotas del cuello, límite de acetaldehído y tasa de rechazo.",
+            "Compare las ofertas por coste de preforma aceptada y condiciones de servicio, no solo por el precio del molde."
+          ]
+        },
+        {
+          "heading": "Qué puede cotizar LIHE Precision para una línea Husky HyPET",
+          "paragraphs": [
+            "LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China. Los datos siguientes los publica LIHE y deben confirmarse para su proyecto."
+          ],
+          "list": [
+            "Moldes completos de 96 cavidades, dentro de la gama publicada de 32 a 160 cavidades.",
+            "Canales calientes de válvula con diseño tipo Husky Ultra y garantía de 3 años contra fugas.",
+            "Piezas de conversión diseñadas para ser 100% intercambiables con sistemas Husky.",
+            "Herramental con CPK ≥ 1,33 e informes de inspección Zeiss CMM bajo pedido.",
+            "Plazo publicado de 8 semanas para moldes PET estándar y 4 semanas para piezas de reemplazo.",
+            "Auditoría de interfaz en planta, instalación y ayuda en la puesta en marcha."
+          ]
+        }
+      ],
+      "faq": [
+        { "question": "¿Puede una HyPET 300 trabajar con un molde de 96 cavidades?", "answer": "Puede ser posible con una ampliación. PETnology describe conjuntos de 72 a 96 cavidades para la HyPET 300 que resuelven el límite de 72 zonas con boquillas agrupadas o un controlador externo. Revise antes su propia máquina." },
+        { "question": "¿LIHE fabrica moldes de 96 cavidades para máquinas Husky?", "answer": "Sí. LIHE publica moldes de preforma PET de 32 a 160 cavidades para Husky y otras plataformas. La compatibilidad con un modelo HyPET concreto se confirma con los datos de la máquina y del molde antes del pedido." },
+        { "question": "¿Qué cuello de 28 mm conviene para botellas de agua?", "answer": "Depende de la tapa y de la línea de llenado. El PCO 1881 usa menos resina que el PCO 1810. Pida al proveedor de tapas que apruebe la combinación antes de encargar el molde." },
+        { "question": "¿Cuánto tarda la entrega de un molde de 96 cavidades?", "answer": "LIHE publica 8 semanas para moldes PET estándar. La aprobación de planos, las pruebas, el transporte y la aduana son adicionales, así que pida un calendario por etapas." },
+        { "question": "¿Se puede reutilizar el canal caliente existente?", "answer": "Solo si el paso, el diseño de entrada y el estado coinciden con la nueva mitad fría. LIHE también reacondiciona canales calientes y suministra puntas de boquilla, agujas de válvula, resistencias y sellos." },
+        { "question": "¿Conviene pedir 96 cavidades o un número mayor?", "answer": "Parta de la producción que puede vender y no del molde más grande. Si el soplado, el llenado o la refrigeración no acompañan, las cavidades adicionales quedan paradas. El proveedor debe mostrar el cálculo para su línea." }
+      ]
+    }
+  }
+}

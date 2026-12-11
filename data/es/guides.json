@@ -6603,6 +6603,218 @@
           "url": "https://www.sidel.com/en"
         }
       ]
+    },
+    "product-68": {
+      "key": "product-68",
+      "updated": "2026-12-11",
+      "heading": "Guía de recubrimientos de moldes de preforma para rPET: qué piezas recubrir, cuándo renovar y qué especificar",
+      "intro": "Un recubrimiento de molde de preforma es una capa funcional delgada o un tratamiento superficial que se aplica a las piezas del conjunto de moldeo para reducir el desgaste, la adherencia y la corrosión. Esta guía explica qué efecto necesita cada pieza, cómo decidir entre recubrir, reemplazar o dejar la pieza como está, y qué incluir en la solicitud de cotización cuando una línea pasa a un alto porcentaje de PET reciclado (rPET). LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China.",
+      "sections": [
+        {
+          "heading": "Por qué el rPET exige más a la superficie del molde que el PET virgen",
+          "paragraphs": [
+            "El PET reciclado pasa por recogida, lavado y al menos un ciclo de fusión adicional antes de llegar a la inyectora. Por eso la resina puede variar más entre lotes, y el molde es el primero en notarlo. Un recubrimiento no corrige una resina deficiente. Da más resistencia al acero mientras el proceso se mantiene bajo control."
+          ],
+          "list": [
+            "Los contaminantes sólidos finos que atraviesan el filtro pueden rayar machos y cavidades pulidos.",
+            "Los depósitos volátiles se acumulan en los venteos y en las caras de los anillos de cuello, que requieren limpieza más frecuente.",
+            "Las preformas que se adhieren al macho o al inserto de inyección muestran marcas de extracción e interrumpen el ciclo.",
+            "El agua de refrigeración sin tratar ataca los canales y las caras de sellado con cualquier resina."
+          ]
+        },
+        {
+          "heading": "Macho, cavidad, anillo de cuello e inserto de inyección: para qué sirve cada tratamiento",
+          "paragraphs": [
+            "Cada pieza del conjunto se desgasta en un punto distinto, así que el tratamiento se elige por pieza y no para todo el molde a la vez. La tabla indica la finalidad que LIHE publica para cada pieza recubierta y la señal que avisa a la planta."
+          ],
+          "table": {
+            "head": [
+              "Pieza",
+              "Finalidad del tratamiento de LIHE",
+              "Señal en la línea",
+              "Qué medir primero"
+            ],
+            "rows": [
+              [
+                "Macho",
+                "Mejor llenado y desmoldeo de la preforma",
+                "Preformas adheridas o con rayas internas",
+                "Acabado superficial y desgaste del cono"
+              ],
+              [
+                "Cavidad",
+                "Mejor llenado y desmoldeo; protección contra los efectos corrosivos del agua de refrigeración",
+                "Rayas externas, zonas mates, fugas en el lado de refrigeración",
+                "Pulido, ranuras de refrigeración y caras de sellado"
+              ],
+              [
+                "Anillo del macho",
+                "Menos mantenimiento",
+                "Paradas frecuentes de limpieza",
+                "Caras de contacto y estado del venteo"
+              ],
+              [
+                "Anillos de cuello",
+                "Mayor vida del cono; menos mantenimiento de venteos y superficie de moldeo",
+                "Rebaba en la rosca o en la línea de partición",
+                "Contacto del cono y profundidad del venteo"
+              ],
+              [
+                "Inserto de inyección",
+                "Mejor desmoldeo, mayor vida del punto de inyección y protección contra los efectos corrosivos del agua",
+                "Vestigio de inyección largo o irregular",
+                "Asiento de la boquilla, diámetro de entrada y lado del agua"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Comparación de tratamientos superficiales habituales para acero de moldes",
+          "paragraphs": [
+            "Los términos siguientes describen familias generales de tecnología para que el comprador interprete bien una cotización. No son una lista de lo que LIHE aplica a cada pieza: el tratamiento de una pieza concreta se confirma en la cotización."
+          ],
+          "table": {
+            "head": [
+              "Familia de tratamiento",
+              "Cómo funciona",
+              "Motivo habitual de uso",
+              "Punto que revisar"
+            ],
+            "rows": [
+              [
+                "Nitruración",
+                "El nitrógeno se difunde en el acero y endurece la superficie",
+                "Desgaste en conos y caras deslizantes",
+                "Grado del acero y repulido posterior"
+              ],
+              [
+                "Recubrimiento duro PVD",
+                "Una película delgada y dura se deposita en vacío",
+                "Desgaste y desmoldeo en superficies de moldeo",
+                "Espesor de la película frente a la tolerancia"
+              ],
+              [
+                "Carbono tipo diamante (DLC)",
+                "Una película dura de carbono con baja fricción",
+                "Contacto deslizante y desmoldeo",
+                "Temperatura de trabajo y método de limpieza"
+              ],
+              [
+                "Niquelado o cromado",
+                "Se deposita una capa metálica sobre la superficie",
+                "Protección contra la corrosión, también en el lado del agua",
+                "Acumulación en los bordes y forma de retirar la capa"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "¿Recubrir, renovar el recubrimiento o reemplazar la pieza del molde?",
+          "list": [
+            "Recubra una pieza nueva cuando la línea ya está prevista para un alto porcentaje de rPET. La pieza se mecaniza teniendo en cuenta la capa y la medida final queda dentro de tolerancia.",
+            "Renueve el recubrimiento de una pieza usada solo si su geometría sigue siendo correcta. Una capa de película delgada suele medir solo unos pocos micrómetros y no puede reconstruir un cono gastado ni una entrada dañada.",
+            "Reemplace la pieza cuando la medición muestre un desgaste fuera de la tolerancia del plano. LIHE fabrica piezas de reemplazo a partir de piezas Husky, SACMI u Otto existentes, con un plazo publicado de 4 semanas.",
+            "Deje la pieza sin recubrir cuando la causa real sea otra, por ejemplo venteos obstruidos, un secado deficiente o una zona fría del canal caliente."
+          ]
+        },
+        {
+          "heading": "Paso a paso: cómo especificar herramental recubierto para una línea de rPET",
+          "steps": [
+            "Registre el porcentaje actual de rPET, el porcentaje objetivo y la especificación del proveedor para cada grado.",
+            "Anote los rechazos y las paradas de limpieza por número de cavidad durante un periodo de producción normal.",
+            "Desmonte un conjunto completo de una cavidad buena y otro de una cavidad problemática y mida ambos.",
+            "Marque el problema en cada pieza: llenado, desmoldeo, desgaste del cono, depósitos, vestigio de inyección o corrosión.",
+            "Envíe planos o piezas de muestra, fotografías y el modelo de máquina, e indique qué superficies deben quedar sin recubrir.",
+            "Pida confirmación por escrito del tratamiento, las medidas finales tras el recubrimiento y las instrucciones de limpieza.",
+            "Monte primero las piezas recubiertas en unas pocas cavidades y compárelas con cavidades sin recubrir del mismo molde.",
+            "Amplíe el tratamiento a todo el molde solo cuando la comparación muestre una ventaja clara."
+          ]
+        },
+        {
+          "heading": "Mantenimiento de machos, cavidades y anillos de cuello recubiertos",
+          "list": [
+            "Use herramientas blandas y el producto de limpieza aprobado para la capa; los abrasivos eliminan rápido una película delgada.",
+            "No repula una superficie recubierta sin consultar al proveedor, porque el pulido puede atravesar la capa.",
+            "Mantenga el agua de refrigeración filtrada y tratada. La superficie tratada frena la corrosión, pero no sustituye el tratamiento del agua.",
+            "Registre ciclos, porcentaje de rPET y fechas de limpieza por conjunto para planificar la renovación con datos.",
+            "Tenga listo un juego de repuesto de anillos de cuello e insertos de inyección, ya que suelen ser las primeras piezas que se retiran."
+          ]
+        },
+        {
+          "heading": "Qué no puede resolver un recubrimiento en la producción con PET reciclado",
+          "paragraphs": [
+            "El recubrimiento protege el herramental. No cambia la resina, el secador ni la situación legal del envase. La aptitud para contacto con alimentos corresponde al proceso de reciclado y al material final: en la Unión Europea la regula el Reglamento (UE) 2022/1616 y en Estados Unidos la FDA revisa caso por caso los usos propuestos de plástico reciclado."
+          ],
+          "list": [
+            "Los puntos negros suelen venir de contaminación o material degradado: revise primero la filtración y el canal caliente.",
+            "El color amarillento y el acetaldehído alto apuntan a la historia térmica y al tiempo de residencia.",
+            "La turbidez apunta al secado o la refrigeración, no a la superficie del acero.",
+            "La variación de peso entre lotes apunta a cambios en la viscosidad intrínseca."
+          ]
+        },
+        {
+          "heading": "Cómo suministra LIHE piezas de preforma recubiertas para rPET",
+          "list": [
+            "El tratamiento se ofrece para macho, cavidad, anillo del macho, anillos de cuello e inserto de inyección.",
+            "Las piezas se pueden pedir para moldes de preforma PET de 32 a 160 cavidades o como reemplazo para un molde existente.",
+            "Las piezas se miden en el laboratorio propio con Zeiss CMM y los informes de inspección se entregan bajo pedido.",
+            "El mismo proyecto puede incluir pruebas de material rPET; el plazo publicado para moldes piloto es de 20 días.",
+            "La vida de un recubrimiento depende de la resina, el agua y la limpieza, por lo que LIHE no publica una cifra general. Solicite una cotización con sus datos."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Necesito un molde de preforma recubierto para trabajar con rPET?",
+          "answer": "No en todos los casos. Muchos moldes trabajan con un porcentaje de rPET sin tratamiento. El recubrimiento tiene sentido cuando los rechazos, la adherencia, el desgaste de conos o las paradas de limpieza aumentan al subir el porcentaje de rPET."
+        },
+        {
+          "question": "¿Qué piezas conviene recubrir primero?",
+          "answer": "Empiece por las piezas que causan más paradas. Los anillos de cuello y los insertos de inyección suelen ser los primeros candidatos porque incluyen venteos, conos y la entrada. Confírmelo con los rechazos por cavidad."
+        },
+        {
+          "question": "¿Puede LIHE suministrar piezas recubiertas para un molde de otro fabricante?",
+          "answer": "LIHE fabrica piezas de reemplazo a partir de piezas Husky, SACMI y Otto existentes. Envíe muestras o planos y LIHE confirmará si la versión tratada es posible para ese molde."
+        },
+        {
+          "question": "¿El recubrimiento cambia las medidas de la preforma?",
+          "answer": "La capa tiene un espesor que debe incluirse en el diseño de la pieza. Pida las medidas finales tras el recubrimiento y compare el peso de la preforma y las cotas del cuello durante la prueba."
+        },
+        {
+          "question": "¿Cuánto dura un recubrimiento?",
+          "answer": "No hay una cifra general. La vida depende de la calidad del rPET, el tratamiento del agua, el método de limpieza y las condiciones del ciclo. Comparar cavidades recubiertas y sin recubrir en su propia línea da la respuesta más útil."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia — PET bottle recycling",
+          "url": "https://en.wikipedia.org/wiki/PET_bottle_recycling"
+        },
+        {
+          "label": "Wikipedia — Physical vapor deposition",
+          "url": "https://en.wikipedia.org/wiki/Physical_vapor_deposition"
+        },
+        {
+          "label": "Wikipedia — Nitriding",
+          "url": "https://en.wikipedia.org/wiki/Nitriding"
+        },
+        {
+          "label": "Wikipedia — Diamond-like carbon",
+          "url": "https://en.wikipedia.org/wiki/Diamond-like_carbon"
+        },
+        {
+          "label": "Wikipedia — Pitting corrosion",
+          "url": "https://en.wikipedia.org/wiki/Pitting_corrosion"
+        },
+        {
+          "label": "EUR-Lex — Commission Regulation (EU) 2022/1616 on recycled plastic food-contact materials",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/1616/oj"
+        },
+        {
+          "label": "U.S. FDA — Recycled Plastics in Food Packaging",
+          "url": "https://www.fda.gov/food/packaging-food-contact-substances-fcs/recycled-plastics-food-packaging"
+        }
+      ]
     }
   }
 }

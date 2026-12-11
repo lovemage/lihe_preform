@@ -1,0 +1,345 @@
+{
+  "key": "product-68",
+  "updated": "2026-12-11",
+  "sources": [
+    { "label": "Wikipedia — PET bottle recycling", "url": "https://en.wikipedia.org/wiki/PET_bottle_recycling" },
+    { "label": "Wikipedia — Physical vapor deposition", "url": "https://en.wikipedia.org/wiki/Physical_vapor_deposition" },
+    { "label": "Wikipedia — Nitriding", "url": "https://en.wikipedia.org/wiki/Nitriding" },
+    { "label": "Wikipedia — Diamond-like carbon", "url": "https://en.wikipedia.org/wiki/Diamond-like_carbon" },
+    { "label": "Wikipedia — Pitting corrosion", "url": "https://en.wikipedia.org/wiki/Pitting_corrosion" },
+    { "label": "EUR-Lex — Commission Regulation (EU) 2022/1616 on recycled plastic food-contact materials", "url": "https://eur-lex.europa.eu/eli/reg/2022/1616/oj" },
+    { "label": "U.S. FDA — Recycled Plastics in Food Packaging", "url": "https://www.fda.gov/food/packaging-food-contact-substances-fcs/recycled-plastics-food-packaging" }
+  ],
+  "locales": {
+    "en": {
+      "heading": "rPET preform mold coating guide: which parts to coat, when to recoat and what to specify",
+      "intro": "A preform mold coating is a thin functional layer or surface treatment applied to the stack parts of a PET preform mold to reduce wear, sticking and corrosion. This guide explains which part of the stack benefits from which effect, how to decide between coating, replacing and leaving a part as it is, and what to write in a request for quotation when a line moves to a high share of recycled PET (rPET). LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China.",
+      "sections": [
+        {
+          "heading": "Why rPET is harder on preform mold surfaces than virgin PET",
+          "paragraphs": [
+            "Recycled PET goes through collection, washing and at least one extra melt history before it reaches the injection machine. The resin can therefore vary more from lot to lot, and the mold sees that variation first. A coating does not correct poor resin. It gives the steel more resistance while the process is kept under control."
+          ],
+          "list": [
+            "Fine solid contaminants that pass filtration can scratch polished cores and cavities.",
+            "Volatile deposits collect in vents and on neck ring faces, so vents need cleaning more often.",
+            "Preforms that stick to the core or gate insert cause ejection marks and interrupted cycles.",
+            "Untreated cooling water attacks channels and sealing faces, whatever resin is running."
+          ]
+        },
+        {
+          "heading": "Coated core, cavity, neck ring and gate insert: what each treatment is for",
+          "paragraphs": [
+            "Each stack part wears in a different place, so the treatment is chosen per part and not for the whole mold at once. The table lists the purpose LIHE publishes for each coated part and the sign that tells a plant to look at it."
+          ],
+          "table": {
+            "head": ["Stack part", "Purpose of the LIHE treatment", "Sign on the production line", "What to measure first"],
+            "rows": [
+              ["Core", "Better filling and preform release", "Preforms stick or show drag lines inside", "Surface finish and taper wear"],
+              ["Cavity", "Better filling and release; protection against corrosive cooling-water effects", "Outer scratches, dull areas, leaks at the cooling side", "Polish, cooling grooves and seal faces"],
+              ["Core ring", "Less maintenance", "Frequent cleaning stops", "Contact faces and vent condition"],
+              ["Neck rings", "Longer taper life; less vent and molding-surface maintenance", "Flash on the thread or split line", "Taper contact and vent depth"],
+              ["Gate insert", "Better release, longer gate vestige life, protection against corrosive water effects", "Long or uneven gate vestige", "Nozzle seat, gate diameter and water side"]
+            ]
+          }
+        },
+        {
+          "heading": "Common surface treatments for mold steel compared",
+          "paragraphs": [
+            "The terms below describe general technology families, so a buyer can read a quotation correctly. They are not a list of what LIHE applies to every part: the treatment for a specific part is confirmed in the quotation."
+          ],
+          "table": {
+            "head": ["Treatment family", "How it works", "Typical reason to use it", "Point to check"],
+            "rows": [
+              ["Nitriding", "Nitrogen diffuses into the steel and hardens the surface", "Wear on tapers and sliding faces", "Steel grade and any later repolishing"],
+              ["PVD hard coating", "A thin hard film is deposited in a vacuum", "Wear and release on molding surfaces", "Film thickness against the part tolerance"],
+              ["Diamond-like carbon (DLC)", "A hard carbon film with low friction", "Sliding contact and release", "Operating temperature and cleaning method"],
+              ["Nickel or chromium plating", "A metallic layer is deposited on the surface", "Corrosion protection, including water-side faces", "Edge build-up and how the layer is stripped"]
+            ]
+          }
+        },
+        {
+          "heading": "Coat, recoat or replace the preform mold part?",
+          "list": [
+            "Coat a new part when the line is already planned for a high rPET share. The part is machined with the layer in mind, so the finished size stays in tolerance.",
+            "Recoat a used part only if its geometry is still correct. A thin-film coating is typically only a few micrometres thick and cannot rebuild a worn taper or a damaged gate.",
+            "Replace the part when measurement shows wear beyond the drawing tolerance. LIHE makes replacement parts from existing Husky, SACMI or Otto parts, with a published lead time of 4 weeks.",
+            "Leave the part uncoated when the real cause is elsewhere, for example blocked vents, poor drying or a cold hot runner zone."
+          ]
+        },
+        {
+          "heading": "Step by step: specify coated preform tooling for an rPET line",
+          "steps": [
+            "Record the current rPET share, the target share and the resin supplier's specification for each grade.",
+            "List rejects and cleaning stops by cavity number for a period that represents normal production.",
+            "Remove one complete stack from a good cavity and one from a poor cavity, then measure both.",
+            "Mark the problem on each part: filling, release, taper wear, vent deposits, gate vestige or corrosion.",
+            "Send drawings or sample parts, the photos and the machine model, and state which surfaces must stay uncoated.",
+            "Ask the supplier to confirm the treatment, the finished dimensions after coating and the cleaning instructions in writing.",
+            "Fit the coated parts in a few cavities first and compare them with uncoated cavities in the same mold.",
+            "Extend the treatment to the full mold only after the comparison shows a clear benefit."
+          ]
+        },
+        {
+          "heading": "Maintenance rules for coated cores, cavities and neck rings",
+          "list": [
+            "Use soft cleaning tools and the cleaning agent approved for the layer; abrasive pads remove a thin film quickly.",
+            "Do not repolish a coated surface without asking the supplier, because polishing can cut through the layer.",
+            "Keep cooling water filtered and treated. A treated surface slows corrosion but does not replace water treatment.",
+            "Log shots, rPET share and cleaning dates per stack, so recoating is planned from data and not from a breakdown.",
+            "Keep one spare set of neck rings and gate inserts ready, because these parts usually leave the mold first."
+          ]
+        },
+        {
+          "heading": "What a mold coating cannot solve in recycled PET production",
+          "paragraphs": [
+            "Coatings protect tooling. They do not change the resin, the dryer or the legal status of the package. Food-contact approval belongs to the recycling process and the finished material: in the European Union it is covered by Regulation (EU) 2022/1616, and in the United States the FDA reviews proposed uses of recycled plastic case by case."
+          ],
+          "list": [
+            "Black specks normally come from contamination or degraded melt, so check filtration and the hot runner first.",
+            "Yellowing and high acetaldehyde point to heat history and residence time.",
+            "Haze points to drying or cooling, not to the steel surface.",
+            "Weight variation between lots points to changing intrinsic viscosity."
+          ]
+        },
+        {
+          "heading": "How LIHE supplies rPET-ready coated preform parts",
+          "list": [
+            "Treated parts cover the core, cavity, core ring, neck rings and gate insert.",
+            "The parts can be ordered for PET preform molds from 32 to 160 cavities or as replacement parts for an existing mold.",
+            "Parts are measured in the in-house Zeiss CMM lab, and inspection reports are supplied on request.",
+            "rPET material trials can be included in the same project, and pilot molds have a published lead time of 20 days.",
+            "Service life in shots for a coating depends on resin, water and cleaning, so LIHE does not publish a general figure. Request a quotation with your data."
+          ]
+        }
+      ],
+      "faq": [
+        { "question": "Do I need a coated preform mold to run rPET?", "answer": "Not in every case. Many molds run a share of rPET without treatment. Coating makes sense when rejects, sticking, taper wear or cleaning stops increase as the rPET share rises." },
+        { "question": "Which preform mold parts should be coated first?", "answer": "Start with the parts that cause the most stops. Neck rings and gate inserts are common first candidates because they carry vents, tapers and the gate. Confirm this with reject data by cavity." },
+        { "question": "Can LIHE coat parts for a mold made by another supplier?", "answer": "LIHE makes replacement parts from existing Husky, SACMI and Otto parts. Send sample parts or drawings, and LIHE will confirm whether the treated version is possible for that mold." },
+        { "question": "Does a coating change the size of the preform?", "answer": "The layer has a thickness, so it must be included in the part design. Ask for the finished dimensions after coating and compare preform weight and neck dimensions during the trial." },
+        { "question": "How long does a coating last?", "answer": "There is no general figure. Life depends on rPET quality, water treatment, cleaning method and cycle conditions. A side-by-side test of coated and uncoated cavities gives the most useful answer for your line." }
+      ]
+    },
+    "ru": {
+      "heading": "Покрытия пресс-форм для преформ под rPET: какие детали покрывать, когда обновлять и что указывать в заказе",
+      "intro": "Покрытие пресс-формы для преформ — это тонкий функциональный слой или обработка поверхности деталей формообразующего пакета, которые снижают износ, прилипание и коррозию. В этом руководстве показано, какой детали нужен какой эффект, как выбрать между покрытием, заменой и отказом от обработки и что указать в запросе, если линия переходит на высокую долю вторичного ПЭТ (rPET). LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) — это производитель пресс-форм для ПЭТ-преформ, выдувных форм, форм для колпачков и компрессионных форм, горячеканальных систем и комплектующих для производства напитков и упаковки, с производством в Фошане, Китай.",
+      "sections": [
+        {
+          "heading": "Почему rPET сильнее нагружает поверхность пресс-формы, чем первичный ПЭТ",
+          "paragraphs": [
+            "Вторичный ПЭТ проходит сбор, мойку и как минимум один дополнительный цикл плавления, прежде чем попадает в литьевую машину. Поэтому свойства сырья сильнее меняются от партии к партии, и первой это ощущает пресс-форма. Покрытие не исправляет плохое сырьё. Оно повышает стойкость стали, пока процесс остаётся под контролем."
+          ],
+          "list": [
+            "Мелкие твёрдые включения, прошедшие фильтр, царапают полированные знаки и матрицы.",
+            "Летучие отложения собираются в вентиляционных каналах и на поверхностях горловых колец, поэтому чистить их приходится чаще.",
+            "Преформы, прилипающие к знаку или литниковой вставке, получают следы съёма и прерывают цикл.",
+            "Неподготовленная охлаждающая вода разрушает каналы и уплотнительные поверхности при любом сырье."
+          ]
+        },
+        {
+          "heading": "Знак, матрица, горловое кольцо и литниковая вставка: назначение обработки",
+          "paragraphs": [
+            "Каждая деталь пакета изнашивается в своём месте, поэтому обработку подбирают для отдельной детали, а не сразу для всей формы. В таблице указано назначение, которое LIHE публикует для каждой детали с покрытием, и признак, по которому завод может заметить проблему."
+          ],
+          "table": {
+            "head": ["Деталь пакета", "Назначение обработки LIHE", "Признак на линии", "Что измерить сначала"],
+            "rows": [
+              ["Знак", "Лучшее заполнение и съём преформы", "Прилипание, риски внутри преформы", "Чистота поверхности и износ конуса"],
+              ["Матрица", "Лучшее заполнение и съём, защита от коррозионного действия охлаждающей воды", "Царапины снаружи, матовые зоны, утечки со стороны охлаждения", "Полировка, канавки охлаждения, уплотнительные поверхности"],
+              ["Кольцо знака", "Меньше обслуживания", "Частые остановки на чистку", "Контактные поверхности и состояние вентиляции"],
+              ["Горловые кольца", "Более долгий срок службы конуса, меньше обслуживания вентиляции и формующей поверхности", "Облой на резьбе или линии разъёма", "Прилегание конуса и глубина вентиляционных каналов"],
+              ["Литниковая вставка", "Лучший съём, стабильный литниковый след дольше, защита от коррозионного действия воды", "Длинный или неровный литниковый след", "Посадка сопла, диаметр впуска, сторона охлаждения"]
+            ]
+          }
+        },
+        {
+          "heading": "Сравнение распространённых видов обработки поверхности для стали пресс-форм",
+          "paragraphs": [
+            "Ниже описаны общие группы технологий, чтобы покупателю было легче читать коммерческое предложение. Это не перечень того, что LIHE наносит на каждую деталь: обработка конкретной детали подтверждается в предложении."
+          ],
+          "table": {
+            "head": ["Группа обработки", "Принцип", "Типичная причина применения", "Что проверить"],
+            "rows": [
+              ["Азотирование", "Азот диффундирует в сталь и упрочняет поверхность", "Износ конусов и поверхностей скольжения", "Марку стали и последующую полировку"],
+              ["Твёрдое покрытие PVD", "Тонкая твёрдая плёнка осаждается в вакууме", "Износ и съём на формующих поверхностях", "Толщину плёнки относительно допуска детали"],
+              ["Алмазоподобный углерод (DLC)", "Твёрдая углеродная плёнка с низким трением", "Скользящий контакт и съём", "Рабочую температуру и способ очистки"],
+              ["Никелирование или хромирование", "На поверхность осаждается металлический слой", "Защита от коррозии, в том числе со стороны воды", "Наплывы на кромках и способ снятия слоя"]
+            ]
+          }
+        },
+        {
+          "heading": "Нанести покрытие, обновить его или заменить деталь?",
+          "list": [
+            "Покрывайте новую деталь, если линия заранее рассчитана на высокую долю rPET. Слой учитывают при обработке, и готовый размер остаётся в допуске.",
+            "Обновляйте покрытие на бывшей в работе детали, только если её геометрия в норме. Толщина тонкоплёночного слоя обычно составляет лишь несколько микрометров, он не восстановит изношенный конус или повреждённый впуск.",
+            "Заменяйте деталь, если износ выходит за допуск чертежа. LIHE изготавливает запасные части по существующим деталям Husky, SACMI или Otto; опубликованный срок — 4 недели.",
+            "Не покрывайте деталь, если причина в другом: засорены каналы вентиляции, плохо высушено сырьё или холодна зона горячеканальной системы."
+          ]
+        },
+        {
+          "heading": "Пошагово: как заказать оснастку с покрытием для линии на rPET",
+          "steps": [
+            "Запишите текущую и целевую долю rPET, а также спецификацию поставщика для каждой марки сырья.",
+            "Соберите данные о браке и остановках на чистку по номерам гнёзд за период обычной работы.",
+            "Снимите один полный пакет из хорошего гнезда и один из проблемного и измерьте оба.",
+            "Отметьте проблему на каждой детали: заполнение, съём, износ конуса, отложения, литниковый след или коррозия.",
+            "Отправьте чертежи или образцы деталей, фотографии и модель машины и укажите, какие поверхности нельзя покрывать.",
+            "Попросите письменно подтвердить вид обработки, размеры после покрытия и правила очистки.",
+            "Установите детали с покрытием сначала в несколько гнёзд и сравните их с обычными гнёздами той же формы.",
+            "Переходите на полный комплект только после того, как сравнение показало явную пользу."
+          ]
+        },
+        {
+          "heading": "Обслуживание знаков, матриц и горловых колец с покрытием",
+          "list": [
+            "Используйте мягкий инструмент и средство, разрешённое для данного слоя: абразив быстро снимает тонкую плёнку.",
+            "Не полируйте покрытую поверхность без согласования с поставщиком, иначе слой можно протереть насквозь.",
+            "Фильтруйте и подготавливайте охлаждающую воду. Обработка замедляет коррозию, но не заменяет водоподготовку.",
+            "Ведите учёт циклов, доли rPET и дат очистки по каждому пакету, чтобы планировать обновление покрытия заранее.",
+            "Держите на складе запасной комплект горловых колец и литниковых вставок: обычно их снимают первыми."
+          ]
+        },
+        {
+          "heading": "Какие проблемы вторичного ПЭТ покрытие не решает",
+          "paragraphs": [
+            "Покрытие защищает оснастку. Оно не меняет сырьё, сушку и правовой статус упаковки. Допуск к контакту с пищевыми продуктами относится к процессу переработки и готовому материалу: в Европейском союзе действует Регламент (EU) 2022/1616, а в США FDA рассматривает применение вторичного пластика в каждом случае отдельно."
+          ],
+          "list": [
+            "Чёрные точки обычно вызваны загрязнением или деструкцией расплава: сначала проверьте фильтрацию и горячеканальную систему.",
+            "Пожелтение и высокий уровень ацетальдегида указывают на перегрев и долгое пребывание расплава.",
+            "Помутнение связано с сушкой или охлаждением, а не с поверхностью стали.",
+            "Разброс массы между партиями указывает на изменение характеристической вязкости."
+          ]
+        },
+        {
+          "heading": "Как LIHE поставляет детали с покрытием для rPET",
+          "list": [
+            "Обработка предлагается для знака, матрицы, кольца знака, горловых колец и литниковой вставки.",
+            "Детали можно заказать для пресс-форм для ПЭТ-преформ от 32 до 160 гнёзд или как запасные части к действующей форме.",
+            "Размеры проверяются в собственной лаборатории на Zeiss CMM; протоколы предоставляются по запросу.",
+            "В проект можно включить испытания материала rPET; опубликованный срок для пилотных форм — 20 дней.",
+            "Ресурс покрытия зависит от сырья, воды и очистки, поэтому LIHE не публикует общую цифру. Запросите предложение, приложив свои данные."
+          ]
+        }
+      ],
+      "faq": [
+        { "question": "Обязательно ли покрытие пресс-формы для работы на rPET?", "answer": "Не всегда. Многие формы работают с долей rPET без обработки. Покрытие оправдано, если с ростом доли rPET увеличиваются брак, прилипание, износ конусов или число остановок на чистку." },
+        { "question": "Какие детали покрывать в первую очередь?", "answer": "Начните с деталей, из-за которых линия чаще всего останавливается. Часто это горловые кольца и литниковые вставки, потому что на них расположены вентиляция, конусы и впуск. Проверьте это по данным о браке в каждом гнезде." },
+        { "question": "Может ли LIHE изготовить детали с покрытием для формы другого производителя?", "answer": "LIHE изготавливает запасные части по существующим деталям Husky, SACMI и Otto. Отправьте образцы или чертежи, и LIHE подтвердит, возможно ли исполнение с обработкой для вашей формы." },
+        { "question": "Меняет ли покрытие размеры преформы?", "answer": "У слоя есть толщина, поэтому её нужно учесть при проектировании детали. Запросите размеры после покрытия и при испытании сравните массу преформы и размеры горловины." },
+        { "question": "Сколько служит покрытие?", "answer": "Единой цифры нет. Срок зависит от качества rPET, водоподготовки, способа очистки и режима цикла. Надёжнее всего сравнить гнёзда с покрытием и без него в одной форме на вашей линии." }
+      ]
+    },
+    "es": {
+      "heading": "Guía de recubrimientos de moldes de preforma para rPET: qué piezas recubrir, cuándo renovar y qué especificar",
+      "intro": "Un recubrimiento de molde de preforma es una capa funcional delgada o un tratamiento superficial que se aplica a las piezas del conjunto de moldeo para reducir el desgaste, la adherencia y la corrosión. Esta guía explica qué efecto necesita cada pieza, cómo decidir entre recubrir, reemplazar o dejar la pieza como está, y qué incluir en la solicitud de cotización cuando una línea pasa a un alto porcentaje de PET reciclado (rPET). LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China.",
+      "sections": [
+        {
+          "heading": "Por qué el rPET exige más a la superficie del molde que el PET virgen",
+          "paragraphs": [
+            "El PET reciclado pasa por recogida, lavado y al menos un ciclo de fusión adicional antes de llegar a la inyectora. Por eso la resina puede variar más entre lotes, y el molde es el primero en notarlo. Un recubrimiento no corrige una resina deficiente. Da más resistencia al acero mientras el proceso se mantiene bajo control."
+          ],
+          "list": [
+            "Los contaminantes sólidos finos que atraviesan el filtro pueden rayar machos y cavidades pulidos.",
+            "Los depósitos volátiles se acumulan en los venteos y en las caras de los anillos de cuello, que requieren limpieza más frecuente.",
+            "Las preformas que se adhieren al macho o al inserto de inyección muestran marcas de extracción e interrumpen el ciclo.",
+            "El agua de refrigeración sin tratar ataca los canales y las caras de sellado con cualquier resina."
+          ]
+        },
+        {
+          "heading": "Macho, cavidad, anillo de cuello e inserto de inyección: para qué sirve cada tratamiento",
+          "paragraphs": [
+            "Cada pieza del conjunto se desgasta en un punto distinto, así que el tratamiento se elige por pieza y no para todo el molde a la vez. La tabla indica la finalidad que LIHE publica para cada pieza recubierta y la señal que avisa a la planta."
+          ],
+          "table": {
+            "head": ["Pieza", "Finalidad del tratamiento de LIHE", "Señal en la línea", "Qué medir primero"],
+            "rows": [
+              ["Macho", "Mejor llenado y desmoldeo de la preforma", "Preformas adheridas o con rayas internas", "Acabado superficial y desgaste del cono"],
+              ["Cavidad", "Mejor llenado y desmoldeo; protección contra los efectos corrosivos del agua de refrigeración", "Rayas externas, zonas mates, fugas en el lado de refrigeración", "Pulido, ranuras de refrigeración y caras de sellado"],
+              ["Anillo del macho", "Menos mantenimiento", "Paradas frecuentes de limpieza", "Caras de contacto y estado del venteo"],
+              ["Anillos de cuello", "Mayor vida del cono; menos mantenimiento de venteos y superficie de moldeo", "Rebaba en la rosca o en la línea de partición", "Contacto del cono y profundidad del venteo"],
+              ["Inserto de inyección", "Mejor desmoldeo, mayor vida del punto de inyección y protección contra los efectos corrosivos del agua", "Vestigio de inyección largo o irregular", "Asiento de la boquilla, diámetro de entrada y lado del agua"]
+            ]
+          }
+        },
+        {
+          "heading": "Comparación de tratamientos superficiales habituales para acero de moldes",
+          "paragraphs": [
+            "Los términos siguientes describen familias generales de tecnología para que el comprador interprete bien una cotización. No son una lista de lo que LIHE aplica a cada pieza: el tratamiento de una pieza concreta se confirma en la cotización."
+          ],
+          "table": {
+            "head": ["Familia de tratamiento", "Cómo funciona", "Motivo habitual de uso", "Punto que revisar"],
+            "rows": [
+              ["Nitruración", "El nitrógeno se difunde en el acero y endurece la superficie", "Desgaste en conos y caras deslizantes", "Grado del acero y repulido posterior"],
+              ["Recubrimiento duro PVD", "Una película delgada y dura se deposita en vacío", "Desgaste y desmoldeo en superficies de moldeo", "Espesor de la película frente a la tolerancia"],
+              ["Carbono tipo diamante (DLC)", "Una película dura de carbono con baja fricción", "Contacto deslizante y desmoldeo", "Temperatura de trabajo y método de limpieza"],
+              ["Niquelado o cromado", "Se deposita una capa metálica sobre la superficie", "Protección contra la corrosión, también en el lado del agua", "Acumulación en los bordes y forma de retirar la capa"]
+            ]
+          }
+        },
+        {
+          "heading": "¿Recubrir, renovar el recubrimiento o reemplazar la pieza del molde?",
+          "list": [
+            "Recubra una pieza nueva cuando la línea ya está prevista para un alto porcentaje de rPET. La pieza se mecaniza teniendo en cuenta la capa y la medida final queda dentro de tolerancia.",
+            "Renueve el recubrimiento de una pieza usada solo si su geometría sigue siendo correcta. Una capa de película delgada suele medir solo unos pocos micrómetros y no puede reconstruir un cono gastado ni una entrada dañada.",
+            "Reemplace la pieza cuando la medición muestre un desgaste fuera de la tolerancia del plano. LIHE fabrica piezas de reemplazo a partir de piezas Husky, SACMI u Otto existentes, con un plazo publicado de 4 semanas.",
+            "Deje la pieza sin recubrir cuando la causa real sea otra, por ejemplo venteos obstruidos, un secado deficiente o una zona fría del canal caliente."
+          ]
+        },
+        {
+          "heading": "Paso a paso: cómo especificar herramental recubierto para una línea de rPET",
+          "steps": [
+            "Registre el porcentaje actual de rPET, el porcentaje objetivo y la especificación del proveedor para cada grado.",
+            "Anote los rechazos y las paradas de limpieza por número de cavidad durante un periodo de producción normal.",
+            "Desmonte un conjunto completo de una cavidad buena y otro de una cavidad problemática y mida ambos.",
+            "Marque el problema en cada pieza: llenado, desmoldeo, desgaste del cono, depósitos, vestigio de inyección o corrosión.",
+            "Envíe planos o piezas de muestra, fotografías y el modelo de máquina, e indique qué superficies deben quedar sin recubrir.",
+            "Pida confirmación por escrito del tratamiento, las medidas finales tras el recubrimiento y las instrucciones de limpieza.",
+            "Monte primero las piezas recubiertas en unas pocas cavidades y compárelas con cavidades sin recubrir del mismo molde.",
+            "Amplíe el tratamiento a todo el molde solo cuando la comparación muestre una ventaja clara."
+          ]
+        },
+        {
+          "heading": "Mantenimiento de machos, cavidades y anillos de cuello recubiertos",
+          "list": [
+            "Use herramientas blandas y el producto de limpieza aprobado para la capa; los abrasivos eliminan rápido una película delgada.",
+            "No repula una superficie recubierta sin consultar al proveedor, porque el pulido puede atravesar la capa.",
+            "Mantenga el agua de refrigeración filtrada y tratada. La superficie tratada frena la corrosión, pero no sustituye el tratamiento del agua.",
+            "Registre ciclos, porcentaje de rPET y fechas de limpieza por conjunto para planificar la renovación con datos.",
+            "Tenga listo un juego de repuesto de anillos de cuello e insertos de inyección, ya que suelen ser las primeras piezas que se retiran."
+          ]
+        },
+        {
+          "heading": "Qué no puede resolver un recubrimiento en la producción con PET reciclado",
+          "paragraphs": [
+            "El recubrimiento protege el herramental. No cambia la resina, el secador ni la situación legal del envase. La aptitud para contacto con alimentos corresponde al proceso de reciclado y al material final: en la Unión Europea la regula el Reglamento (UE) 2022/1616 y en Estados Unidos la FDA revisa caso por caso los usos propuestos de plástico reciclado."
+          ],
+          "list": [
+            "Los puntos negros suelen venir de contaminación o material degradado: revise primero la filtración y el canal caliente.",
+            "El color amarillento y el acetaldehído alto apuntan a la historia térmica y al tiempo de residencia.",
+            "La turbidez apunta al secado o la refrigeración, no a la superficie del acero.",
+            "La variación de peso entre lotes apunta a cambios en la viscosidad intrínseca."
+          ]
+        },
+        {
+          "heading": "Cómo suministra LIHE piezas de preforma recubiertas para rPET",
+          "list": [
+            "El tratamiento se ofrece para macho, cavidad, anillo del macho, anillos de cuello e inserto de inyección.",
+            "Las piezas se pueden pedir para moldes de preforma PET de 32 a 160 cavidades o como reemplazo para un molde existente.",
+            "Las piezas se miden en el laboratorio propio con Zeiss CMM y los informes de inspección se entregan bajo pedido.",
+            "El mismo proyecto puede incluir pruebas de material rPET; el plazo publicado para moldes piloto es de 20 días.",
+            "La vida de un recubrimiento depende de la resina, el agua y la limpieza, por lo que LIHE no publica una cifra general. Solicite una cotización con sus datos."
+          ]
+        }
+      ],
+      "faq": [
+        { "question": "¿Necesito un molde de preforma recubierto para trabajar con rPET?", "answer": "No en todos los casos. Muchos moldes trabajan con un porcentaje de rPET sin tratamiento. El recubrimiento tiene sentido cuando los rechazos, la adherencia, el desgaste de conos o las paradas de limpieza aumentan al subir el porcentaje de rPET." },
+        { "question": "¿Qué piezas conviene recubrir primero?", "answer": "Empiece por las piezas que causan más paradas. Los anillos de cuello y los insertos de inyección suelen ser los primeros candidatos porque incluyen venteos, conos y la entrada. Confírmelo con los rechazos por cavidad." },
+        { "question": "¿Puede LIHE suministrar piezas recubiertas para un molde de otro fabricante?", "answer": "LIHE fabrica piezas de reemplazo a partir de piezas Husky, SACMI y Otto existentes. Envíe muestras o planos y LIHE confirmará si la versión tratada es posible para ese molde." },
+        { "question": "¿El recubrimiento cambia las medidas de la preforma?", "answer": "La capa tiene un espesor que debe incluirse en el diseño de la pieza. Pida las medidas finales tras el recubrimiento y compare el peso de la preforma y las cotas del cuello durante la prueba." },
+        { "question": "¿Cuánto dura un recubrimiento?", "answer": "No hay una cifra general. La vida depende de la calidad del rPET, el tratamiento del agua, el método de limpieza y las condiciones del ciclo. Comparar cavidades recubiertas y sin recubrir en su propia línea da la respuesta más útil." }
+      ]
+    }
+  }
+}

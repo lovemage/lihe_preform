@@ -135,10 +135,13 @@ export default async function LocaleLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Foshan Lihe Precision Machinery Co.,Ltd.",
+    legalName: "Foshan Lihe Precision Machinery Co.,Ltd.",
     alternateName: ["LIHE Precision", "LIHE Preform"],
     description: (messages as any).common.definition,
     url: "https://lihe-preform.com",
     logo: "https://lihe-preform.com/images/logo/logo.webp",
+    // The company's own corporate sites, also linked in the footer.
+    sameAs: ["http://www.fs-lihe.com/", "https://www.lhmpet.com/"],
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+886-938-198-675",

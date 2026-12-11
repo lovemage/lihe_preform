@@ -70,9 +70,8 @@ function AnimatedStat({ value, label, run, active, onDone }: AnimatedStatProps) 
   return (
     <div className={styles.stat} data-active={active || undefined}>
       <span className={styles.value}>
-        {prefix}
-        {run ? display : "0"}
-        {suffix}
+        {/* Until the count starts, render the real value so the static HTML never says "0". */}
+        {run ? `${prefix}${display}${suffix}` : value}
       </span>
       <span className={styles.label}>{label}</span>
     </div>

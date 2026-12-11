@@ -6603,6 +6603,218 @@
           "url": "https://www.sidel.com/en"
         }
       ]
+    },
+    "product-68": {
+      "key": "product-68",
+      "updated": "2026-12-11",
+      "heading": "rPET preform mold coating guide: which parts to coat, when to recoat and what to specify",
+      "intro": "A preform mold coating is a thin functional layer or surface treatment applied to the stack parts of a PET preform mold to reduce wear, sticking and corrosion. This guide explains which part of the stack benefits from which effect, how to decide between coating, replacing and leaving a part as it is, and what to write in a request for quotation when a line moves to a high share of recycled PET (rPET). LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China.",
+      "sections": [
+        {
+          "heading": "Why rPET is harder on preform mold surfaces than virgin PET",
+          "paragraphs": [
+            "Recycled PET goes through collection, washing and at least one extra melt history before it reaches the injection machine. The resin can therefore vary more from lot to lot, and the mold sees that variation first. A coating does not correct poor resin. It gives the steel more resistance while the process is kept under control."
+          ],
+          "list": [
+            "Fine solid contaminants that pass filtration can scratch polished cores and cavities.",
+            "Volatile deposits collect in vents and on neck ring faces, so vents need cleaning more often.",
+            "Preforms that stick to the core or gate insert cause ejection marks and interrupted cycles.",
+            "Untreated cooling water attacks channels and sealing faces, whatever resin is running."
+          ]
+        },
+        {
+          "heading": "Coated core, cavity, neck ring and gate insert: what each treatment is for",
+          "paragraphs": [
+            "Each stack part wears in a different place, so the treatment is chosen per part and not for the whole mold at once. The table lists the purpose LIHE publishes for each coated part and the sign that tells a plant to look at it."
+          ],
+          "table": {
+            "head": [
+              "Stack part",
+              "Purpose of the LIHE treatment",
+              "Sign on the production line",
+              "What to measure first"
+            ],
+            "rows": [
+              [
+                "Core",
+                "Better filling and preform release",
+                "Preforms stick or show drag lines inside",
+                "Surface finish and taper wear"
+              ],
+              [
+                "Cavity",
+                "Better filling and release; protection against corrosive cooling-water effects",
+                "Outer scratches, dull areas, leaks at the cooling side",
+                "Polish, cooling grooves and seal faces"
+              ],
+              [
+                "Core ring",
+                "Less maintenance",
+                "Frequent cleaning stops",
+                "Contact faces and vent condition"
+              ],
+              [
+                "Neck rings",
+                "Longer taper life; less vent and molding-surface maintenance",
+                "Flash on the thread or split line",
+                "Taper contact and vent depth"
+              ],
+              [
+                "Gate insert",
+                "Better release, longer gate vestige life, protection against corrosive water effects",
+                "Long or uneven gate vestige",
+                "Nozzle seat, gate diameter and water side"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Common surface treatments for mold steel compared",
+          "paragraphs": [
+            "The terms below describe general technology families, so a buyer can read a quotation correctly. They are not a list of what LIHE applies to every part: the treatment for a specific part is confirmed in the quotation."
+          ],
+          "table": {
+            "head": [
+              "Treatment family",
+              "How it works",
+              "Typical reason to use it",
+              "Point to check"
+            ],
+            "rows": [
+              [
+                "Nitriding",
+                "Nitrogen diffuses into the steel and hardens the surface",
+                "Wear on tapers and sliding faces",
+                "Steel grade and any later repolishing"
+              ],
+              [
+                "PVD hard coating",
+                "A thin hard film is deposited in a vacuum",
+                "Wear and release on molding surfaces",
+                "Film thickness against the part tolerance"
+              ],
+              [
+                "Diamond-like carbon (DLC)",
+                "A hard carbon film with low friction",
+                "Sliding contact and release",
+                "Operating temperature and cleaning method"
+              ],
+              [
+                "Nickel or chromium plating",
+                "A metallic layer is deposited on the surface",
+                "Corrosion protection, including water-side faces",
+                "Edge build-up and how the layer is stripped"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Coat, recoat or replace the preform mold part?",
+          "list": [
+            "Coat a new part when the line is already planned for a high rPET share. The part is machined with the layer in mind, so the finished size stays in tolerance.",
+            "Recoat a used part only if its geometry is still correct. A thin-film coating is typically only a few micrometres thick and cannot rebuild a worn taper or a damaged gate.",
+            "Replace the part when measurement shows wear beyond the drawing tolerance. LIHE makes replacement parts from existing Husky, SACMI or Otto parts, with a published lead time of 4 weeks.",
+            "Leave the part uncoated when the real cause is elsewhere, for example blocked vents, poor drying or a cold hot runner zone."
+          ]
+        },
+        {
+          "heading": "Step by step: specify coated preform tooling for an rPET line",
+          "steps": [
+            "Record the current rPET share, the target share and the resin supplier's specification for each grade.",
+            "List rejects and cleaning stops by cavity number for a period that represents normal production.",
+            "Remove one complete stack from a good cavity and one from a poor cavity, then measure both.",
+            "Mark the problem on each part: filling, release, taper wear, vent deposits, gate vestige or corrosion.",
+            "Send drawings or sample parts, the photos and the machine model, and state which surfaces must stay uncoated.",
+            "Ask the supplier to confirm the treatment, the finished dimensions after coating and the cleaning instructions in writing.",
+            "Fit the coated parts in a few cavities first and compare them with uncoated cavities in the same mold.",
+            "Extend the treatment to the full mold only after the comparison shows a clear benefit."
+          ]
+        },
+        {
+          "heading": "Maintenance rules for coated cores, cavities and neck rings",
+          "list": [
+            "Use soft cleaning tools and the cleaning agent approved for the layer; abrasive pads remove a thin film quickly.",
+            "Do not repolish a coated surface without asking the supplier, because polishing can cut through the layer.",
+            "Keep cooling water filtered and treated. A treated surface slows corrosion but does not replace water treatment.",
+            "Log shots, rPET share and cleaning dates per stack, so recoating is planned from data and not from a breakdown.",
+            "Keep one spare set of neck rings and gate inserts ready, because these parts usually leave the mold first."
+          ]
+        },
+        {
+          "heading": "What a mold coating cannot solve in recycled PET production",
+          "paragraphs": [
+            "Coatings protect tooling. They do not change the resin, the dryer or the legal status of the package. Food-contact approval belongs to the recycling process and the finished material: in the European Union it is covered by Regulation (EU) 2022/1616, and in the United States the FDA reviews proposed uses of recycled plastic case by case."
+          ],
+          "list": [
+            "Black specks normally come from contamination or degraded melt, so check filtration and the hot runner first.",
+            "Yellowing and high acetaldehyde point to heat history and residence time.",
+            "Haze points to drying or cooling, not to the steel surface.",
+            "Weight variation between lots points to changing intrinsic viscosity."
+          ]
+        },
+        {
+          "heading": "How LIHE supplies rPET-ready coated preform parts",
+          "list": [
+            "Treated parts cover the core, cavity, core ring, neck rings and gate insert.",
+            "The parts can be ordered for PET preform molds from 32 to 160 cavities or as replacement parts for an existing mold.",
+            "Parts are measured in the in-house Zeiss CMM lab, and inspection reports are supplied on request.",
+            "rPET material trials can be included in the same project, and pilot molds have a published lead time of 20 days.",
+            "Service life in shots for a coating depends on resin, water and cleaning, so LIHE does not publish a general figure. Request a quotation with your data."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do I need a coated preform mold to run rPET?",
+          "answer": "Not in every case. Many molds run a share of rPET without treatment. Coating makes sense when rejects, sticking, taper wear or cleaning stops increase as the rPET share rises."
+        },
+        {
+          "question": "Which preform mold parts should be coated first?",
+          "answer": "Start with the parts that cause the most stops. Neck rings and gate inserts are common first candidates because they carry vents, tapers and the gate. Confirm this with reject data by cavity."
+        },
+        {
+          "question": "Can LIHE coat parts for a mold made by another supplier?",
+          "answer": "LIHE makes replacement parts from existing Husky, SACMI and Otto parts. Send sample parts or drawings, and LIHE will confirm whether the treated version is possible for that mold."
+        },
+        {
+          "question": "Does a coating change the size of the preform?",
+          "answer": "The layer has a thickness, so it must be included in the part design. Ask for the finished dimensions after coating and compare preform weight and neck dimensions during the trial."
+        },
+        {
+          "question": "How long does a coating last?",
+          "answer": "There is no general figure. Life depends on rPET quality, water treatment, cleaning method and cycle conditions. A side-by-side test of coated and uncoated cavities gives the most useful answer for your line."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia — PET bottle recycling",
+          "url": "https://en.wikipedia.org/wiki/PET_bottle_recycling"
+        },
+        {
+          "label": "Wikipedia — Physical vapor deposition",
+          "url": "https://en.wikipedia.org/wiki/Physical_vapor_deposition"
+        },
+        {
+          "label": "Wikipedia — Nitriding",
+          "url": "https://en.wikipedia.org/wiki/Nitriding"
+        },
+        {
+          "label": "Wikipedia — Diamond-like carbon",
+          "url": "https://en.wikipedia.org/wiki/Diamond-like_carbon"
+        },
+        {
+          "label": "Wikipedia — Pitting corrosion",
+          "url": "https://en.wikipedia.org/wiki/Pitting_corrosion"
+        },
+        {
+          "label": "EUR-Lex — Commission Regulation (EU) 2022/1616 on recycled plastic food-contact materials",
+          "url": "https://eur-lex.europa.eu/eli/reg/2022/1616/oj"
+        },
+        {
+          "label": "U.S. FDA — Recycled Plastics in Food Packaging",
+          "url": "https://www.fda.gov/food/packaging-food-contact-substances-fcs/recycled-plastics-food-packaging"
+        }
+      ]
     }
   }
 }

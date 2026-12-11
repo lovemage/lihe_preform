@@ -54,6 +54,7 @@ data) disagree, the admin data wins (owner decision, 2026-10-13).
 
 - PET preform molds: 32 to 160 cavities; over 12,000 cavities produced per year; neck finishes PCO 1881, PCO 1810, 1716, 3025, 2925, 2622, 2522, 38mm, 45mm, 68mm, 80mm, 90mm wide-mouth, ROPP and custom; machines HUSKY, NETSTAL, SIPA, KATA and others.
 - Tooling conversion: replacement parts made from customers' existing Husky/SACMI/Otto parts; cooling and blowing-condition optimization to shorten cycles; neck finish conversions and lightweighting.
+- rPET-ready preform mold coatings (product 68): treated core, cavity, core ring, neck rings and gate insert; purpose per part as listed in products-data.json. Coating type, thickness and service life are NOT published — never state them.
 - Hot runners: valve gate, up to 144 cavities (preform) and 96 cavities (closure); compatible with HUSKY, NETSTAL, KM, SIPA; replacement nozzle tips, valve pins, heaters, seals and refurbishment of existing hot runners.
 - Closure injection molds: 12 to 72 cavities; one-piece and two-piece caps, tamper-evident bands, EU tethered caps; 26mm, 28mm, 2925, 3025, 38mm.
 - Compression molds: for SACMI CCM lines; lower processing temperature → shorter cooling, shorter cycles, lower energy than injection; replacement tooling from existing parts.
