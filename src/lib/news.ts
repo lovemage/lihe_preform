@@ -40,7 +40,7 @@ export type NewsArticle = {
   heroImage?: NewsImage;
   detailImage?: NewsImage;
   ogImage?: string;
-  relatedProducts?: number[];
+  relatedProducts?: (number | string)[];
   sections: NewsSection[];
   faq?: NewsFaq[];
   sources?: NewsSource[];

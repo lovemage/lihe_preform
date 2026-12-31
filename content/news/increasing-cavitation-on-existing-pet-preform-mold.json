@@ -2,8 +2,10 @@
   "slug": "increasing-cavitation-on-existing-pet-preform-mold",
   "questionId": "q118",
   "date": "2026-09-28",
+  "updated": "2026-12-31",
   "relatedProducts": [
     19,
+    "preform-mold-cold-half",
     27,
     30
   ],
@@ -46,7 +48,8 @@
           "heading": "What is the best way to increase cavitation on an existing preform mold?",
           "paragraphs": [
             "Cavitation is the number of cavities in a mold, which means the number of preforms produced in each shot. The best way to increase it depends first on the injection molding machine: if clamp force, shot capacity, platen space, post-mold cooling and auxiliary equipment can handle more cavities, the usual route is a new mold base and a new, balanced hot runner, reusing stack components (cores, cavities, neck rings) where the preform design stays the same.",
-            "Adding cavities inside the original mold plates is rarely possible, because the plates, cooling layout and hot runner manifold are designed for a fixed pitch and cavity count. If the machine itself is the limit, more cavities on the same machine will not work, and the decision becomes a question of a larger machine or a second line."
+            "Adding cavities inside the original mold plates is rarely possible, because the plates, cooling layout and hot runner manifold are designed for a fixed pitch and cavity count. If the machine itself is the limit, more cavities on the same machine will not work, and the decision becomes a question of a larger machine or a second line.",
+            "If you only need to replace a worn stack or change the preform at the same cavitation and pitch, a new [preform mold cold half](/products/preform-mold-cold-half) on the existing hot runner is often enough."
           ]
         },
         {
@@ -256,7 +259,8 @@
           "heading": "Как лучше увеличить число гнёзд в существующей пресс-форме для преформ?",
           "paragraphs": [
             "Гнёздность — это количество гнёзд в пресс-форме, то есть число преформ, получаемых за один цикл. Лучший способ её увеличить зависит прежде всего от литьевой машины: если усилие смыкания, объём впрыска, размеры плит, послеформовочное охлаждение и вспомогательное оборудование выдерживают больше гнёзд, обычный путь — новая плита формы и новая сбалансированная горячеканальная система с повторным использованием деталей пакета (пуансонов, матриц, горловых колец), если конструкция преформы не меняется.",
-            "Добавить гнёзда в исходные плиты формы удаётся редко, потому что плиты, схема охлаждения и коллектор горячего канала рассчитаны на фиксированный шаг и число гнёзд. Если ограничением является сама машина, больше гнёзд на ней работать не будет, и решение сводится к выбору более крупной машины или второй линии."
+            "Добавить гнёзда в исходные плиты формы удаётся редко, потому что плиты, схема охлаждения и коллектор горячего канала рассчитаны на фиксированный шаг и число гнёзд. Если ограничением является сама машина, больше гнёзд на ней работать не будет, и решение сводится к выбору более крупной машины или второй линии.",
+            "Если нужно лишь заменить изношенные пакеты или изменить преформу при том же числе гнёзд и шаге, часто достаточно новой [холодной половины пресс-формы для преформ](/products/preform-mold-cold-half) на существующую горячеканальную систему."
           ]
         },
         {
@@ -466,7 +470,8 @@
           "heading": "¿Cuál es la mejor forma de aumentar las cavidades de un molde de preformas existente?",
           "paragraphs": [
             "La cavitación es el número de cavidades de un molde, es decir, el número de preformas que se producen en cada inyección. La mejor forma de aumentarla depende primero de la máquina de inyección: si la fuerza de cierre, la capacidad de inyección, el espacio entre platos, el post-enfriamiento y los equipos auxiliares admiten más cavidades, la vía habitual es una nueva base de molde y un nuevo canal caliente equilibrado, reutilizando componentes del conjunto (machos, cavidades, anillos de cuello) si el diseño de la preforma no cambia.",
-            "Añadir cavidades dentro de las placas originales del molde rara vez es posible, porque las placas, la disposición de refrigeración y el distribuidor del canal caliente están diseñados para un paso y un número de cavidades fijos. Si el límite es la propia máquina, más cavidades en esa máquina no funcionarán y la decisión pasa a ser una máquina mayor o una segunda línea."
+            "Añadir cavidades dentro de las placas originales del molde rara vez es posible, porque las placas, la disposición de refrigeración y el distribuidor del canal caliente están diseñados para un paso y un número de cavidades fijos. Si el límite es la propia máquina, más cavidades en esa máquina no funcionarán y la decisión pasa a ser una máquina mayor o una segunda línea.",
+            "Si solo necesita sustituir conjuntos desgastados o cambiar la preforma con el mismo número de cavidades y el mismo paso, suele bastar una nueva [mitad fría de molde de preforma](/products/preform-mold-cold-half) sobre el canal caliente existente."
           ]
         },
         {

@@ -312,3 +312,11 @@ a.categoryBadge {
     grid-row: auto;
   }
 }
+
+.articleHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  max-width: 820px;
+  margin-top: var(--space-2xl);
+}

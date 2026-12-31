@@ -1,6 +1,6 @@
 {
   "key": "product-34",
-  "updated": "2026-10-13",
+  "updated": "2026-12-31",
   "sources": [
     { "label": "Wikipedia — Preform", "url": "https://en.wikipedia.org/wiki/Preform" },
     { "label": "Wikipedia — Polyethylene terephthalate", "url": "https://en.wikipedia.org/wiki/Polyethylene_terephthalate" },
@@ -96,6 +96,7 @@
           "heading": "Conversion or new mold: how to decide",
           "list": [
             "Conversion is usually the better choice when mold plates and hot runner are in good condition and only stack parts need to change.",
+            "If the whole stack is worn but the hot runner is in good condition, a new [preform mold cold half](/products/preform-mold-cold-half) can be built to match it.",
             "A new mold is usually needed when cavitation or machine platform changes, or when the base mold is beyond repair.",
             "For aging molds, LIHE also offers project retrofitting: complete mold overhauls and performance upgrades to restore aging assets to OEM-level efficiency.",
             "Compare the conversion cost (25%–40% of a new mold for lightweighting retrofits) with the resin savings and remaining mold life."
@@ -211,6 +212,7 @@
           "heading": "Переоснащение или новая форма: как решить",
           "list": [
             "Переоснащение обычно выгоднее, если плиты формы и горячеканальная система в хорошем состоянии и менять нужно только детали пакетов.",
+            "Если изношены все пакеты, а горячеканальная система в хорошем состоянии, под неё можно изготовить новую [холодную половину пресс-формы для преформ](/products/preform-mold-cold-half).",
             "Новая форма обычно нужна при изменении гнездности или платформы машины, а также если основа формы не подлежит ремонту.",
             "Для стареющих форм LIHE также выполняет модернизацию: полный капитальный ремонт и улучшение характеристик для восстановления эффективности до уровня оригинального оборудования.",
             "Сравните стоимость переоснащения (25%–40% цены новой формы для облегчения) с экономией смолы и оставшимся ресурсом формы."
@@ -326,6 +328,7 @@
           "heading": "Conversión o molde nuevo: cómo decidir",
           "list": [
             "La conversión suele ser la mejor opción cuando las placas del molde y el canal caliente están en buen estado y solo hay que cambiar piezas del conjunto.",
+            "Si todos los conjuntos están desgastados pero el canal caliente está en buen estado, se puede fabricar una nueva [mitad fría de molde de preforma](/products/preform-mold-cold-half) adaptada a él.",
             "Normalmente se necesita un molde nuevo cuando cambia el número de cavidades o la plataforma de máquina, o cuando la base del molde ya no se puede reparar.",
             "Para moldes envejecidos, LIHE ofrece además proyectos de readaptación: revisiones completas y mejoras de rendimiento para devolver los equipos a una eficiencia de nivel OEM.",
             "Compare el coste de la conversión (entre el 25% y el 40% de un molde nuevo en adaptaciones de aligeramiento) con el ahorro de resina y la vida restante del molde."

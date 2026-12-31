@@ -77,6 +77,13 @@ Project-specific values. Use them only for this project, never as general LIHE s
 
 General offer (confirmed by the owner, 2026-12-11): free pilot mold test for the preform and blow mold with every mold order.
 
+## Preform mold cold halves: product preform-mold-cold-half (owner's sales department, 2026-12-31)
+
+- Cold halves for Husky, Netstal, SIPA, SACMI, KATA and UNIQUE machines, designed to match the customer's existing hot runner system.
+- Guaranteed for 8 million shots and CPK ≥ 1.33. Delivery 60 days. Replacement stack parts 4 weeks.
+- Every cold half order includes a free pilot mold test and blow mold test.
+- Reference project (project-specific values): 144 cavities, 29/25 neck, 18 g preform, 8.8 s cycle, one design for Husky HyPET 400 and HyPET 500, supplied with EOAT assembly and CoolPik. The four photos on the page show this project. Never name the customer or the customer's country.
+
 ## Things we do NOT know — never state them
 
 Prices or price ranges for any mold, payment terms, named customers (other

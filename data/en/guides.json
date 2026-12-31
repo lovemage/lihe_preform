@@ -5793,7 +5793,7 @@
     },
     "product-34": {
       "key": "product-34",
-      "updated": "2026-10-13",
+      "updated": "2026-12-31",
       "heading": "PET preform mold conversion guide: replacement parts, neck finish conversion, lightweight preforms and cooling upgrades",
       "intro": "A tooling conversion is a project that changes or renews the stack parts of an existing PET preform mold — instead of buying a complete new mold — to replace worn parts, change the neck finish, reduce preform weight or shorten the cycle. This guide sorts conversion work into four project types and lists what is needed for each, so a plant can prepare the right data before asking for a quotation. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) is a manufacturer of PET preform molds, blow molds, closure and compression molds, hot runner systems and mold components for the beverage and packaging industry, with manufacturing in Foshan, China.",
       "sections": [
@@ -5904,6 +5904,7 @@
           "heading": "Conversion or new mold: how to decide",
           "list": [
             "Conversion is usually the better choice when mold plates and hot runner are in good condition and only stack parts need to change.",
+            "If the whole stack is worn but the hot runner is in good condition, a new [preform mold cold half](/products/preform-mold-cold-half) can be built to match it.",
             "A new mold is usually needed when cavitation or machine platform changes, or when the base mold is beyond repair.",
             "For aging molds, LIHE also offers project retrofitting: complete mold overhauls and performance upgrades to restore aging assets to OEM-level efficiency.",
             "Compare the conversion cost (25%–40% of a new mold for lightweighting retrofits) with the resin savings and remaining mold life."

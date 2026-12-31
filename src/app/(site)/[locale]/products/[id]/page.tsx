@@ -13,6 +13,7 @@ import ImageGallery from "@/components/ui/ImageGallery/ImageGallery";
 import Button from "@/components/ui/Button/Button";
 import JsonLd from "@/components/seo/JsonLd";
 import ProductGrid from "@/components/products/ProductGrid";
+import ProductArticle from "@/components/products/ProductArticle";
 import { Link } from "@/i18n/navigation";
 import { getCategoryByName, getCategoryPath } from "@/lib/categories";
 import styles from "./page.module.css";
@@ -51,6 +52,14 @@ export async function generateMetadata({
     };
   }
 
+  if (product.article) {
+    return {
+      title: product.article.metaTitle,
+      description: product.article.metaDescription,
+      alternates: getLocaleAlternates(locale, `/products/${id}`),
+    };
+  }
+
   return {
     title: id === "19" ? t("preformMetaTitle") : getProductMetaTitle(product.name, getCategoryByName(locale, product.category)?.name),
     description: buildMetaDescription(
@@ -85,6 +94,92 @@ export default async function ProductDetailPage({
     .slice(0, 4);
 
   const productUrl = `https://lihe-preform.com/${locale}/products/${id}/`;
+
+  if (product.article) {
+    const { article } = product;
+    const organizationId = "https://lihe-preform.com/#organization";
+    const articleJsonLd = {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": organizationId,
+          name: "Foshan Lihe Precision Machinery Co., Ltd.",
+          alternateName: "LIHE Precision",
+          url: "https://lihe-preform.com/en/",
+          email: "sales@lihe-preform.com",
+          telephone: "+886 938 198 675",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress:
+              "Building B7, Shichuang Health Science and Technology Park, No. 1, Meitu 3rd Road, Hongsha Industrial Park Community, Shishan Town, Nanhai District",
+            addressLocality: "Foshan",
+            addressRegion: "Guangdong",
+            addressCountry: "CN",
+          },
+        },
+        {
+          "@type": "Service",
+          "@id": `${productUrl}#service`,
+          name: product.name,
+          serviceType: article.serviceType,
+          description: article.serviceDescription,
+          provider: { "@id": organizationId },
+          url: productUrl,
+          image: product.images.map((img: { src: string }) => `https://lihe-preform.com${img.src}`),
+        },
+        {
+          "@type": "FAQPage",
+          "@id": `${productUrl}#faq`,
+          mainEntity: article.faq.map((item: { question: string; answer: string }) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: { "@type": "Answer", text: item.answer },
+          })),
+        },
+      ],
+    };
+
+    return (
+      <div className={styles.page}>
+        <JsonLd data={articleJsonLd} />
+        <div className={styles.container}>
+          <Breadcrumb
+            items={[
+              { label: tCommon("breadcrumbHome"), href: "/" },
+              { label: t("title"), href: "/products" },
+              ...(category
+                ? [{ label: product.category, href: getCategoryPath(category.slug) }]
+                : []),
+              { label: product.name },
+            ]}
+          />
+          <header className={styles.articleHeader}>
+            {category && (
+              <Link href={getCategoryPath(category.slug)} className={styles.categoryBadge}>
+                {product.category}
+              </Link>
+            )}
+            <h1 className={styles.productName}>{article.h1}</h1>
+            <p className={styles.description}>{product.description}</p>
+            <div>
+              <Button href={`/contact/?product=${product.id}`} variant="primary" size="lg">
+                {t("requestQuote")}
+              </Button>
+            </div>
+          </header>
+          <ProductArticle article={article} />
+          {relatedProducts.length > 0 && (
+            <section className={styles.related}>
+              <h2 className={styles.relatedTitle}>{t("relatedProducts")}</h2>
+              <ProductGrid products={relatedProducts} viewDetailsLabel={t("viewDetails")} />
+              <AiImageNotice />
+            </section>
+          )}
+        </div>
+      </div>
+    );
+  }
 
   const productJsonLd = {
     "@context": "https://schema.org",

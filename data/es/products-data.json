@@ -48,6 +48,264 @@
       "pilotMoldOffer": true
     },
     {
+      "id": "preform-mold-cold-half",
+      "name": "Mitad fría de molde de preforma PET",
+      "category": "Molde de preforma",
+      "detail_url": "",
+      "description": "LIHE Precision fabrica mitades frías de moldes de preforma PET para máquinas de inyección Husky, Netstal, SIPA, SACMI, KATA y UNIQUE. Un ejemplo reciente es una mitad fría de 144 cavidades para una preforma de 18 g con cuello 29/25 y un ciclo de 8,8 s, diseñada para funcionar tanto en Husky HyPET 400 como en HyPET 500. Cada mitad fría tiene una garantía de 8 millones de ciclos y CPK ≥ 1,33, se inspecciona en nuestra propia MMC Zeiss y se entrega en 60 días.",
+      "images": [
+        {
+          "src": "/images/products/144-cavity-29-25-preform-mold-cold-half-core-side-husky-hypet.jpg",
+          "alt": "Lado de machos de la mitad fría de un molde de preforma PET de 144 cavidades con anillos de cuello, para Husky HyPET"
+        },
+        {
+          "src": "/images/products/144-cavity-preform-mold-cavity-plate-29-25.jpg",
+          "alt": "Placa de cavidades de un molde de preforma PET de 144 cavidades para cuello 29/25"
+        },
+        {
+          "src": "/images/products/144-cavity-eoat-take-out-plate-husky-hypet.jpg",
+          "alt": "Placa de extracción EOAT con filas de tubos de refrigeración para preformas PET, suministrada con una mitad fría de 144 cavidades"
+        },
+        {
+          "src": "/images/products/144-cavity-coolpik-cooling-pin-plate-husky-hypet.jpg",
+          "alt": "Placa de pines CoolPik para el enfriamiento interno de preformas PET tras la expulsión"
+        }
+      ],
+      "thumbnail": {
+        "src": "/images/products/144-cavity-preform-mold-cold-half-thumb.webp",
+        "alt": "Lado de machos de la mitad fría de un molde de preforma PET de 144 cavidades con anillos de cuello, para Husky HyPET"
+      },
+      "article": {
+        "h1": "Mitad fría de molde de preforma PET para máquinas Husky, SIPA y Netstal",
+        "metaTitle": "Mitad fría de molde de preforma PET para Husky y SIPA | LIHE",
+        "metaDescription": "Mitades frías de moldes de preforma para Husky HyPET, SIPA y Netstal. Referencia: 144 cavidades, cuello 29/25, preforma de 18 g, ciclo de 8,8 s en HyPET 400/500.",
+        "serviceType": "Fabricación de mitades frías de moldes de preforma PET",
+        "serviceDescription": "Mitades frías de moldes de preforma PET para máquinas de inyección Husky, Netstal, SIPA, SACMI, KATA y UNIQUE, con garantía de 8 millones de ciclos y CPK ≥ 1,33 y entrega en 60 días. Proyecto de referencia: mitad fría de 144 cavidades para preforma de 18 g con cuello 29/25 y ciclo de 8,8 s en Husky HyPET 400 y HyPET 500.",
+        "sections": [
+          {
+            "heading": "Qué incluye la mitad fría de un molde de preforma",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Un molde de preforma tiene dos mitades principales. La mitad caliente contiene el canal caliente, que mantiene fundido el PET y lo lleva a cada cavidad. La mitad fría contiene los conjuntos que dan forma a la preforma y la enfrían: machos, cierres de macho, cavidades, camisas de cavidad, anillos de cuello, insertos de inyección y las placas que los sostienen. La refrigeración pasa por el macho, la cavidad, el inserto de inyección y las dos mitades del anillo de cuello."
+              }
+            ]
+          },
+          {
+            "heading": "Mitad fría o molde completo: cómo elegir",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Una mitad fría nueva sobre su canal caliente actual suele ser conveniente cuando:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "los conjuntos actuales están desgastados y el canal caliente sigue en buen estado",
+                  "cambia el acabado de cuello o el diseño de la preforma, pero mantiene el mismo número de cavidades y el mismo paso",
+                  "quiere una segunda mitad fría para cambiar de producto con más rapidez"
+                ]
+              },
+              {
+                "type": "paragraph",
+                "text": "Un molde nuevo completo suele ser la mejor opción cuando:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "quiere más cavidades, porque cada cavidad adicional exige un canal caliente nuevo y equilibrado y, por lo general, una base de molde nueva",
+                  "no tiene canal caliente para la máquina o hay que sustituir el existente"
+                ]
+              },
+              {
+                "type": "paragraph",
+                "text": "Si no está seguro, envíenos los datos de su máquina y su molde y le recomendaremos la opción que se ajuste a su producción objetivo. Consulte nuestra guía sobre [cómo aumentar las cavidades de un molde de preforma existente](/news/increasing-cavitation-on-existing-pet-preform-mold)."
+              }
+            ]
+          },
+          {
+            "heading": "Proyecto de referencia: mitad fría de 144 cavidades, 29/25, para Husky HyPET 400/500",
+            "blocks": [
+              {
+                "type": "project",
+                "image": {
+                  "src": "/images/products/144-cavity-29-25-preform-mold-cold-half-core-side-husky-hypet.jpg",
+                  "width": 1096,
+                  "height": 1600,
+                  "alt": "Lado de machos de la mitad fría de un molde de preforma PET de 144 cavidades con anillos de cuello, para Husky HyPET",
+                  "caption": "Lado de machos de la mitad fría de 144 cavidades, cuello 29/25"
+                },
+                "head": [
+                  "Concepto",
+                  "Especificación"
+                ],
+                "rows": [
+                  [
+                    "Máquina",
+                    "Husky HyPET 400 y HyPET 500 (un mismo diseño para ambas)"
+                  ],
+                  [
+                    "Cavidades",
+                    "144"
+                  ],
+                  [
+                    "Acabado de cuello",
+                    "29/25"
+                  ],
+                  [
+                    "Peso de la preforma",
+                    "18 g"
+                  ],
+                  [
+                    "Tiempo de ciclo",
+                    "8,8 s"
+                  ],
+                  [
+                    "Alcance del suministro",
+                    "Mitad fría con conjunto EOAT y sistema de enfriamiento posterior CoolPik"
+                  ]
+                ],
+                "text": "La mitad fría se suministró con su conjunto EOAT y el sistema de enfriamiento posterior CoolPik, y un mismo diseño funciona en HyPET 400 y HyPET 500.",
+                "photos": [
+                  {
+                    "src": "/images/products/144-cavity-preform-mold-cavity-plate-29-25.jpg",
+                    "width": 1039,
+                    "height": 1600,
+                    "alt": "Placa de cavidades de un molde de preforma PET de 144 cavidades para cuello 29/25",
+                    "caption": "Placa de cavidades con insertos"
+                  },
+                  {
+                    "src": "/images/products/144-cavity-eoat-take-out-plate-husky-hypet.jpg",
+                    "width": 1400,
+                    "height": 1369,
+                    "alt": "Placa de extracción EOAT con filas de tubos de refrigeración para preformas PET, suministrada con una mitad fría de 144 cavidades",
+                    "caption": "Placa de extracción EOAT"
+                  },
+                  {
+                    "src": "/images/products/144-cavity-coolpik-cooling-pin-plate-husky-hypet.jpg",
+                    "width": 1166,
+                    "height": 1600,
+                    "alt": "Placa de pines CoolPik para el enfriamiento interno de preformas PET tras la expulsión",
+                    "caption": "Placa de pines de enfriamiento"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Máquinas de inyección compatibles",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Fabricamos mitades frías para HUSKY, NETSTAL, SIPA, SACMI, KATA, UNIQUE y otras máquinas de inyección de preformas. Cada mitad fría se diseña para adaptarse a su sistema de canal caliente existente. Confirme con nosotros el modelo y la interfaz de la máquina antes de iniciar el diseño. Las marcas se mencionan solo para indicar compatibilidad; LIHE no tiene afiliación con Husky, SIPA, SACMI ni Netstal."
+              }
+            ]
+          },
+          {
+            "heading": "Número de cavidades y acabados de cuello",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Cavidades: 32, 48, 56, 72, 96, 128, 144 o 160",
+                  "Acabados de cuello: PCO 1881, PCO 1810, 1716, 3025, 2925, 2622, 2522, ROPP y acabados personalizados",
+                  "Formatos de boca ancha: 38, 45, 68, 80 y 90 mm",
+                  "Aplicaciones: agua, bebidas carbonatadas y otras bebidas",
+                  "rPET: machos, cavidades, anillos de cuello e insertos de inyección con recubrimiento para alto contenido de rPET"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Calidad e inspección",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Garantía de 8 millones de ciclos",
+                  "CPK ≥ 1,33, controlado y garantizado",
+                  "Dimensiones críticas medidas en nuestra propia MMC Zeiss; informes de inspección a petición",
+                  "Diseño con CAD/CAM, simulación 3D y análisis de flujo",
+                  "Prueba gratuita con molde piloto y prueba de molde de soplado en todos los pedidos de mitad fría"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Plazo de entrega",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Una mitad fría se entrega en 60 días. Las piezas de repuesto de los conjuntos tardan 4 semanas."
+              }
+            ]
+          },
+          {
+            "heading": "Qué enviar para cotizar una mitad fría",
+            "blocks": [
+              {
+                "type": "steps",
+                "items": [
+                  "Marca, modelo y fuerza de cierre de la máquina",
+                  "Marca, modelo, número de cavidades y paso del canal caliente",
+                  "Plano, peso y acabado de cuello de la preforma",
+                  "Tiempo de ciclo actual y producción objetivo por hora",
+                  "Datos de la placa de extracción y del enfriamiento posterior",
+                  "Fotos del molde actual y de su placa de datos, y el número de ciclos acumulados si va a sustituir una mitad fría desgastada"
+                ]
+              },
+              {
+                "type": "paragraph",
+                "text": "Envíe sus datos a [sales@lihe-preform.com](mailto:sales@lihe-preform.com) o por WhatsApp al [+886 938 198 675](https://wa.me/886938198675). Le responderemos con una recomendación y una cotización."
+              }
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "question": "¿Qué es la mitad fría de un molde de preforma PET?",
+            "answer": "La mitad fría es el lado del molde que contiene los conjuntos: machos, cavidades, anillos de cuello, insertos de inyección y sus placas. Da forma a la preforma y la enfría. La mitad caliente contiene el canal caliente."
+          },
+          {
+            "question": "¿Pueden fabricar una mitad fría nueva para mi canal caliente actual?",
+            "answer": "Sí. Cada mitad fría se diseña para adaptarse a su sistema de canal caliente existente, con 8 millones de ciclos y CPK ≥ 1,33 garantizados. Envíenos la marca, el modelo, el número de cavidades y el paso del canal caliente y diseñaremos la mitad fría a su medida."
+          },
+          {
+            "question": "¿Para qué máquinas sirven sus mitades frías?",
+            "answer": "Fabricamos mitades frías para HUSKY, NETSTAL, SIPA, SACMI, KATA, UNIQUE y otras máquinas de inyección de preformas. Nuestro proyecto de referencia es una mitad fría de 144 cavidades diseñada para Husky HyPET 400 y HyPET 500."
+          },
+          {
+            "question": "¿Puedo cambiar el acabado de cuello con una mitad fría nueva?",
+            "answer": "Sí. Un cambio de acabado de cuello siempre requiere anillos de cuello nuevos y, a menudo, machos y cavidades nuevos. Si el número de cavidades y el paso no cambian, normalmente se puede conservar el canal caliente."
+          },
+          {
+            "question": "¿Puedo añadir cavidades cambiando solo la mitad fría?",
+            "answer": "Normalmente no. Más cavidades requieren un canal caliente nuevo y equilibrado y, en la mayoría de los casos, una base de molde nueva."
+          },
+          {
+            "question": "¿Qué documentos de inspección acompañan a la mitad fría?",
+            "answer": "Las dimensiones críticas se miden en nuestra propia MMC Zeiss y los informes de inspección están disponibles a petición."
+          },
+          {
+            "question": "¿Qué garantizan en una mitad fría y cuánto tarda?",
+            "answer": "Garantizamos 8 millones de ciclos y CPK ≥ 1,33. Cada pedido de mitad fría incluye una prueba gratuita con molde piloto y una prueba de molde de soplado, y la entrega tarda 60 días."
+          }
+        ],
+        "relatedLinks": {
+          "heading": "Páginas relacionadas",
+          "items": [
+            "[moldes completos de preforma PET](/products/19)",
+            "[sistemas de canal caliente](/products/27)",
+            "[conversión de herramental y piezas de repuesto de los conjuntos](/products/34)",
+            "[molde de 32 cavidades para Husky HyPET 400](/products/69)",
+            "[moldes de preforma compatibles con Husky](/news/lihe-precision-husky-compatible-preform-molds)",
+            "[moldes para máquinas SACMI, SIPA y NETSTAL](/news/lihe-replacement-molds-hot-runners-sacmi-sipa-netstal)",
+            "[aumentar las cavidades de un molde de preforma existente](/news/increasing-cavitation-on-existing-pet-preform-mold)"
+          ]
+        }
+      }
+    },
+    {
       "id": 69,
       "name": "Molde de preforma PET de 32 cavidades para Husky HyPET 400",
       "category": "Molde de preforma",

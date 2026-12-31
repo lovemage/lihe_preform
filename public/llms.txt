@@ -29,6 +29,7 @@ Brand names used on this site: LIHE Precision, LIHE Preform, Lihe Precision, FSL
 
 - [All products](https://lihe-preform.com/en/products/)
 - [PET Preform Mold](https://lihe-preform.com/en/products/19/): high-cavitation preform injection molds, 32–160 cavities
+- [PET Preform Mold Cold Half](https://lihe-preform.com/en/products/preform-mold-cold-half/): cold halves built to match existing hot runners on Husky, Netstal, SIPA, SACMI, KATA and UNIQUE machines; 8 million shots and CPK ≥ 1.33 guaranteed, delivered in 60 days
 - [Tooling Conversion Service](https://lihe-preform.com/en/products/34/): replacement parts and upgrades for existing Husky, SACMI and Otto preform molds
 - [32-Cavity PET Preform Mold for Husky HyPET 400](https://lihe-preform.com/en/products/69/): reference project, 52 mm neck, 28 g preform, complete mold with hot runner and EOAT
 - [rPET-Ready Preform Mold Coatings](https://lihe-preform.com/en/products/68/): coated cores, cavities, neck rings and gate inserts for long tooling life with high rPET content
@@ -90,6 +91,7 @@ LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) — это произ�
 - [Главная](https://lihe-preform.com/ru/)
 - [Все продукты](https://lihe-preform.com/ru/products/)
 - [Пресс-форма для ПЭТ-преформ](https://lihe-preform.com/ru/products/19/)
+- [Холодная половина пресс-формы для ПЭТ-преформ](https://lihe-preform.com/ru/products/preform-mold-cold-half/)
 - [Услуга по конверсии оснастки](https://lihe-preform.com/ru/products/34/)
 - [32-гнёздная пресс-форма для ПЭТ-преформ для Husky HyPET 400](https://lihe-preform.com/ru/products/69/)
 - [Покрытия пресс-форм для преформ под rPET](https://lihe-preform.com/ru/products/68/)
@@ -138,6 +140,7 @@ LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de mo
 - [Inicio](https://lihe-preform.com/es/)
 - [Todos los productos](https://lihe-preform.com/es/products/)
 - [Molde de preforma PET](https://lihe-preform.com/es/products/19/)
+- [Mitad fría de molde de preforma PET](https://lihe-preform.com/es/products/preform-mold-cold-half/)
 - [Servicio de conversión de herramental](https://lihe-preform.com/es/products/34/)
 - [Molde de preforma PET de 32 cavidades para Husky HyPET 400](https://lihe-preform.com/es/products/69/)
 - [Recubrimientos de moldes de preforma para rPET](https://lihe-preform.com/es/products/68/)

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
 import type { NewsFaq, NewsSection, NewsSource } from "@/lib/news";
+import { renderInline } from "./renderInline";
 import styles from "./RichContent.module.css";
 
 type RichContentProps = {
@@ -24,12 +25,12 @@ export default async function RichContent({ sections, faq, sources, insertAfter 
         <section key={section.heading} className={styles.section}>
           <h2 className={styles.sectionHeading}>{section.heading}</h2>
           {section.paragraphs?.map((paragraph) => (
-            <p key={paragraph} className={styles.paragraph}>{paragraph}</p>
+            <p key={paragraph} className={styles.paragraph}>{renderInline(paragraph)}</p>
           ))}
           {section.list && (
             <ul className={styles.list}>
               {section.list.map((item) => (
-                <li key={item}>{item}</li>
+                <li key={item}>{renderInline(item)}</li>
               ))}
             </ul>
           )}

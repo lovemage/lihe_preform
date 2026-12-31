@@ -39,6 +39,13 @@
   color: var(--color-gray-900);
 }
 
+.paragraph a,
+.list a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .sources a {
   color: var(--color-primary);
   word-break: break-word;

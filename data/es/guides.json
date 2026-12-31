@@ -5793,7 +5793,7 @@
     },
     "product-34": {
       "key": "product-34",
-      "updated": "2026-10-13",
+      "updated": "2026-12-31",
       "heading": "Guía de conversión de moldes de preforma PET: piezas de recambio, cambio de acabado de cuello, preformas aligeradas y mejoras de refrigeración",
       "intro": "Una conversión de utillaje es un proyecto que cambia o renueva las piezas del conjunto de moldeo de un molde de preforma PET existente —en lugar de comprar un molde nuevo— para sustituir piezas gastadas, cambiar el acabado de cuello, reducir el peso de la preforma o acortar el ciclo. Esta guía clasifica los trabajos de conversión en cuatro tipos de proyecto e indica lo que se necesita para cada uno, para que la planta pueda preparar los datos correctos antes de pedir una cotización. LIHE Precision (Foshan Lihe Precision Machinery Co.,Ltd.) es un fabricante de moldes de preforma PET, moldes de soplado, moldes de tapas y de compresión, sistemas de canal caliente y componentes de molde para la industria de bebidas y envases, con fabricación en Foshan, China.",
       "sections": [
@@ -5904,6 +5904,7 @@
           "heading": "Conversión o molde nuevo: cómo decidir",
           "list": [
             "La conversión suele ser la mejor opción cuando las placas del molde y el canal caliente están en buen estado y solo hay que cambiar piezas del conjunto.",
+            "Si todos los conjuntos están desgastados pero el canal caliente está en buen estado, se puede fabricar una nueva [mitad fría de molde de preforma](/products/preform-mold-cold-half) adaptada a él.",
             "Normalmente se necesita un molde nuevo cuando cambia el número de cavidades o la plataforma de máquina, o cuando la base del molde ya no se puede reparar.",
             "Para moldes envejecidos, LIHE ofrece además proyectos de readaptación: revisiones completas y mejoras de rendimiento para devolver los equipos a una eficiencia de nivel OEM.",
             "Compare el coste de la conversión (entre el 25% y el 40% de un molde nuevo en adaptaciones de aligeramiento) con el ahorro de resina y la vida restante del molde."

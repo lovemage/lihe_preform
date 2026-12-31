@@ -4,7 +4,7 @@ import styles from "./ProductCard.module.css";
 
 type ProductCardProps = {
   product: {
-    id: number;
+    id: number | string;
     name: string;
     category: string;
     description: string;

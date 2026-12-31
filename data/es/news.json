@@ -2039,6 +2039,7 @@
     {
       "slug": "increasing-cavitation-on-existing-pet-preform-mold",
       "date": "2026-09-28",
+      "updated": "2026-12-31",
       "category": "Artículos técnicos",
       "title": "Necesitamos aumentar el número de cavidades de un molde de preformas PET existente: ¿cuál es la mejor forma de mejorarlo?",
       "summary": "Cómo aumentar el número de cavidades de un molde de preformas PET existente: comprobar los límites de la máquina, elegir entre recavitar el molde, construir una nueva base de molde y canal caliente reutilizando el conjunto, o pedir un molde nuevo, con un plan paso a paso y los problemas comunes tras la mejora.",
@@ -2053,6 +2054,7 @@
       "ogImage": "/images/news/increasing-cavitation-on-existing-pet-preform-mold-hero-og.jpg",
       "relatedProducts": [
         19,
+        "preform-mold-cold-half",
         27,
         30
       ],
@@ -2061,7 +2063,8 @@
           "heading": "¿Cuál es la mejor forma de aumentar las cavidades de un molde de preformas existente?",
           "paragraphs": [
             "La cavitación es el número de cavidades de un molde, es decir, el número de preformas que se producen en cada inyección. La mejor forma de aumentarla depende primero de la máquina de inyección: si la fuerza de cierre, la capacidad de inyección, el espacio entre platos, el post-enfriamiento y los equipos auxiliares admiten más cavidades, la vía habitual es una nueva base de molde y un nuevo canal caliente equilibrado, reutilizando componentes del conjunto (machos, cavidades, anillos de cuello) si el diseño de la preforma no cambia.",
-            "Añadir cavidades dentro de las placas originales del molde rara vez es posible, porque las placas, la disposición de refrigeración y el distribuidor del canal caliente están diseñados para un paso y un número de cavidades fijos. Si el límite es la propia máquina, más cavidades en esa máquina no funcionarán y la decisión pasa a ser una máquina mayor o una segunda línea."
+            "Añadir cavidades dentro de las placas originales del molde rara vez es posible, porque las placas, la disposición de refrigeración y el distribuidor del canal caliente están diseñados para un paso y un número de cavidades fijos. Si el límite es la propia máquina, más cavidades en esa máquina no funcionarán y la decisión pasa a ser una máquina mayor o una segunda línea.",
+            "Si solo necesita sustituir conjuntos desgastados o cambiar la preforma con el mismo número de cavidades y el mismo paso, suele bastar una nueva [mitad fría de molde de preforma](/products/preform-mold-cold-half) sobre el canal caliente existente."
           ]
         },
         {

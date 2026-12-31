@@ -48,6 +48,264 @@
       "pilotMoldOffer": true
     },
     {
+      "id": "preform-mold-cold-half",
+      "name": "PET Preform Mold Cold Half",
+      "category": "Preform mold",
+      "detail_url": "",
+      "description": "LIHE Precision builds cold halves for PET preform molds on Husky, Netstal, SIPA, SACMI, KATA and UNIQUE injection machines. A recent example is a 144-cavity cold half for a 29/25 neck, 18 g preform running at an 8.8 s cycle, designed to run on both Husky HyPET 400 and HyPET 500. Every cold half is guaranteed for 8 million shots and CPK ≥ 1.33, inspected on our in-house Zeiss CMM and delivered in 60 days.",
+      "images": [
+        {
+          "src": "/images/products/144-cavity-29-25-preform-mold-cold-half-core-side-husky-hypet.jpg",
+          "alt": "Core side of a 144-cavity PET preform mold cold half with neck rings, built for Husky HyPET"
+        },
+        {
+          "src": "/images/products/144-cavity-preform-mold-cavity-plate-29-25.jpg",
+          "alt": "Cavity plate of a 144-cavity PET preform mold for 29/25 neck finish"
+        },
+        {
+          "src": "/images/products/144-cavity-eoat-take-out-plate-husky-hypet.jpg",
+          "alt": "EOAT take-out plate with rows of cooling tubes for PET preforms, supplied with a 144-cavity cold half"
+        },
+        {
+          "src": "/images/products/144-cavity-coolpik-cooling-pin-plate-husky-hypet.jpg",
+          "alt": "CoolPik cooling pin plate for internal cooling of PET preforms after ejection"
+        }
+      ],
+      "thumbnail": {
+        "src": "/images/products/144-cavity-preform-mold-cold-half-thumb.webp",
+        "alt": "Core side of a 144-cavity PET preform mold cold half with neck rings, built for Husky HyPET"
+      },
+      "article": {
+        "h1": "PET Preform Mold Cold Half for Husky, SIPA and Netstal Machines",
+        "metaTitle": "PET Preform Mold Cold Half for Husky, SIPA, Netstal | LIHE",
+        "metaDescription": "Preform mold cold halves for Husky HyPET, SIPA and Netstal. Reference: 144-cavity, 29/25 neck, 18 g preform, 8.8 s cycle on HyPET 400/500.",
+        "serviceType": "PET preform mold cold half manufacturing",
+        "serviceDescription": "Cold halves for PET preform molds on Husky, Netstal, SIPA, SACMI, KATA and UNIQUE injection machines, guaranteed for 8 million shots and CPK ≥ 1.33, delivered in 60 days. Reference project: 144-cavity cold half for a 29/25 neck, 18 g preform at an 8.8 s cycle on Husky HyPET 400 and HyPET 500.",
+        "sections": [
+          {
+            "heading": "What a preform mold cold half includes",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "A preform mold has two main halves. The hot half holds the hot runner, which melts and delivers PET to every cavity. The cold half holds the mold stack that shapes and cools the preform: cores, core locks, cavities, cavity sleeves, neck rings, gate inserts and the plates that carry them. Cooling runs through the core, the cavity, the gate insert and both neck ring halves."
+              }
+            ]
+          },
+          {
+            "heading": "Cold half or complete mold: how to choose",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "A new cold half on your existing hot runner often makes sense when:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "your current stack is worn and the hot runner is still in good condition",
+                  "you change the neck finish or preform design but keep the same cavitation and pitch",
+                  "you want a second cold half for a faster product change"
+                ]
+              },
+              {
+                "type": "paragraph",
+                "text": "A complete new mold is usually the better choice when:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "you want more cavities, because each added cavity needs a new, balanced hot runner and usually a new mold base",
+                  "you have no hot runner for the machine, or the existing hot runner needs replacing"
+                ]
+              },
+              {
+                "type": "paragraph",
+                "text": "If you are not sure, send us your machine and mold details and we will recommend the route that fits your output target. See our guide on [increasing cavitation on an existing preform mold](/news/increasing-cavitation-on-existing-pet-preform-mold)."
+              }
+            ]
+          },
+          {
+            "heading": "Reference project: 144-cavity 29/25 cold half for Husky HyPET 400/500",
+            "blocks": [
+              {
+                "type": "project",
+                "image": {
+                  "src": "/images/products/144-cavity-29-25-preform-mold-cold-half-core-side-husky-hypet.jpg",
+                  "width": 1096,
+                  "height": 1600,
+                  "alt": "Core side of a 144-cavity PET preform mold cold half with neck rings, built for Husky HyPET",
+                  "caption": "Core side of the 144-cavity 29/25 cold half"
+                },
+                "head": [
+                  "Item",
+                  "Specification"
+                ],
+                "rows": [
+                  [
+                    "Machine",
+                    "Husky HyPET 400 and HyPET 500 (one design for both)"
+                  ],
+                  [
+                    "Cavities",
+                    "144"
+                  ],
+                  [
+                    "Neck finish",
+                    "29/25"
+                  ],
+                  [
+                    "Preform weight",
+                    "18 g"
+                  ],
+                  [
+                    "Cycle time",
+                    "8.8 s"
+                  ],
+                  [
+                    "Scope of supply",
+                    "Cold half with EOAT assembly and CoolPik post-mold cooling system"
+                  ]
+                ],
+                "text": "The cold half was supplied with its EOAT assembly and CoolPik post-mold cooling system, and one design runs on both HyPET 400 and HyPET 500.",
+                "photos": [
+                  {
+                    "src": "/images/products/144-cavity-preform-mold-cavity-plate-29-25.jpg",
+                    "width": 1039,
+                    "height": 1600,
+                    "alt": "Cavity plate of a 144-cavity PET preform mold for 29/25 neck finish",
+                    "caption": "Cavity plate with cavity inserts"
+                  },
+                  {
+                    "src": "/images/products/144-cavity-eoat-take-out-plate-husky-hypet.jpg",
+                    "width": 1400,
+                    "height": 1369,
+                    "alt": "EOAT take-out plate with rows of cooling tubes for PET preforms, supplied with a 144-cavity cold half",
+                    "caption": "EOAT take-out plate"
+                  },
+                  {
+                    "src": "/images/products/144-cavity-coolpik-cooling-pin-plate-husky-hypet.jpg",
+                    "width": 1166,
+                    "height": 1600,
+                    "alt": "CoolPik cooling pin plate for internal cooling of PET preforms after ejection",
+                    "caption": "Cooling pin plate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Compatible injection machines",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "We build cold halves for HUSKY, NETSTAL, SIPA, SACMI, KATA, UNIQUE and other preform injection machines. Each cold half is designed to match your existing hot runner system. Please confirm your machine model and interface with us before design starts. Brand names are used only to show compatibility; LIHE is not affiliated with Husky, SIPA, SACMI or Netstal."
+              }
+            ]
+          },
+          {
+            "heading": "Cavitation and neck finishes",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Cavities: 32, 48, 56, 72, 96, 128, 144 or 160",
+                  "Neck finishes: PCO 1881, PCO 1810, 1716, 3025, 2925, 2622, 2522, ROPP and custom finishes",
+                  "Wide-mouth formats: 38, 45, 68, 80 and 90 mm",
+                  "Applications: water, carbonated soft drinks and other beverages",
+                  "rPET: coated cores, cavities, neck rings and gate inserts for high rPET content"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Quality and inspection",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Guaranteed for 8 million shots",
+                  "CPK ≥ 1.33, controlled and guaranteed",
+                  "Critical dimensions measured on an in-house Zeiss CMM; inspection reports on request",
+                  "Design with CAD/CAM, 3D simulation and flow analysis",
+                  "Free pilot mold test and blow mold test with every cold half order"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Lead time",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "A cold half is delivered in 60 days. Replacement stack parts take 4 weeks."
+              }
+            ]
+          },
+          {
+            "heading": "What to send for a cold half quote",
+            "blocks": [
+              {
+                "type": "steps",
+                "items": [
+                  "Machine brand, model and clamp force",
+                  "Hot runner make, model, cavitation and pitch",
+                  "Preform drawing, weight and neck finish",
+                  "Current cycle time and target output per hour",
+                  "Take-out plate and post-mold cooling details",
+                  "Photos of the current mold and nameplate, and the stack's shot count if you are replacing a worn cold half"
+                ]
+              },
+              {
+                "type": "paragraph",
+                "text": "Send your details to [sales@lihe-preform.com](mailto:sales@lihe-preform.com) or WhatsApp [+886 938 198 675](https://wa.me/886938198675). We reply with a recommendation and quotation."
+              }
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "question": "What is a cold half in a PET preform mold?",
+            "answer": "The cold half is the side of the mold that holds the stack: cores, cavities, neck rings, gate inserts and their plates. It shapes and cools the preform. The hot half holds the hot runner."
+          },
+          {
+            "question": "Can you build a new cold half for my existing hot runner?",
+            "answer": "Yes. Each cold half is designed to match your existing hot runner system, with 8 million shots and CPK ≥ 1.33 guaranteed. Send us the hot runner make, model, cavitation and pitch, and we design the cold half to it."
+          },
+          {
+            "question": "Which machines do your cold halves fit?",
+            "answer": "We build cold halves for HUSKY, NETSTAL, SIPA, SACMI, KATA, UNIQUE and other preform injection machines. Our reference project is a 144-cavity cold half designed for both Husky HyPET 400 and HyPET 500."
+          },
+          {
+            "question": "Can I change the neck finish with a new cold half?",
+            "answer": "Yes. A neck finish change always needs new neck rings, and often new cores and cavities. If cavitation and pitch stay the same, the hot runner can usually stay."
+          },
+          {
+            "question": "Can I add cavities by changing only the cold half?",
+            "answer": "Usually not. More cavities need a new, balanced hot runner and in most cases a new mold base."
+          },
+          {
+            "question": "What inspection documents come with a cold half?",
+            "answer": "Critical dimensions are measured on our in-house Zeiss CMM, and inspection reports are available on request."
+          },
+          {
+            "question": "What do you guarantee on a cold half, and how long does it take?",
+            "answer": "We guarantee 8 million shots and CPK ≥ 1.33. Every cold half order includes a free pilot mold test and blow mold test, and delivery takes 60 days."
+          }
+        ],
+        "relatedLinks": {
+          "heading": "Related pages",
+          "items": [
+            "[complete PET preform molds](/products/19)",
+            "[hot runner systems](/products/27)",
+            "[tooling conversion and replacement stack parts](/products/34)",
+            "[32-cavity mold for Husky HyPET 400](/products/69)",
+            "[Husky-compatible preform molds](/news/lihe-precision-husky-compatible-preform-molds)",
+            "[molds for SACMI, SIPA and NETSTAL machines](/news/lihe-replacement-molds-hot-runners-sacmi-sipa-netstal)",
+            "[increasing cavitation on an existing preform mold](/news/increasing-cavitation-on-existing-pet-preform-mold)"
+          ]
+        }
+      }
+    },
+    {
       "id": 69,
       "name": "32-Cavity PET Preform Mold for Husky HyPET 400",
       "category": "Preform mold",

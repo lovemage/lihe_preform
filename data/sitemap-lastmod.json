@@ -86,16 +86,16 @@
     },
     "/products": {
       "en": {
-        "hash": "16fbcd5d64cf8b6c",
-        "lastmod": "2026-12-11"
+        "hash": "a85cdc41d0bc5ae7",
+        "lastmod": "2026-12-31"
       },
       "ru": {
-        "hash": "87fdd0f329aa9df5",
-        "lastmod": "2026-12-11"
+        "hash": "f0736a596dc70f26",
+        "lastmod": "2026-12-31"
       },
       "es": {
-        "hash": "c844ae853ba14b25",
-        "lastmod": "2026-12-11"
+        "hash": "349bc303056e908a",
+        "lastmod": "2026-12-31"
       }
     },
     "/contact": {
@@ -156,16 +156,16 @@
     },
     "/products/category/preform-mold": {
       "en": {
-        "hash": "5aff8c0cefedee2b",
-        "lastmod": "2026-12-11"
+        "hash": "c4f655ec28c704f5",
+        "lastmod": "2026-12-31"
       },
       "ru": {
-        "hash": "af2cb90ad136f43f",
-        "lastmod": "2026-12-11"
+        "hash": "ff1231f858997578",
+        "lastmod": "2026-12-31"
       },
       "es": {
-        "hash": "8d19a9d3f5055fb0",
-        "lastmod": "2026-12-11"
+        "hash": "909ad8918ac3a230",
+        "lastmod": "2026-12-31"
       }
     },
     "/products/category/hot-runner-system": {
@@ -252,6 +252,20 @@
         "lastmod": "2026-12-11"
       }
     },
+    "/products/preform-mold-cold-half": {
+      "en": {
+        "hash": "2021ee5d106dcb78",
+        "lastmod": "2026-12-31"
+      },
+      "ru": {
+        "hash": "61e1c55097e8e4e1",
+        "lastmod": "2026-12-31"
+      },
+      "es": {
+        "hash": "8941f35bb1025ed5",
+        "lastmod": "2026-12-31"
+      }
+    },
     "/products/69": {
       "en": {
         "hash": "aa116b2ab1fa9d4f",
@@ -268,16 +282,16 @@
     },
     "/products/34": {
       "en": {
-        "hash": "b60060d939b9e7c1",
-        "lastmod": "2026-12-11"
+        "hash": "911cd20aa149c049",
+        "lastmod": "2026-12-31"
       },
       "ru": {
-        "hash": "02dfe87a9fff061a",
-        "lastmod": "2026-12-11"
+        "hash": "6346973561c54fc7",
+        "lastmod": "2026-12-31"
       },
       "es": {
-        "hash": "fb1f5abbeb50d48b",
-        "lastmod": "2026-12-11"
+        "hash": "4b42472f85ce4390",
+        "lastmod": "2026-12-31"
       }
     },
     "/products/68": {

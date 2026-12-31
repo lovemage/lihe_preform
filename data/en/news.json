@@ -2039,6 +2039,7 @@
     {
       "slug": "increasing-cavitation-on-existing-pet-preform-mold",
       "date": "2026-09-28",
+      "updated": "2026-12-31",
       "category": "Technical Insights",
       "title": "We Need to Increase Cavitation on an Existing PET Preform Mold—What's the Best Way to Upgrade It?",
       "summary": "How to raise the cavity count of an existing PET preform mold: checking machine limits, choosing between re-cavitating the mold, building a new mold base and hot runner around reused stack parts, or ordering a new mold, plus a step-by-step plan and common problems after the upgrade.",
@@ -2053,6 +2054,7 @@
       "ogImage": "/images/news/increasing-cavitation-on-existing-pet-preform-mold-hero-og.jpg",
       "relatedProducts": [
         19,
+        "preform-mold-cold-half",
         27,
         30
       ],
@@ -2061,7 +2063,8 @@
           "heading": "What is the best way to increase cavitation on an existing preform mold?",
           "paragraphs": [
             "Cavitation is the number of cavities in a mold, which means the number of preforms produced in each shot. The best way to increase it depends first on the injection molding machine: if clamp force, shot capacity, platen space, post-mold cooling and auxiliary equipment can handle more cavities, the usual route is a new mold base and a new, balanced hot runner, reusing stack components (cores, cavities, neck rings) where the preform design stays the same.",
-            "Adding cavities inside the original mold plates is rarely possible, because the plates, cooling layout and hot runner manifold are designed for a fixed pitch and cavity count. If the machine itself is the limit, more cavities on the same machine will not work, and the decision becomes a question of a larger machine or a second line."
+            "Adding cavities inside the original mold plates is rarely possible, because the plates, cooling layout and hot runner manifold are designed for a fixed pitch and cavity count. If the machine itself is the limit, more cavities on the same machine will not work, and the decision becomes a question of a larger machine or a second line.",
+            "If you only need to replace a worn stack or change the preform at the same cavitation and pitch, a new [preform mold cold half](/products/preform-mold-cold-half) on the existing hot runner is often enough."
           ]
         },
         {
